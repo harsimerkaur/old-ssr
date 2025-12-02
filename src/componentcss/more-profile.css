@@ -1,0 +1,32 @@
+.me-screen-component {
+  background: #eceff1;
+}
+
+.me-view-profile {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 12px 0;
+  margin-bottom: 8px;
+  background: #009b86;
+}
+
+.me-view-profile,
+.me-view-profile:active,
+.me-view-profile:hover {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 1.1rem;
+}
+
+.me-profile-arrow {
+  height: 12px;
+  width: 12px;
+  margin-left: 8px;
+}
+
+.me-profile-arrow path {
+  fill: #ffffff;
+}

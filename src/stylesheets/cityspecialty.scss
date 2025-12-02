@@ -1,0 +1,79 @@
+@import '../scss/variables.scss';
+@import '../scss/media.scss';
+
+.city-specialty-component {
+  @include medium-viewport {
+    margin-bottom: 16px;
+  }
+}
+
+.city-specialty-component .pagination {
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  padding: 0;
+  margin: 0;
+}
+
+.city-specialty-mapping {
+  margin-bottom: 16px;
+  .discussion-user:nth-last-of-type(1) {
+    border: none;
+    margin: 0;
+  }
+}
+
+.city-specialty-title-counts {
+  padding: 12px 0;
+  @include medium-viewport {
+    padding-left: 12px;
+    padding-right: 12px;
+  }
+  p {
+    color: $airbnb-color;
+    margin-bottom: 0px;
+    font-size: 16px;
+    line-height: 22px;
+    @include medium-viewport {
+      font-size: 14px;
+    }
+  }
+  h1 {
+    color: $airbnb-color;
+    margin: 0;
+    font-size: 24px;
+    font-weight: bold;
+    line-height: 30px;
+    text-transform: capitalize;
+    @include medium-viewport {
+      font-size: 22px;
+    }
+  }
+}
+
+.city-specialty-empty-component {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  h1 {
+    margin-bottom: 12px;
+    font-size: 30px;
+  }
+  h3 {
+    text-align: center;
+    margin-bottom: 28px;
+    color: black;
+    font-size: 16px;
+    a {
+      color: $branding-green-color;
+      font-weight: bold;
+    }
+  }
+  svg {
+    height: 240px;
+    width: 240px;
+  }
+}

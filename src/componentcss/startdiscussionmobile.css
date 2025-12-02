@@ -1,0 +1,65 @@
+.start-discussion-mob {
+  background-color: #ffffff;
+  margin-bottom: 16px;
+  display: inline-flex;
+  width: 100%;
+  padding: 8px;
+  padding-left: 24px;
+  padding-left: var(--right-left-padding, 24px);
+  padding-right: 24px;
+  padding-right: var(--right-left-padding, 24px);
+  align-items: center;
+}
+
+@media only screen and (max-width: 992px) {
+  .start-discussion-mob {
+    padding-left: 24px;
+    padding-left: var(--right-left-padding, 24px);
+  }
+}
+
+@media only screen and (max-width: 767px) {
+  .start-discussion-mob {
+    padding-left: 16px;
+    padding-left: var(--right-left-padding, 16px);
+  }
+}
+
+@media only screen and (max-width: 992px) {
+  .start-discussion-mob {
+    padding-right: 24px;
+    padding-right: var(--right-left-padding, 24px);
+  }
+}
+
+@media only screen and (max-width: 767px) {
+  .start-discussion-mob {
+    padding-right: 16px;
+    padding-right: var(--right-left-padding, 16px);
+  }
+}
+
+.start-discussion-mob .user-profile-pic-div-name {
+  margin-top: 0 !important;
+}
+
+.start-discussion-mob .user-profile-pic-name {
+  margin: 0;
+  margin-right: 12px;
+}
+
+.start-discussion-mob .user-info-pic {
+  margin-right: 12px;
+}
+
+.post-case-title {
+  flex: 1;
+  font-size: 1rem;
+  color: #263238;
+}
+
+.cam-pic {
+  width: 40px;
+  height: 40px;
+  object-fit: contain;
+}

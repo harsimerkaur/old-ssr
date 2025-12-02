@@ -1,0 +1,21 @@
+.clinic-gallery {
+  display: flex;
+  overflow: scroll;
+  margin-bottom: 16px;
+}
+
+.clinic-pic {
+  width: 65px;
+  height: 65px;
+  border: 1px solid #eceff1;
+  padding: 0 !important;
+  cursor: pointer;
+}
+
+.clinic-pic-div {
+  margin-right: 16px;
+}
+
+.clinic-pic-div:last-of-type {
+  margin-right: 0;
+}

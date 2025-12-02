@@ -1,0 +1,100 @@
+.doc-hospital-name {
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1.33;
+  color: #263238;
+  margin: 0;
+  padding-top: 16px;
+  padding-bottom: 8px;
+  text-transform: capitalize;
+}
+
+.doc-hospital-address {
+  color: #65676b;
+  font-size: 16px;
+  font-weight: 600;
+  font-style: normal;
+  font-stretch: normal;
+  line-height: normal;
+  letter-spacing: normal;
+  text-align: left;
+  margin: 0;
+  text-transform: capitalize;
+}
+
+.padding-20 {
+  padding-left: 20px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid #eceff1;
+  margin-left: 40px;
+}
+
+.doc-complete-address {
+  font-size: 14px;
+  font-weight: 300;
+  line-height: 1.5;
+  text-align: left;
+  color: #78909c;
+  margin-top: 8px;
+  text-transform: capitalize;
+}
+
+.clockicon-svg {
+  padding-right: 8px;
+}
+
+.clockicon-svg svg {
+  height: 20px;
+  width: 20px;
+}
+
+.clinic-days-open {
+  display: flex;
+  align-items: center;
+}
+
+.days-color {
+  color: #373b44;
+  line-height: 1.5;
+}
+
+.time-color {
+  font-size: 14px;
+  color: #65676b;
+}
+
+.padding-all-16 {
+  padding-top: 16px;
+  padding-bottom: 16px;
+}
+
+.mobile-padding-for-time {
+  padding-left: 4px;
+}
+
+@media only screen and (max-width: 767px) {
+  .mobile-padding-for-time {
+    padding-top: 16px;
+    padding-left: 28px;
+  }
+}
+
+.clinic-service {
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 1.71;
+  letter-spacing: 1px;
+  color: #afb3b8;
+  margin: 0;
+  padding-bottom: 8px;
+  padding-top: 8px;
+}
+
+.clinic-service-name {
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.63;
+  text-align: left;
+  color: #65676b;
+  overflow-wrap: break-word;
+}

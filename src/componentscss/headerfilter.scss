@@ -1,0 +1,154 @@
+@import '../scss/variables.scss';
+@import '../scss/media.scss';
+
+.menu-header-specialty-search {
+  display: inline-block;
+  padding-left: 0;
+  .click-icon {
+    color: $text1;
+    padding-left: 8px;
+    opacity: 0.8;
+    line-height: 10px;
+  }
+}
+
+.specialty-dropdown-container {
+  display: inline-block;
+  @include medium-viewport {
+    width: 71%;
+  }
+}
+
+.menu-header-middle {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  @include medium-viewport {
+    width: 100%;
+  }
+  p {
+    color: $white-color;
+    display: inline-block;
+    margin: 0;
+  }
+  .search-title {
+    font-size: 9px;
+    font-weight: 500;
+    color: $subtext1;
+  }
+  .search-value {
+    font-size: 14px;
+    font-weight: 700;
+    color: $text1;
+  }
+}
+
+.curofy-login-wrap {
+  padding-left: 26px;
+  color: $white-color;
+  display: inline-block;
+  vertical-align: text-bottom;
+  .curofy-login {
+    border: 1px solid $white-color;
+    border-radius: 4px;
+    padding: 1px 8px;
+    display: inline-block;
+  }
+}
+
+.header-middle-logo {
+  display: inline-block;
+  vertical-align: bottom;
+  width: 60%;
+  padding-top: 0;
+  padding-left: 22px;
+}
+
+.filter-border-bottom {
+  justify-content: space-between;
+  align-items: center;
+  display: flex;
+  @include medium-viewport {
+    border-bottom: 1px solid $white-color40;
+  }
+}
+
+.search-icon-header {
+  cursor: pointer;
+  height: 16px;
+  path {
+    fill: $text1;
+  }
+  @include medium-viewport {
+    margin-right: 24px;
+  }
+}
+
+.header-search-filter-wrapper {
+  display: flex;
+  > * {
+    width: 100%;
+    margin-right: -100%;
+  }
+}
+
+.header-with-filters {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+// search enter animation
+
+.header-with-search-enter {
+  transform: translateX(100%);
+}
+
+.header-with-search-enter-active {
+  transform: translateX(0);
+  transition: transform 0.5s ease-out;
+}
+
+// search exit animation
+.header-with-search-exit {
+  transform: translateX(0);
+}
+
+.header-with-search-exit-active {
+  transform: translateX(100%);
+  transition: transform 0.5s ease-out;
+}
+
+.header-search-notifications {
+  display: flex;
+  align-items: center;
+}
+
+.logged-in-header {
+  .menu-header-specialty-search {
+    @include medium-viewport {
+      width: 100%;
+    }
+  }
+}
+
+.not-logged-in-header {
+  .header-middle-logo {
+    padding-left: 0;
+  }
+  .header-search-notifications {
+    order: 2;
+    > div {
+      display: flex;
+    }
+    svg {
+      margin-right: 0;
+    }
+  }
+  .menu-header-specialty-search {
+    width: 100%;
+    .curofy-login-wrap {
+      padding-left: 0;
+    }
+  }
+}

@@ -1,0 +1,687 @@
+// @font-face {
+// 	font-family: 'NexusSansTF';
+// 	src: local('NexusSansTF-Regular'), url('../font/nexussanspro/NexusSansTF-Regular.woff2') format('woff2');
+// 	font-weight: normal;
+// 	font-style: normal;
+// 	font-display: swap;
+// }
+
+// * {
+// 	font-family: 'NexusSansTF', Helvetica, sans-serif !important;
+// 	font-weight: normal;
+// 	font-style: normal;
+// }
+
+:root {
+  --els-white: #ffff;
+  --els-dark-gray: #53565a;
+  --els-orange: #ff6c00;
+  --els-petrol-blue: #007398;
+  --els-light-blue: #3679e0;
+  --els-secondary-orange: #fff0e4;
+  --els-secondary-gray: #dcdcdd;
+  --els-secondary-blue: #cde4ff;
+}
+
+.c-ckc-abstract {
+  border-bottom: 1px solid #d7d7d7;
+  margin-bottom: 2em;
+  padding-bottom: 1em;
+}
+
+.c-ckc-acknowledgment {
+  background-color: #e7e7e7;
+  margin-top: 2em;
+  padding: 1em;
+}
+
+.c-ckc-appendices {
+  border-top: 1px solid #d7d7d7;
+  margin-top: 2em;
+  padding-top: 2em;
+}
+
+.c-ckc-article-footnote {
+  margin-top: 1em;
+}
+
+.c-ckc-author-group {
+  font-weight: 700;
+}
+
+.c-ckc-bibliography__header {
+  margin-top: 1.5em;
+}
+
+.c-ckc-view-in-source-link {
+  margin-right: 1em;
+}
+
+.c-ckc-cross-reference-external-link {
+  margin-left: 1em;
+}
+
+.c-ckc-def-list-item {
+  border-bottom: 1px dotted #d7d7d7;
+  margin-bottom: 1.5em;
+  padding-bottom: 0.5em;
+}
+
+.c-ckc-figure {
+  margin: 1.5em 0;
+}
+
+.c-ckc-figure__image {
+  height: auto;
+  max-width: 100%;
+}
+
+.c-ckc-figure__caption,
+.c-ckc-figure__label,
+.c-ckc-figure__source {
+  color: #737373;
+  font-size: 0.875em;
+  margin-bottom: 0.5em;
+}
+
+.c-ckc-figure__label {
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.c-ckc-footnote {
+  color: #737373;
+  font-size: 0.875em;
+  margin: 0.5em 0;
+}
+
+.c-ckc-formula {
+  margin: 1em;
+  overflow-x: auto;
+  overflow-y: hidden;
+  text-align: center;
+}
+
+.c-ckc-further-reading__header {
+  margin-top: 1.5em;
+}
+
+.c-ckc-inline-figure {
+  max-width: 100%;
+  height: auto;
+}
+
+.c-ckc-journal-head-matter {
+  border-top: 1px solid #d7d7d7;
+  margin-top: 2em;
+  padding-top: 2em;
+}
+
+.c-ckc-list {
+  padding-left: 1em;
+  list-style: initial;
+  margin-bottom: 1.5em;
+}
+
+.c-ckc-list__item {
+  list-style: initial;
+}
+
+.c-ckc-list__item::marker {
+  color: #e9711c;
+}
+
+.c-ckc-list__item .c-ckc-list {
+  margin-left: 1em;
+}
+
+.c-ckc-list__item .c-ckc-list .c-ckc-list__item::marker {
+  color: #969696;
+}
+
+.c-ckc-list__item .c-ckc-list .c-ckc-list__item .c-ckc-list .c-ckc-list__item {
+  list-style-type: circle;
+}
+
+.c-ckc-list__item
+  .c-ckc-list
+  .c-ckc-list__item
+  .c-ckc-list
+  .c-ckc-list__item::marker {
+  color: #969696;
+}
+
+.c-ckc-list__item
+  .c-ckc-list
+  .c-ckc-list__item
+  .c-ckc-list
+  .c-ckc-list__item
+  .c-ckc-list
+  .c-ckc-list__item {
+  list-style-type: square;
+}
+
+.c-ckc-list__item
+  .c-ckc-list
+  .c-ckc-list__item
+  .c-ckc-list
+  .c-ckc-list__item
+  .c-ckc-list
+  .c-ckc-list__item::marker {
+  color: #969696;
+}
+
+.c-ckc-list__item-label {
+  float: left;
+  margin-right: 0.5em;
+}
+
+.c-ckc-inline-reference + .c-ckc-inline-reference {
+  margin-left: 0.25em;
+}
+
+.c-ckc-section__label {
+  float: left;
+  margin: 0 0.5em 0 0;
+}
+
+.c-ckc-section-title__inline-figure {
+  max-height: 1em;
+  width: auto;
+}
+
+.c-ckc-table {
+  margin: 1.5em 0;
+}
+
+.c-ckc-table__table {
+  border: 1px solid #dcdcdc;
+  border-collapse: collapse;
+}
+
+.c-ckc-table__caption,
+.c-ckc-table__footnote,
+.c-ckc-table__label,
+.c-ckc-table__legend {
+  color: #737373;
+  font-size: 0.875em;
+  margin-bottom: 0.5em;
+}
+
+.c-ckc-table__label {
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.c-ckc-table__superscript-label {
+  color: var(--els-petrol-blue);
+}
+
+.c-ckc-table__overflow {
+  margin: 0.5em 0;
+  overflow: auto;
+}
+
+.c-ckc-table__header-cell {
+  background-color: #ebebeb;
+  font-weight: 700;
+  border: 1px solid #dcdcdc;
+  padding: 0.25em;
+  text-align: left;
+  vertical-align: top;
+}
+
+.c-ckc-table__body-cell {
+  background-color: #fff;
+  border: 1px solid #dcdcdc;
+  padding: 0.25em;
+  vertical-align: top;
+}
+
+.c-ckc-textbox {
+  margin: 1.5em 0;
+}
+
+.c-ckc-textbox__caption,
+.c-ckc-textbox__label,
+.c-ckc-textbox__legend,
+.c-ckc-textbox__source,
+.c-ckc-textbox__subtitle,
+.c-ckc-textbox__title {
+  color: #737373;
+  font-size: 0.875em;
+  margin-bottom: 0.5em;
+}
+
+.c-ckc-textbox__label {
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.c-ckc-textbox__body {
+  background-color: #dff8ff;
+  padding: 1em 1.5em;
+}
+
+.c-ckc-textbox__tail {
+  background-color: #dff8ff;
+  padding: 1em 1.5em;
+}
+
+.u-ckc-small-cap {
+  font-variant: small-caps;
+}
+
+.u-ckc-monospace {
+  font-family: monospace;
+}
+
+.u-ckc-superscript {
+  line-height: 1;
+}
+
+.u-ckc-unstyled-list {
+  list-style-type: none;
+}
+
+.u-ckc-pull-right {
+  float: right;
+}
+
+/*********Elsevier Content custom CSS ends ************/
+
+.c-ckc-section {
+  margin-bottom: 2rem;
+}
+
+.c-ckc-section p[id*='hl'] {
+  color: #53565a;
+  padding-left: 1rem;
+}
+
+.elsevier-content-wrapper
+  > .c-ckc-section
+  > div[id*='s0']
+  > .c-ckc-section-title,
+.elsevier-content-wrapper
+  > .outer-c-ckc-section
+  > div[id*='s0']
+  > .c-ckc-section
+  > div[id*='s0']
+  > .c-ckc-section-title,
+.elsevier-content-wrapper > .c-ckc-bibliography > .c-ckc-section-title,
+.elsevier-content-wrapper
+  > .outer-c-ckc-section
+  > div[id*='s0']
+  > .c-ckc-bibliography
+  > .c-ckc-section-title {
+  border-bottom: 1px solid #dcdcdd;
+  position: relative;
+}
+
+// For adding CSS to titles other than tabs.
+// .c-ckc-section-title > h2 {
+//   font-size: 1.5rem !important;
+// }
+
+.c-ckc-section.opened > div[id*='s0'] > .c-ckc-section-title > h2 {
+  font-size: 1rem !important;
+}
+
+.elsevier-content-wrapper
+  > .c-ckc-section
+  > div[id*='s0']
+  > .c-ckc-section-title
+  h2,
+.elsevier-content-wrapper
+  > .outer-c-ckc-section
+  > div[id*='s0']
+  > .c-ckc-section
+  > div[id*='s0']
+  > .c-ckc-section-title
+  h2,
+.elsevier-content-wrapper > .c-ckc-bibliography > .c-ckc-section-title h2,
+.elsevier-content-wrapper
+  > .outer-c-ckc-section
+  > div[id*='s0']
+  > .c-ckc-bibliography
+  > .c-ckc-section-title
+  h2 {
+  cursor: pointer;
+  padding: 0 1.25rem;
+  color: var(--els-petrol-blue);
+  font-weight: bold;
+  font-size: 1rem !important;
+}
+
+.elsevier-content-wrapper
+  > .c-ckc-section
+  > div[id*='s0']
+  > :not(.c-ckc-section-title),
+.elsevier-content-wrapper
+  > .outer-c-ckc-section
+  > div[id*='s0']
+  > .c-ckc-section
+  > div[id*='s0']
+  > :not(.c-ckc-section-title),
+.elsevier-content-wrapper > .c-ckc-bibliography > :not(.c-ckc-section-title),
+.elsevier-content-wrapper
+  > .outer-c-ckc-section
+  > div[id*='s0']
+  > .c-ckc-bibliography
+  > :not(.c-ckc-section-title) {
+  display: none;
+}
+
+.opened.c-ckc-section > div[id*='s0'] > :not(.c-ckc-section__label),
+.opened.c-ckc-bibliography > *,
+.elsevier-content-wrapper
+  > .outer-c-ckc-section
+  > div[id*='s0']
+  > .opened.c-ckc-bibliography
+  > * {
+  display: block !important;
+}
+
+// capturing all tags inside section tags.
+.opened.c-ckc-section > div[id*='s0'] > *,
+.opened.c-ckc-section > div[id*='s0'] > * > h2,
+.opened.c-ckc-section > div[id*='s0'] > * > .c-ckc-section,
+.opened.c-ckc-section
+  > div[id*='s0']
+  > *
+  > .c-ckc-section
+  > div[id*='s0']
+  > .c-ckc-section-title
+  > h2,
+.opened.c-ckc-section
+  > div[id*='s0']
+  > *
+  > .c-ckc-section
+  > div[id*='s0']
+  > *
+  > *,
+.elsevier-content-wrapper
+  > .c-ckc-section
+  > div[id*='s0']
+  > .c-ckc-section
+  > div[id*='s0']
+  .c-ckc-section-title
+  h2,
+.elsevier-content-wrapper
+  > .outer-c-ckc-section
+  > div[id*='s0']
+  > .opened.c-ckc-section
+  > div[id*='s0']
+  > .c-ckc-section
+  > div[id*='s0']
+  .c-ckc-section-title
+  h2 {
+  font-size: 0.875rem !important;
+}
+
+.c-ckc-section > div[id*='s0'] {
+  display: block !important;
+}
+
+h2.c-ckc-section__label {
+  display: none !important;
+}
+
+.opened.c-ckc-section > div[id*='s0'] h2.c-ckc-section__label {
+  display: none !important;
+}
+
+.elsevier-content-wrapper
+  > .c-ckc-section
+  > div[id*='s0']
+  > .c-ckc-section-title:after,
+.elsevier-content-wrapper
+  > .outer-c-ckc-section
+  > div[id*='s0']
+  > .c-ckc-section
+  > div[id*='s0']
+  > .c-ckc-section-title:after,
+.elsevier-content-wrapper > .c-ckc-bibliography > .c-ckc-section-title:after,
+.elsevier-content-wrapper
+  > .outer-c-ckc-section
+  > div[id*='s0']
+  > .c-ckc-bibliography
+  > .c-ckc-section-title:after {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 3px;
+  display: block;
+  border-left: 1px solid var(--els-petrol-blue);
+  border-top: 1px solid var(--els-petrol-blue);
+  width: 8px;
+  height: 8px;
+  /* float: right; */
+  transform: rotate(222deg);
+}
+
+.elsevier-content-wrapper
+  > .opened.c-ckc-section
+  > div[id*='s0']
+  > .c-ckc-section-title:after,
+.elsevier-content-wrapper
+  > .outer-c-ckc-section
+  > div[id*='s0']
+  > .opened.c-ckc-section
+  > div[id*='s0']
+  > .c-ckc-section-title:after,
+.elsevier-content-wrapper
+  > .opened.c-ckc-bibliography
+  > .c-ckc-section-title:after,
+.elsevier-content-wrapper
+  > .outer-c-ckc-section
+  > div[id*='s0']
+  > .opened.c-ckc-bibliography
+  > .c-ckc-section-title:after {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 7px;
+  display: block;
+  border-left: 1px solid var(--els-petrol-blue);
+  border-top: 1px solid var(--els-petrol-blue);
+  width: 8px;
+  height: 8px;
+  /* float: right; */
+  transform: rotate(45deg);
+}
+
+.opened section,
+.opened ul {
+  margin-top: 1rem;
+}
+
+.opened section > div[id*='s0'] > section {
+  margin-left: 1rem;
+}
+
+.opened section .c-ckc-section-title > h2 {
+  color: #53565a;
+}
+
+.c-ckc-table {
+  margin: 1.5em;
+}
+
+.c-ckc-bibliography {
+  font-size: 13px;
+}
+
+.c-ckc-bibliography .c-ckc-section-title h2 {
+  font-size: 1rem;
+}
+
+.outer-c-ckc-section > div[id*='s0'] > .c-ckc-section-title {
+  margin-bottom: 2rem;
+}
+
+.outer-c-ckc-section > div[id*='s0'] > .c-ckc-section-title h2 {
+  font-size: 1.25rem !important;
+  line-height: 1.23;
+  margin: 0 0 0.5rem;
+}
+
+.author-name,
+.editor-name {
+  color: var(--els-petrol-blue);
+  margin: 0.25rem 0;
+}
+.c-ckc-bibliography {
+  margin-bottom: 2rem;
+}
+.c-ckc-bibliography.opened:last-child {
+  padding-bottom: 2rem;
+}
+
+.c-ckc-section.opened:last-child {
+  padding-bottom: 0.5rem;
+}
+/*** Elsevier content wrapper *******/
+.main-container {
+  /* overflow-y: auto;  */
+  min-height: 100%;
+  position: relative;
+}
+
+.main-container-row {
+  /* min-height: 100%;
+    position: relative; */
+}
+
+.elsevier-header {
+  border-bottom: 1px solid #d2d0d0;
+  padding: 3rem 3rem 0rem 3rem;
+  position: absolute;
+  top: 0;
+  height: 8rem;
+  width: 100%;
+}
+
+.logo-container {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+}
+.elsevier-header .logo-container img {
+  width: 11rem;
+}
+
+.logo-text {
+  color: var(--els-orange);
+  margin-left: 1rem;
+}
+
+.elsevier-content-wrapper {
+  margin: 2rem;
+  padding-bottom: 7rem;
+  padding-top: 8rem;
+  /* height: 70vh;
+  margin-top: 14vh;
+  margin-bottom: 10vh;
+  overflow-y: scroll; */
+}
+
+/** footer **/
+
+.elsevier-footer {
+  border-top: 1px solid var(--els-orange);
+  padding: 2rem 3rem;
+  display: flex;
+  justify-content: space-between;
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  height: 7rem;
+  background: white;
+}
+
+.footer-text-container {
+  margin-left: 1rem;
+}
+
+.footer-text-container div {
+  font-size: 12px;
+  color: #53565a;
+}
+
+.footer-links {
+  display: flex;
+  justify-content: space-between;
+}
+
+.footer-link {
+  color: var(--els-petrol-blue);
+  cursor: pointer;
+}
+
+.logo-text-container {
+  display: flex;
+  align-items: end;
+}
+
+.relx-logo img {
+  width: 50px;
+}
+
+.relx-logo {
+  margin-right: 10rem;
+}
+
+::-webkit-scrollbar {
+  display: none;
+}
+
+@media (max-width: 767px) {
+  .elsevier-header {
+    height: 7rem !important;
+  }
+  .elsevier-footer {
+    height: 9rem !important;
+  }
+  .elsevier-footer,
+  .elsevier-header {
+    padding: 2rem 1rem !important;
+  }
+  .relx-logo {
+    margin-right: 0 !important;
+  }
+  .elsevier-content-wrapper {
+    margin: 0rem !important;
+  }
+  // .c-ckc-section p[id*="hl"] {
+  //   padding-left: 0rem i !important;
+  // }
+}
+
+@media (max-width: 412px) {
+  .elsevier-content-wrapper {
+    padding-bottom: 10rem;
+  }
+}
+
+/*********Elsevier Content custom CSS ends ************/
+
+/**** Changes in global CSS *******/
+
+.elsevier-container-fluid.container-fluid-cover {
+  min-height: 100vh;
+  position: relative;
+  background-color: #fff;
+  overflow: auto !important;
+  .full-page {
+    margin: 0 !important;
+    background-color: white;
+    display: block !important;
+  }
+}
+.elsevier-container-fluid {
+  :focus {
+    outline: none !important;
+  }
+}

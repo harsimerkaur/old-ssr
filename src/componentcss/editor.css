@@ -1,0 +1,35 @@
+.start-discussion-desktop,
+.start-discussion-mobile {
+  -webkit-user-modify: read-write-plaintext-only;
+  outline: none;
+  overflow-x: hidden;
+  overflow-y: scroll;
+  border: 0;
+  word-break: break-word;
+  margin: 0;
+  color: #44566c;
+  font-size: 14px;
+  font-weight: normal;
+  font-style: normal;
+  font-stretch: normal;
+  line-height: 1.71;
+  letter-spacing: 0.1px;
+  width: 100%;
+  cursor: text;
+}
+
+.start-discussion-desktop.has-placeholder::before,
+.start-discussion-mobile.has-placeholder::before {
+  content: attr(placeholder);
+  opacity: 0.5;
+  cursor: text;
+  color: #a0a0a0;
+}
+
+.start-discussion-desktop {
+  height: 100%;
+}
+
+.start-discussion-mobile {
+  height: auto;
+}

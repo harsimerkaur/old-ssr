@@ -1,0 +1,190 @@
+@import '../scss/media';
+@import '../scss/input';
+
+.intl {
+  width: 100%;
+  position: relative;
+  display: flex;
+  align-items: flex-start;
+  * {
+    color: $text-black-color;
+  }
+}
+
+.intl label[for='drop'] {
+  all: unset;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+  white-space: nowrap;
+  @include input-box;
+  padding: 0.75em 1rem;
+  cursor: default;
+}
+
+.intl .input-wrapper {
+  flex: 1;
+  margin-left: 0.5em;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  .input-area {
+    position: relative;
+    width: 100%;
+  }
+  .extra-info {
+    font-size: 12px;
+    text-align: left;
+    padding: 0 12px;
+    &.error-state {
+      color: $branding-red-color;
+    }
+  }
+}
+
+// now 50px, should remove line height to get exact config
+.intl input#tel {
+  @include input-box;
+  width: 100%;
+  padding: 0.75em 1rem;
+  z-index: 1;
+  -moz-appearance: textfield;
+
+  &::-webkit-inner-spin-button,
+  &::-webkit-outer-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+  }
+  + label[for='tel'] {
+    color: $placeholder-color;
+    z-index: 2;
+    position: absolute;
+    top: 50%;
+    left: 2px;
+    padding: 0 8px;
+    background: $white-color;
+    margin-bottom: 0;
+    transform: translateY(-50%);
+    pointer-events: none;
+    transition: transform 150ms cubic-bezier(0.69, 0.29, 0.39, 0.71);
+  }
+  &:focus,
+  &.error-state,
+  &:not([value='']) {
+    + label[for='tel'] {
+      /* autoprefixer: off */
+      transform: scale(0.75) translateY(calc(-34px - 50%));
+      /* autoprefixer: on */
+    }
+  }
+}
+
+.intl input#tel.error-state {
+  border-color: $branding-red-color;
+  + label {
+    color: $branding-red-color;
+  }
+}
+
+.intl .extra-info.required {
+  animation-duration: 0.5s;
+  animation-fill-mode: both;
+  animation-name: fadeInDown;
+}
+
+.intl .extra-info.not_required {
+  animation-duration: 0.5s;
+  animation-fill-mode: both;
+  animation-name: fadeInUp;
+}
+
+@keyframes fadeInDown {
+  0% {
+    transform: translateY(-2px);
+  }
+  100% {
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeInUp {
+  0% {
+    transform: translateY(0px);
+  }
+  100% {
+    transform: translateY(2px);
+  }
+}
+
+.intl .flags {
+  @include input-border;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  width: 100%;
+  z-index: 2;
+  opacity: 0;
+  max-height: 200px;
+  overflow-x: hidden;
+  overflow-y: scale(1);
+  -webkit-overflow-scrolling: touch;
+  background: $white-color;
+  padding: 0;
+  white-space: nowrap;
+  height: 0;
+  transform-origin: left top;
+  transition: opacity 0.2s ease-in, height 0.2s ease-in;
+  .divider {
+    @include input-border;
+    border-top: none;
+    cursor: default;
+    padding: 0;
+    &:hover {
+      background: transparent;
+    }
+  }
+}
+
+.intl .flags li {
+  list-style-type: none;
+  display: flex;
+  align-items: center;
+  padding: 0.75rem 1rem;
+  &:hover {
+    background: $hover-selection-color;
+    cursor: pointer;
+  }
+  .dial-code {
+    margin-left: 2%;
+    padding-left: 0;
+  }
+}
+
+.intl svg {
+  transform: scale(-1, 1);
+  transition: transform 0.2s ease-in;
+}
+
+.intl label[for='drop'] {
+  .flag.in,
+  .dial-code,
+  svg {
+    cursor: pointer;
+  }
+}
+
+.intl input[type='checkbox'] {
+  display: none;
+  height: 100%;
+  &:checked ~ {
+    .flags {
+      opacity: 1;
+      height: auto;
+    }
+    * svg {
+      transform: scale(1, -1);
+    }
+  }
+}

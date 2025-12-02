@@ -1,0 +1,15 @@
+@import '../scss/variables.scss';
+@import '../scss/media.scss';
+
+.verify-bar {
+  width: 100%;
+  text-align: center;
+  background-color: $text1;
+  color: $white-color;
+  padding: 10px;
+  font-size: 18px;
+  @include mobile-potrait {
+    padding: 5px;
+    font-size: 16px;
+  }
+}

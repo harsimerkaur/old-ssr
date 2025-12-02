@@ -1,0 +1,903 @@
+html {
+  font-family: Monteserrat;
+}
+
+.partner-heading-container {
+  background: var(--gray-100);
+  padding: 0.5rem;
+  border-radius: 8px;
+}
+
+.explore-cross-plus-heading {
+  width: 872px;
+  font-family: Montserrat;
+  font-size: 18px;
+  line-height: 1.44;
+  text-align: center;
+  color: #272727;
+  font-weight: 600;
+}
+
+.explore-cross-plus-sub-heading {
+  width: 872px;
+  font-family: Montserrat;
+  font-size: 18px;
+  line-height: 1.44;
+  text-align: center;
+  color: #272727;
+  font-weight: 500;
+  font-weight: normal;
+  margin-top: 24px !important;
+}
+
+.HeadersH5Normal {
+  font-family: Montserrat;
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1.44;
+  text-align: left;
+  color: #fc5c2b;
+}
+
+.arrow-icon-mobile {
+  display: none;
+}
+
+.home-page-header-container {
+  height: 592px;
+  background-size: cover;
+  background-repeat: no-repeat;
+  padding-top: 40px;
+  overflow: hidden;
+}
+
+.reach-app-separator-line {
+  width: 176px;
+  height: 4px;
+  border-radius: 2.5px;
+  background-color: #fc7449;
+}
+
+.curofy-separator-line {
+  width: 80px;
+  height: 2px;
+  border-radius: 2.5px;
+  background-color: #fc5c2b;
+  margin-left: 30%;
+  display: inline-block;
+}
+
+.care-separator-line {
+  width: 80px;
+  height: 2px;
+  border-radius: 2.5px;
+  background-color: #fc5c2b;
+  margin-left: 50%;
+  display: inline-block;
+  margin-top: 14px;
+}
+
+.care-intro-container {
+  width: 440px;
+  margin-top: 152px;
+  margin-right: 10%;
+}
+
+.care-intro-heading {
+  font-family: Montserrat;
+  font-size: 18px;
+  line-height: 1.44;
+  font-weight: 600;
+  color: #272727;
+}
+
+.curofy-card-item-container {
+  display: flex;
+  padding: 16px;
+  width: 528px;
+  border-radius: 4px;
+  box-shadow: 0 4px 4px 0 rgba(99, 176, 218, 0.16);
+  background-color: white;
+  text-align: left;
+}
+
+.care-intro-sub-heading {
+  font-family: Montserrat;
+  font-size: 16px;
+  line-height: 1.5;
+  color: #272727;
+  margin-top: 24px;
+}
+
+.curofy-card-heading {
+  font-family: Montserrat;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+.curofy-card-sub-heading {
+  font-family: Montserrat;
+  font-size: 12px;
+  line-height: 1.38;
+}
+
+.reach-app-container {
+  display: flex;
+  padding-top: 24px;
+  padding-bottom: 24px;
+  justify-content: center;
+  background-color: rgba(228, 243, 246, 0.32);
+  flex-wrap: wrap;
+}
+
+.reach-app-mobile-img-container-desktop {
+  margin-top: 156px;
+}
+
+.reach-app-mobile-img-container-mobile {
+  display: none;
+}
+
+.patient-app-container {
+  padding: 24px 0 24px 0;
+  background-color: #ffffff;
+  flex-wrap: wrap;
+}
+
+.side-menu-dropdown-item {
+  font-family: Montserrat;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.38;
+  color: #272727;
+  padding: 7px 0px;
+}
+
+.reach-app-li {
+  display: inline-block;
+  margin: 0 0 0 8px;
+  font-family: Montserrat;
+  font-size: 14px;
+  line-height: 1.5;
+  color: #1d1c1c;
+}
+
+.bullet {
+  padding: 0px;
+  background-color: #bb3e17;
+  width: 8px;
+  height: 8px;
+  display: inline-block;
+  border-radius: 50%;
+}
+
+.paragraph-container {
+  height: fit-content;
+  font-family: Montserrat;
+  font-size: 16px;
+  font-weight: normal;
+  font-stretch: normal;
+  font-style: normal;
+  line-height: 1.5;
+  letter-spacing: normal;
+  text-align: left;
+  color: #5c5b5b;
+}
+
+.converse-banner-phone {
+  margin-left: 100px;
+}
+
+.reach-app-list-item-container {
+  font-size: 13px;
+  margin-top: 24px;
+}
+
+.mobile-home-page-header-container {
+  display: none;
+}
+
+.main-heading-container {
+  width: 100%;
+  height: 80%;
+  margin-top: 10px;
+  display: flex;
+  text-align: left;
+  color: #fff;
+}
+
+.question-heading {
+  font-family: Montserrat;
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 1.33;
+  text-align: left;
+  color: #272727;
+}
+
+.side-menu-container {
+  display: flex;
+  flex-direction: column;
+  font-family: Montserrat;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1.5;
+  text-align: left;
+  color: #323232;
+  padding-top: 10px;
+}
+
+.get-the-tool-heading {
+  font-family: Montserrat;
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 1.5;
+  color: #1d1c1c;
+}
+
+.one-stop-heading {
+  font-family: Montserrat;
+  width: 568px;
+  font-size: 16px;
+  line-height: 1.5;
+  margin-top: 24px;
+  color: #272727;
+}
+
+.create-clinic-heading {
+  font-family: Montserrat;
+  font-size: 18px;
+  line-height: 1.44;
+  margin-top: 48px;
+  color: #272727;
+}
+
+.curofy-vision-heading {
+  width: 656px;
+  margin-top: 56px;
+  font-family: Montserrat, sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
+  text-align: left;
+  color: #272727;
+}
+
+.side-menu-top {
+  display: flex;
+  justify-content: space-between;
+  border-bottom: 2px solid #f4f4f4;
+  padding-bottom: 12px;
+}
+
+.laptop-container-mobile {
+  display: none;
+}
+
+.side-menu-item {
+  display: flex;
+  justify-content: space-between;
+  font-family: Montserrat;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.5;
+  color: #323232;
+}
+
+.curofy-card-list-container {
+  margin-top: 24px;
+  width: 582px;
+}
+
+.explore-tagline {
+  font-size: 18px;
+  line-height: 26px;
+  color: #1d1c1c;
+  font-family: Montserrat;
+  margin-top: 16px;
+}
+
+.reach-app-heading {
+  font-family: Montserrat;
+  font-size: 32px;
+  font-weight: 500;
+  line-height: 1.19;
+  color: #000000;
+}
+
+.patient-app-heading {
+  font-family: Montserrat;
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1.44;
+  color: #272727;
+}
+
+.image-wrapper {
+  .image-container {
+    border-radius: 8px;
+    height: 100%;
+    width: 100%;
+  }
+}
+
+.image-wrapper {
+  .image-container-mid {
+    border-radius: 8px;
+    height: 100%;
+    width: 100%;
+  }
+}
+
+.book-now-btn-container {
+  bottom: 0px;
+  width: 100%;
+}
+
+.reach-app-list-container {
+  margin-top: 40px;
+  margin-left: 1.5rem;
+}
+
+.search-bar-container {
+  max-width: 765px;
+  box-shadow: 0 1px 4px 0 rgba(0, 0, 0, 0.04), 1px 2px 8px 0 rgba(0, 0, 0, 0.04);
+}
+
+.body-container {
+  padding-top: 3%;
+  padding-bottom: 132px;
+  margin-left: 0px;
+}
+
+.main-heading {
+  width: 616px;
+  font-family: Montserrat;
+  font-size: 60px;
+  font-weight: 500;
+  line-height: 1.25;
+  padding-top: 96px;
+}
+
+.reach-app-content-container {
+  padding-top: 48px;
+  margin-left: 32px;
+}
+
+.patient-app-mobile-img-container {
+  margin-top: 0px !important;
+}
+
+.sub-heading {
+  margin-bottom: 22px;
+  font-size: 18px;
+  line-height: 1.44;
+  color: #faf9f9;
+  text-shadow: 0 1px 4px rgba(0, 0, 0, 0.2);
+  font-family: Montserrat;
+  font-weight: 500;
+}
+
+.find-a-doctor-background-container {
+  background-color: #fff7e5;
+  text-align: center;
+  padding: 30px;
+}
+
+.find-a-doctor-background-main-container {
+  background-color: #fff7e5;
+  text-align: center;
+  padding: 25px 0px;
+}
+
+.coming-soon-main-container {
+  background-color: #fdcdbe;
+  text-align: center;
+  padding: 25px 0px;
+  color: #bb3e17;
+  font-family: Montserrat;
+}
+
+.options-container {
+  background-color: rgba(250, 233, 232, 0.3);
+  display: flex;
+  justify-content: space-between;
+  padding: 33px 136px 31px 136px;
+}
+
+.option-card-wrapper {
+  display: flex;
+  width: 312px;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.options-heading {
+  font-family: Montserrat;
+  font-size: 16px;
+  line-height: 1.5;
+  text-align: center;
+  font-weight: 600;
+  color: #272727;
+}
+
+.option-card {
+  width: 152px;
+  text-align: center;
+  background-color: #ffffff;
+  padding: 14px 8px;
+  border-radius: 4px;
+}
+
+.option-card-title {
+  font-family: Montserrat;
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 1.33;
+  color: #757678;
+}
+
+.care-heading {
+  font-family: Montserrat;
+  font-size: 32px;
+  font-weight: 500;
+  line-height: 1.31;
+  text-align: center;
+  padding-top: 40px;
+}
+
+.patient-reach-mobile-conatiner {
+  display: none;
+  text-align: center;
+}
+
+.coming-soon-heading {
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 1.33;
+  color: #bb3e17;
+}
+
+.coming-soon-sub-heading {
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1.38;
+  width: 409px;
+  margin: auto;
+}
+
+.reach-app-heading-container-mobile {
+  display: none;
+}
+
+.explore-cross-plus-main-container {
+  background-color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding-top: 40px;
+  padding-bottom: 40px;
+}
+
+.separator-line {
+  height: 4px;
+  width: 272px;
+  background-color: #fc7449;
+  margin-top: 12px;
+}
+
+.get-started-btn {
+  border: none;
+  padding: 8px 32px;
+  border-radius: 100px;
+  background-color: #d5491f;
+  color: #fff;
+  line-height: 1.38;
+  font-family: Montserrat;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.explore-cross-plus-btn {
+  border: none;
+  padding: 8px 32px;
+  width: 424px;
+  border-radius: 100px;
+  background-color: #d5491f;
+  color: #fff;
+  font-family: Montserrat;
+  font-size: 18px;
+  font-weight: 600;
+  margin-top: 24px;
+  line-height: 1.44;
+}
+
+.register-btn {
+  border: none;
+  margin: 22px 360px 0 0;
+  padding: 8px 32px;
+  border-radius: 100px;
+  background-color: #d5491f;
+  font-family: Montserrat;
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1.38;
+  color: #fff;
+}
+
+.care-content-container {
+  margin-top: 24px;
+}
+
+@media screen and (max-width: 768px) {
+  .main-home-page-big-card {
+    margin-bottom: 1.5rem !important;
+  }
+
+  .explore-cross-plus-main-container {
+    width: 100%;
+    padding-top: 16px;
+    margin-top: 0px !important;
+  }
+
+  .banner-heading-span {
+    font-size: 24px !important;
+    font-family: Montserrat;
+    font-weight: 600;
+    line-height: 1.33;
+    color: #fff;
+  }
+
+  .explore-cross-plus-heading {
+    width: 312px;
+    font-size: 13px;
+    padding: 0px !important;
+    line-height: 1.38;
+  }
+
+  .explore-cross-plus-sub-heading {
+    width: 312px;
+    font-size: 13px;
+    padding: 0px !important;
+    line-height: 1.38;
+    margin-top: 12px !important;
+  }
+
+  .explore-cross-plus-btn {
+    width: 312px;
+  }
+
+  .curofy-vision-heading {
+    width: 312px;
+    text-align: center;
+    margin: auto;
+  }
+
+  .care-separator-line {
+    margin-left: 40%;
+  }
+
+  .curofy-card-list-container {
+    width: 382px;
+  }
+
+  .options-container {
+    background-color: rgba(250, 233, 232, 0.3);
+    display: block;
+    align-items: center;
+    padding: 16px 24px 24px;
+  }
+
+  .option-card-wrapper {
+    padding: 0;
+    margin: auto;
+  }
+
+  .register-btn {
+    width: 312px !important;
+    margin: auto;
+    font-size: 13px;
+    font-weight: 600;
+    margin-top: 22px;
+  }
+
+  .care-heading {
+    font-size: 16px;
+    line-height: 1.5;
+  }
+
+  .options-heading {
+    margin-top: 24px;
+  }
+
+  .paragraph-container {
+    height: unset;
+  }
+
+  .arrow-icon-mobile {
+    display: inline-block;
+  }
+
+  .separator-line {
+    height: 4px;
+    width: 184px;
+    background-color: #fc7449;
+    border-radius: 2px;
+    margin-top: 4px;
+  }
+
+  .fitness-center-owner-container {
+    padding: 16px !important;
+    padding-top: 32px !important;
+    margin-left: 0px !important;
+    width: auto !important;
+  }
+
+  .care-content-container {
+    display: block !important;
+    margin-top: 16px !important;
+  }
+
+  .care-intro-container {
+    width: 312px;
+    margin: auto;
+    text-align: center;
+  }
+
+  .one-stop-heading {
+    width: 328px;
+    text-align: center;
+    margin: auto;
+    padding-top: 16px !important;
+    padding-bottom: 16px !important;
+  }
+
+  .patient-reach-desktop-conatiner {
+    display: none !important;
+  }
+
+  .create-clinic-heading {
+    width: 328px;
+    margin: auto;
+    margin-top: 24px;
+  }
+
+  .care-intro-heading {
+    font-size: 13px;
+    line-height: 1.38;
+  }
+
+  .care-intro-sub-heading {
+    font-size: 13px;
+    line-height: 1.38;
+  }
+
+  .patient-reach-mobile-conatiner {
+    display: block;
+  }
+
+  .converse-banner-phone {
+    margin-left: 0px !important;
+    margin-top: 24px;
+    width: 280px !important;
+    height: 424px !important;
+  }
+
+  .laptop-container-mobile {
+    display: block;
+    text-align: right;
+    margin-top: 20px !important;
+  }
+
+  .laptop-container-desktop {
+    display: none;
+  }
+
+  .fitness-center-owner-container p {
+    width: auto !important;
+  }
+
+  .popular-searches-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    height: 100%;
+    width: auto;
+  }
+
+  .reach-app-mobile-img-container-mobile {
+    display: block !important;
+  }
+
+  .reach-app-mobile-img-container-desktop {
+    display: none !important;
+  }
+
+  .reach-app-mobile-img-container-mobile img {
+    height: 552px !important;
+  }
+
+  .main-heading {
+    width: 248px;
+    margin: auto;
+    font-family: Montserrat;
+    font-size: 24px;
+    font-weight: 600;
+    line-height: 1.33;
+    text-align: center;
+    color: #fff;
+    padding-top: 0px !important;
+  }
+
+  .main-heading-container {
+    display: block;
+    text-align: center;
+  }
+
+  .curofy-card-item-container {
+    width: 328px;
+    margin: auto;
+  }
+
+  .sub-heading {
+    text-shadow: 0 1px 4px rgba(0, 0, 0, 0.2);
+    font-family: Montserrat;
+    font-size: 13px;
+    font-weight: 500;
+    line-height: 1.38;
+    margin-bottom: 0px;
+  }
+
+  .search-bar-option-item {
+    width: 50%;
+    text-align: center;
+  }
+
+  .pill {
+    margin: 1rem 1rem 0 0;
+    padding: 4px 16px;
+    font-family: Montserrat !important;
+    border-radius: 8px !important;
+    box-shadow: 0 1px 4px 0 rgba(0, 0, 0, 0.1) !important;
+    background-color: #fff !important;
+    font-size: 14px !important;
+    line-height: 1.14 !important;
+    color: #1d1c1c !important;
+  }
+
+  .home-page-header-container {
+    height: 568px;
+    overflow: hidden;
+    background-position: right;
+  }
+
+  .mobile-home-page-header-container {
+    display: block;
+    background-color: #f6f6f6;
+  }
+
+  .reach-app-heading-container-mobile {
+    display: block;
+    margin-top: 24px !important;
+  }
+
+  .reach-app-heading-desktop-container {
+    display: none;
+  }
+
+  .get-started-question-box {
+    flex-direction: column;
+    flex-wrap: wrap;
+    width: 100% !important;
+    margin: 0px !important;
+  }
+
+  .header-option-container {
+    display: none;
+  }
+
+  .reach-app-container {
+    padding-top: 0px !important;
+  }
+
+  .reach-app-heading {
+    font-family: Montserrat;
+    font-size: 18px;
+    font-weight: 500;
+    line-height: 1.44;
+    text-align: center;
+  }
+
+  .find-a-doctor-background-main-container {
+    padding-top: 16px;
+    margin-top: 0px !important;
+  }
+
+  .reach-app-content-container {
+    display: block !important;
+    align-items: center;
+    text-align: center;
+    padding-bottom: 32px;
+    margin-left: 0px !important;
+    padding: 16px;
+  }
+
+  .app-store-logo-container {
+    width: 90%;
+    display: flex;
+    justify-content: center;
+    padding-left: 0px;
+  }
+
+  .get-the-tool-heading {
+    text-align: center;
+    font-family: Montserrat;
+    font-size: 18px;
+    font-weight: 500;
+    line-height: 1.44;
+    color: #1d1c1c;
+    padding: 0 0px 0 0;
+  }
+
+  .reach-app-separator-line {
+    margin: auto;
+    width: 184px;
+    margin-top: 12px;
+  }
+
+  .reach-app-list-container {
+    width: 328px;
+    margin: auto;
+    border-radius: 4px;
+    background-color: rgba(250, 233, 232, 0.3);
+    text-align: left;
+    padding: 16px;
+    margin-top: 0px !important;
+    margin-left: 0px !important;
+  }
+
+  .reach-app-list-item-container {
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    margin-top: 8px !important;
+    padding-right: 16px;
+    margin-top: 14px !important;
+  }
+
+  .playstore-image {
+    margin-left: 0px !important;
+  }
+
+  .bullet {
+    margin-top: 6px;
+    padding-right: 4px;
+  }
+
+  .reach-app-li {
+    margin-top: 0px !important;
+    font-family: Montserrat;
+    font-size: 13px;
+    line-height: 1.38;
+    color: #1d1c1c;
+  }
+
+  .find-a-doctor-background-container {
+    padding: 0px !important;
+  }
+
+  .are-you-container {
+    width: 100% !important;
+    padding: 16px;
+  }
+
+  .main-home-bg {
+    margin-top: -15px !important;
+    background-color: white;
+  }
+
+  .home-page-features {
+    margin-top: 20px !important;
+  }
+}

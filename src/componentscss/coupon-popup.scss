@@ -1,0 +1,86 @@
+@import '../scss/variables.scss';
+@import '../scss/media.scss';
+
+.submit-button,
+.submit-button:hover {
+  font-size: 16px;
+  font-weight: 600 !important;
+  letter-spacing: 0.2;
+  color: $white-color !important;
+  width: 100%;
+  background-color: $branding-green-color;
+  padding: 10px;
+  text-decoration: none;
+  border: 0;
+  border-radius: 2px;
+  outline: none;
+  &.invalid {
+    background-color: $branding-red-color;
+  }
+}
+
+div.submit-button,
+div.submit-button:hover {
+  cursor: default;
+}
+
+.coupon-component {
+  .login-popup-modal {
+    max-width: 50%;
+    min-width: 30%;
+    @include mobile-potrait {
+      max-width: 90%;
+      min-width: 90%;
+    }
+    @include tablet-potrait {
+      max-width: 60%;
+      min-width: 60%;
+    }
+  }
+  .login-popup-modal-content {
+    padding-bottom: 7%;
+  }
+  header {
+    margin-bottom: 16px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  input {
+    outline: 0;
+    border: 1px solid $grey-background;
+    height: 40px;
+    padding: 10px;
+    width: 100%;
+    margin-bottom: 12px;
+  }
+
+  .download-coupon {
+    background-color: $branding-green-color;
+    color: $white-color;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 16px 0;
+    font-size: 20px;
+    text-decoration: none;
+    margin-bottom: 16px;
+    border-radius: 2px;
+    &:hover,
+    &:active,
+    &:focus {
+      background-color: $branding-green-color;
+      color: $white-color;
+      text-decoration: none;
+    }
+    @include mobile-potrait {
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      margin: 4px;
+      border-radius: 0;
+      z-index: 2;
+    }
+  }
+}

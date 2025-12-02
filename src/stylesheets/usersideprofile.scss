@@ -1,0 +1,120 @@
+@import '../scss/variables.scss';
+@import '../scss/media.scss';
+@import '../scss/profile.scss';
+
+.user-profile-div {
+  position: fixed;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  width: 19.2%;
+  will-change: transform;
+  z-index: 2;
+  border-right: 1px solid $side-bar-border-color;
+  background-color: $white-color;
+  transition: transform 500ms cubic-bezier(0.5, 0, 0.5, 1);
+  will-change: transform;
+
+  .user-profile-pic-div-name,
+  .user-profile-pic-div {
+    margin-top: 0 !important;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  .user-profile-pic,
+  .user-profile-pic-name {
+    height: 96px;
+    width: 96px;
+    border-radius: 100%;
+  }
+  .user-profile-pic-name {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 42px;
+    font-weight: 500;
+    font-style: normal;
+    font-stretch: normal;
+    color: $white-color;
+    margin-bottom: 0;
+  }
+  .user-name-full,
+  .user-name-full:hover {
+    font-size: 16px;
+    font-weight: 600;
+    font-style: normal;
+    font-stretch: normal;
+    text-align: center;
+    color: $text1;
+    margin-top: 10px;
+    margin-bottom: 0;
+  }
+  .user-connections {
+    flex: 1;
+    margin: auto;
+    border-right: 1px solid $side-bar-border-color;
+    width: 51%;
+    text-align: center;
+    padding: 16px 0;
+  }
+}
+
+.user-name-div {
+  padding-top: 15px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.user-other-details {
+  display: flex;
+  border-bottom: 1px solid #e7edf3;
+  a,
+  a:focus {
+    text-decoration: none;
+  }
+}
+
+.total-posts {
+  margin: auto;
+  width: 49%;
+  text-align: center;
+  padding: 16px 0;
+}
+
+.view-profile-text {
+  font-size: 16px;
+  font-weight: 600;
+  font-style: normal;
+  font-stretch: normal;
+  color: $branding-green-color;
+  text-decoration: none;
+  line-height: 1.5;
+  letter-spacing: 0.1px;
+  margin-bottom: 0;
+  text-align: center;
+}
+
+.view-full-profile {
+  padding: 16px 0;
+}
+
+.user-city {
+  p {
+    margin-bottom: 0;
+  }
+}
+
+.user-speciality {
+  font-size: 14px;
+  font-weight: 300;
+  font-style: normal;
+  font-stretch: normal;
+  color: #aaa8a8;
+  margin-bottom: 0;
+  line-height: 1.71;
+  letter-spacing: 0.1px;
+  text-align: center;
+}
+
+@include user-name-full;

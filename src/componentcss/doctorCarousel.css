@@ -1,0 +1,80 @@
+.carousel-image {
+  height: 96px;
+  width: 96px;
+  border-radius: 50%;
+}
+
+.doctor-card {
+  display: flex !important;
+  flex-direction: column;
+  align-items: center;
+}
+
+.doctor-card .book-appointment-desktop {
+  background-color: transparent;
+}
+
+.doctor-card .book-appointment-desktop button {
+  background: transparent;
+  color: #009b86;
+  border: 1px solid #009b86;
+  padding: 4px 8px;
+}
+
+.doctor-card .recommend-dr-name {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.doctor-card .dr-details-text {
+  font-size: 12px;
+  font-weight: 300;
+  color: #a0a0a0;
+}
+
+.carsouel-details {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 8px 0 8px 0;
+}
+
+.slick-next {
+  right: 0 !important;
+  color: #009b86;
+  z-index: 2;
+}
+
+.slick-prev {
+  left: 0 !important;
+  color: #009b86;
+  z-index: 2;
+}
+
+.slick-prev:before,
+.slick-next:before {
+  opacity: 1 !important;
+  color: #009b86;
+}
+
+.doctor-carousel {
+  background: #ffffff;
+  padding: 8px 0 8px 0;
+  margin-bottom: 16px;
+}
+
+p.carousel-image-name {
+  height: 96px;
+  width: 96px;
+  border-radius: 50%;
+  line-height: 96px;
+  color: #ffffff;
+  font-size: 28px;
+  margin: 0;
+}
+
+@media only screen and (max-width: 767px) {
+  .doctor-card .user-profile-pic-div {
+    margin: auto;
+  }
+}

@@ -1,0 +1,279 @@
+@import '../scss/variables.scss';
+@import '../scss/media.scss';
+
+.user-details-follow {
+  font-size: 12px;
+  font-weight: normal;
+  font-style: normal;
+  font-stretch: normal;
+  line-height: normal;
+  letter-spacing: normal;
+  padding: 8px 12px;
+  color: $branding-red-color;
+  background: $white-color;
+  border: solid 1px $branding-red-color;
+  outline: none;
+  text-decoration: none;
+  transition: all 1s linear;
+  &:hover {
+    color: $branding-red-color;
+  }
+}
+
+.user-specialty {
+  font-size: 14px;
+  font-weight: 300;
+  color: #aaa8a8;
+  font-weight: normal;
+  font-style: normal;
+  font-stretch: normal;
+  line-height: normal;
+  letter-spacing: normal;
+}
+
+.dr-details-section {
+  background-color: $white-color;
+  height: auto;
+  padding-top: 20px;
+  padding-bottom: 20px;
+}
+
+.dr-bio {
+  padding-left: 10px;
+  display: flex;
+}
+
+.dr-post {
+  font-size: 13px;
+  font-weight: normal;
+  line-height: 1.54;
+  color: $subtext1;
+  margin-bottom: 0;
+  padding-left: 10px;
+}
+
+.dr-name {
+  font-size: 22px;
+  font-weight: bold;
+  font-style: normal;
+  font-stretch: normal;
+  line-height: normal;
+  letter-spacing: normal;
+  text-align: left;
+  color: $text1;
+  margin: 0;
+  @include medium-viewport {
+    font-size: 18px;
+  }
+}
+
+.dr-details {
+  display: flex;
+  flex-direction: column;
+  .dr-details-section & {
+    flex: 1;
+  }
+}
+
+.dr-details-text {
+  font-size: 14px;
+  font-weight: normal;
+  font-style: normal;
+  font-stretch: normal;
+  line-height: normal;
+  letter-spacing: normal;
+  text-align: left;
+  margin: 0;
+}
+
+.dr-case-nos {
+  background-color: $grey-background;
+  display: flex;
+}
+.color_change {
+  color: $subtext1;
+}
+
+.font_600 {
+  font-weight: 600;
+}
+
+.no-block {
+  padding: 10px;
+  padding-left: 20px;
+  border-right: 1px solid #ddd;
+  @include medium-viewport {
+    padding-left: 10px;
+  }
+}
+.no-block .no-text {
+  font-size: 18px;
+  font-weight: 500;
+  font-style: normal;
+  font-stretch: normal;
+  line-height: normal;
+  letter-spacing: normal;
+  text-align: left;
+  color: $text1;
+  text-align: left;
+  margin-bottom: 0;
+}
+.no-block .no-head-text {
+  font-size: 14px;
+  font-weight: normal;
+  font-style: normal;
+  font-stretch: normal;
+  line-height: normal;
+  letter-spacing: normal;
+  text-align: left;
+  color: $text1;
+  margin-bottom: 0;
+  text-align: left;
+}
+
+.recent-exp-hospital {
+  font-size: 15px;
+  font-weight: 500;
+  font-style: normal;
+  font-stretch: normal;
+  line-height: 1.33;
+  letter-spacing: normal;
+  text-align: left;
+  color: rgba(0, 0, 0, 0.8);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  padding-left: 10px;
+  margin-bottom: 0;
+}
+
+.dr-detail-bio {
+  width: 100%;
+  height: auto;
+  background-color: $white-color;
+  padding: 15px;
+}
+
+.dr-exp-text {
+  font-size: 13px;
+  font-weight: 300;
+  font-style: normal;
+  font-stretch: normal;
+  line-height: 1.46;
+  letter-spacing: normal;
+  text-align: left;
+  color: #252525;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  margin-bottom: 0;
+}
+
+.dr-exp-container {
+  display: flex;
+}
+
+.exp-icon {
+  width: 13px;
+  height: 12px;
+  object-fit: contain;
+}
+
+.web-dr-img,
+.dr-img-main .profile-pic-option-name {
+  border-radius: 4px;
+  $size: 100px;
+  height: $size;
+  width: $size;
+  &.image-heightened {
+    $size: 120px;
+    height: $size;
+    width: $size;
+  }
+  @include medium-viewport {
+    $size: 76px;
+    height: $size;
+    width: $size;
+    &.image-heightened {
+      $size: 76px;
+      height: $size;
+      width: $size;
+    }
+  }
+}
+
+.dr-img-main {
+  margin-right: 20px;
+  @include medium-viewport {
+    margin-right: 16px;
+  }
+  .profile-pic-option-name {
+    font-size: 32px;
+    font-weight: 500;
+    font-style: normal;
+    font-stretch: normal;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: $white-color;
+    margin: 0;
+    padding: 0;
+    border-radius: 4px;
+  }
+}
+
+.user-leaderboard-stats {
+  margin-top: 4px;
+  display: flex;
+  align-items: center;
+}
+
+.user-leaderboard-badge {
+  margin-left: 4px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.dr-details-text {
+  &.dr-details-specialty {
+    color: $branding-green-color;
+  }
+
+  &.dr-details-locality {
+    color: $subtext1;
+  }
+
+  &.dr-details-leaderboard-rank {
+    color: $text1;
+  }
+}
+
+.book-appointment-desktop {
+  background-color: $white-color;
+  width: 100%;
+  margin-top: 4px;
+  button {
+    border-radius: 2px;
+    background-color: $branding-green-color;
+    color: $white-color;
+    font-size: 14px;
+    font-weight: bold;
+    padding: 8px 12px;
+    outline: none;
+    border: 0;
+    @include medium-viewport {
+      padding: 8px 8px;
+    }
+  }
+}
+
+.specialty-city-linkings {
+  display: flex;
+  flex-direction: column;
+}

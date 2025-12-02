@@ -1,0 +1,103 @@
+.discussion-polls-section {
+  margin: 20px 24px 0;
+}
+
+.discussion-polls-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  width: 100%;
+}
+
+.discussion-polls-list + span {
+  font-size: 0.85em;
+}
+
+.discussion-polls-section .checkmark__circle {
+  stroke-dashoffset: 166;
+  animation: stroke 0.6s cubic-bezier(0.65, 0, 0.45, 1) forwards;
+}
+
+.discussion-polls-section .checkmark {
+  animation: fill 0.4s ease-in-out 0.4s forwards,
+    scale 0.3s ease-in-out 0.9s both;
+}
+
+.discussion-polls-section .checkmark__check {
+  stroke-dashoffset: 48;
+  animation: stroke 0.3s cubic-bezier(0.65, 0, 0.45, 1) 0.8s forwards;
+}
+
+@keyframes stroke {
+  100% {
+    stroke-dashoffset: 0;
+  }
+}
+
+@keyframes scale {
+  0%,
+  100% {
+    transform: none;
+  }
+  50% {
+    transform: scale3d(1.1, 1.1, 1);
+  }
+}
+
+@keyframes fill {
+  100% {
+    box-shadow: inset 0 0 0 30px #009b86;
+  }
+}
+
+.discussion-poll-item-true,
+.discussion-poll-item-false {
+  display: flex;
+  align-items: center;
+  margin-bottom: 0.8em;
+  border-radius: 2px;
+  letter-spacing: 0.3px;
+  font-size: 14px;
+  position: relative;
+}
+
+.discussion-poll-item-true .discussion-poll-shade,
+.discussion-poll-item-false .discussion-poll-shade {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  z-index: 1;
+  transition: width 1s ease-in;
+}
+
+.discussion-poll-item-true {
+  justify-content: space-between;
+  border: 1px solid #eceff1;
+  padding: 0.3em;
+  background-color: #ffffff;
+}
+
+.discussion-poll-item-true span:nth-child(2) {
+  flex: 1;
+}
+
+.discussion-poll-item-true span {
+  color: #263238;
+  z-index: 2;
+}
+
+.discussion-poll-item-true .discussion-poll-shade {
+  background-color: #eceff1;
+}
+
+.discussion-poll-item-false {
+  justify-content: center;
+  border: 1px solid #009b86;
+  padding: 0.3em 0;
+  cursor: pointer;
+}
+
+.discussion-poll-item-false span {
+  color: #009b86;
+}

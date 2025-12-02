@@ -1,0 +1,23 @@
+@import '../scss/variables.scss';
+@import '../scss/media.scss';
+
+.empty-icon-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  @include var(padding);
+}
+
+.empty-icon-title {
+  font-size: 1.2rem;
+  color: $text1;
+  font-weight: bold;
+  margin: 24px 0 12px;
+}
+
+.empty-icon-subtitle {
+  font-size: 0.8rem;
+  color: $subtext1;
+  text-align: center;
+}

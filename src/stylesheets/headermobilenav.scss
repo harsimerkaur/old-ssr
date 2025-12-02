@@ -1,0 +1,54 @@
+@import '../scss/variables.scss';
+@import '../scss/media.scss';
+
+.go-back-tab-top {
+  background-color: $branding-green-color;
+  height: 40px;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  @include var(padding-left);
+  @include var(padding-right);
+  #notification-bell-icon g {
+    fill: $white-color;
+    stroke: $white-color;
+  }
+}
+
+.header-mobile-nav-left-side {
+  display: flex;
+  align-items: center;
+  .arrow-left.blinking-blinking::after {
+    $commons: 8px;
+    height: $commons;
+    width: $commons;
+    left: 0;
+    top: calc(#{$commons} * -1);
+  }
+}
+
+.curofy-logo-goback {
+  width: 200px;
+  height: 22px;
+  object-fit: contain;
+  float: left;
+}
+
+.curofy-login-go-back {
+  position: relative;
+  display: inline-block;
+  border: 1px solid $white-color;
+  border-radius: 4px;
+  padding: 3px 8px;
+  &.blinking-blinking {
+    &::after {
+      right: -20%;
+    }
+  }
+  p {
+    margin: 0;
+    color: $white-color;
+    font-weight: 700;
+  }
+}

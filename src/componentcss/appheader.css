@@ -1,0 +1,84 @@
+.app-header {
+  background-color: #009b86;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 12px 0;
+  position: relative;
+}
+
+.app-header-arrow-container {
+  margin-left: 24px;
+  margin-left: var(--right-left-padding, 24px);
+}
+
+@media only screen and (max-width: 992px) {
+  .app-header-arrow-container {
+    margin-left: 24px;
+    margin-left: var(--right-left-padding, 24px);
+  }
+}
+
+@media only screen and (max-width: 767px) {
+  .app-header-arrow-container {
+    margin-left: 16px;
+    margin-left: var(--right-left-padding, 16px);
+  }
+}
+
+.app-header-text-container {
+  flex: 1;
+  margin-right: 24px;
+  margin-right: var(--right-left-padding, 24px);
+}
+
+@media only screen and (max-width: 992px) {
+  .app-header-text-container {
+    margin-right: 24px;
+    margin-right: var(--right-left-padding, 24px);
+  }
+}
+
+@media only screen and (max-width: 767px) {
+  .app-header-text-container {
+    margin-right: 16px;
+    margin-right: var(--right-left-padding, 16px);
+  }
+}
+
+.app-header-text {
+  font-size: 18px;
+  font-weight: normal;
+  font-style: normal;
+  font-stretch: normal;
+  line-height: normal;
+  letter-spacing: -0.4px;
+  text-align: center;
+  color: #ffffff;
+  margin-bottom: 0;
+}
+
+.arrow-left {
+  border: 1px solid #ffffff;
+  border-width: 0 0 3px 3px;
+  width: 0;
+  line-height: 0;
+  font-size: 0;
+  padding: 4px;
+  transform: rotate(45deg);
+}
+
+.app-header-fixed {
+  display: none;
+}
+
+@media only screen and (max-width: 767px) {
+  .app-header-fixed {
+    display: block;
+    width: 100%;
+    position: fixed;
+    top: 0;
+    z-index: 1000;
+  }
+}

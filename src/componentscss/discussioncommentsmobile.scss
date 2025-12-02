@@ -1,0 +1,37 @@
+@import '../scss/variables.scss';
+@import '../scss/media.scss';
+
+// details regarding to discussion, no of likes and answers
+.discussion-comment-details {
+  display: none;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 12px;
+  padding-top: 12px;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+  @include medium-viewport {
+    display: flex;
+  }
+}
+
+.discussion-name-count-answer,
+.discussion-count-likes {
+  font-size: 14px;
+  font-weight: 300;
+  font-style: normal;
+  font-stretch: normal;
+  line-height: 1.5;
+  letter-spacing: 0.1px;
+  color: #44566c;
+  margin-bottom: 0;
+}
+
+.discussion-count-likes {
+  color: $branding-green-color;
+  cursor: pointer;
+}
+
+.discussion-name-count-answer {
+  width: 80%;
+  margin: 0;
+}

@@ -1,0 +1,77 @@
+.generic-form-component {
+  background: #ffffff;
+}
+
+.generic-form-component form {
+  padding: 24px;
+  padding: var(--right-left-padding, 24px);
+  margin-bottom: 16px;
+}
+
+@media only screen and (max-width: 992px) {
+  .generic-form-component form {
+    padding: 24px;
+    padding: var(--right-left-padding, 24px);
+  }
+}
+
+@media only screen and (max-width: 767px) {
+  .generic-form-component form {
+    padding: 16px;
+    padding: var(--right-left-padding, 16px);
+  }
+}
+
+.generic-form-component form input {
+  outline: 0;
+  border: 1px solid #eceff1;
+  height: 40px;
+  padding: 10px;
+  margin: 0;
+}
+
+.flex-loan-row .generic-form-component form input {
+  margin-right: 8px;
+}
+
+.generic-form-component form select {
+  outline: 0;
+}
+
+.flex-loan {
+  display: flex;
+  flex-direction: column;
+  padding-top: 8px;
+  padding-bottom: 8px;
+}
+
+.flex-loan-row {
+  display: flex;
+  padding-top: 8px;
+  padding-bottom: 8px;
+  align-items: center;
+}
+
+.submit-button,
+.submit-button:hover {
+  font-size: 16px;
+  font-weight: 600 !important;
+  letter-spacing: 0.2px;
+  color: #ffffff !important;
+  width: 100%;
+  background-color: #009b86;
+  padding: 10px;
+  text-decoration: none;
+  border: 0;
+  border-radius: 2px;
+  outline: none;
+}
+
+div.submit-button,
+div.submit-button:hover {
+  cursor: default;
+}
+
+.font-color-263832 {
+  color: #263238 !important;
+}

@@ -1,0 +1,22 @@
+@import '../scss/media.scss';
+@import '../scss/variables.scss';
+
+.clinic-gallery {
+  display: flex;
+  overflow: scroll;
+  margin-bottom: 16px;
+}
+
+.clinic-pic {
+  width: 65px;
+  height: 65px;
+  border: 1px solid $grey-background;
+  padding: 0 !important;
+  cursor: pointer;
+}
+.clinic-pic-div {
+  margin-right: 16px;
+  &:last-of-type {
+    margin-right: 0;
+  }
+}

@@ -1,0 +1,54 @@
+@import '../scss/variables.scss';
+@import '../scss/media.scss';
+
+.user-details-card-wrapper {
+  width: 100%;
+  background-color: $white-color;
+  box-shadow: $feed-card-box-shadow;
+  border-radius: $feed-card-border-radius;
+  padding: 8px 12px;
+  margin-bottom: 16px;
+}
+
+.user-details-card-wrapper > div {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.user-details-card-left-side,
+.user-language-section-left {
+  flex: 3;
+  @include medium-viewport {
+    flex: 1;
+  }
+}
+
+.user-details-card-right-side,
+.user-language-section-right {
+  flex: 1;
+  @include medium-viewport {
+    flex: initial;
+  }
+}
+
+.user-details-card-right-side {
+  font-size: 14px;
+  color: $subtext1;
+}
+
+.user-details-card-left-side {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+
+.user-details-card-followers {
+  font-weight: bold;
+  color: $text1;
+}
+
+.user-details-card-upper {
+  padding-bottom: 4px;
+}

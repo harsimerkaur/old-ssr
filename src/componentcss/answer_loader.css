@@ -1,0 +1,157 @@
+.discussion-answer-loader {
+  height: 20px;
+  margin: 2% 0;
+  display: flex;
+  align-items: center;
+}
+
+.blob {
+  width: 1rem;
+  height: 1rem;
+  background: #009b86;
+  border-radius: 50%;
+  position: absolute;
+  left: calc(50% - 1rem);
+  box-shadow: 0 0 1rem rgba(255, 255, 255, 0.25);
+}
+
+.blob-2 {
+  animation: animate-to-2 1.5s infinite;
+}
+
+.blob-3 {
+  animation: animate-to-3 1.5s infinite;
+}
+
+.blob-1 {
+  animation: animate-to-1 1.5s infinite;
+}
+
+.blob-4 {
+  animation: animate-to-4 1.5s infinite;
+}
+
+.blob-0 {
+  animation: animate-to-0 1.5s infinite;
+}
+
+.blob-5 {
+  animation: animate-to-5 1.5s infinite;
+}
+
+@keyframes animate-to-2 {
+  25%,
+  75% {
+    transform: translateX(-1.5rem) scale(0.75);
+  }
+  95% {
+    transform: translateX(0rem) scale(1);
+  }
+}
+
+@keyframes animate-to-3 {
+  25%,
+  75% {
+    transform: translateX(1.5rem) scale(0.75);
+  }
+  95% {
+    transform: translateX(0rem) scale(1);
+  }
+}
+
+@keyframes animate-to-1 {
+  25% {
+    transform: translateX(-1.5rem) scale(0.75);
+  }
+  50%,
+  75% {
+    transform: translateX(-4.5rem) scale(0.6);
+  }
+  95% {
+    transform: translateX(0rem) scale(1);
+  }
+}
+
+@keyframes animate-to-4 {
+  25% {
+    transform: translateX(1.5rem) scale(0.75);
+  }
+  50%,
+  75% {
+    transform: translateX(4.5rem) scale(0.6);
+  }
+  95% {
+    transform: translateX(0rem) scale(1);
+  }
+}
+
+@keyframes animate-to-0 {
+  25% {
+    transform: translateX(-1.5rem) scale(0.75);
+  }
+  50% {
+    transform: translateX(-4.5rem) scale(0.6);
+  }
+  75% {
+    transform: translateX(-7.5rem) scale(0.5);
+  }
+  95% {
+    transform: translateX(0rem) scale(1);
+  }
+}
+
+@keyframes animate-to-5 {
+  25% {
+    transform: translateX(1.5rem) scale(0.75);
+  }
+  50% {
+    transform: translateX(4.5rem) scale(0.6);
+  }
+  75% {
+    transform: translateX(7.5rem) scale(0.5);
+  }
+  95% {
+    transform: translateX(0rem) scale(1);
+  }
+}
+
+.lds-ring {
+  display: inline-block;
+  position: relative;
+  width: 64px;
+  height: 64px;
+}
+
+.lds-ring div {
+  box-sizing: border-box;
+  display: block;
+  position: absolute;
+  width: 51px;
+  height: 51px;
+  margin: 6px;
+  border: 6px solid #009b86;
+  border-radius: 50%;
+  animation: lds-ring 1.2s cubic-bezier(0.5, 0, 0.5, 1) infinite;
+  border-color: #009b86 transparent transparent transparent;
+}
+
+.lds-ring div:nth-child(1) {
+  animation-delay: -0.45s;
+}
+
+.lds-ring div:nth-child(2) {
+  animation-delay: -0.3s;
+}
+
+.lds-ring div:nth-child(3) {
+  animation-delay: -0.15s;
+}
+
+@keyframes lds-ring {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}

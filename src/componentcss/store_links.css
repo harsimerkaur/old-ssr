@@ -1,0 +1,35 @@
+.store-links__more-text {
+  font-weight: 500;
+  font-size: 20px;
+  color: #263238;
+}
+
+.store-links__unlock-text {
+  font-weight: 300;
+  font-size: 14px;
+  color: #263238;
+}
+
+.store-links__div {
+  margin-top: 20px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  grid-gap: 0.8em;
+}
+
+.store-links__play-store img,
+.store-links__app-store img {
+  width: 100%;
+}
+
+.app-link-container {
+  display: flex;
+  width: 100%;
+}
+
+@media only screen and (max-width: 767px) {
+  .app-link-container {
+    display: block;
+    margin-top: 4%;
+  }
+}

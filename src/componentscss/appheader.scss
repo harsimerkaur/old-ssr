@@ -1,0 +1,49 @@
+@import '../scss/variables.scss';
+@import '../scss/media.scss';
+@import '../scss/helpers.scss';
+
+.app-header {
+  background-color: $branding-green-color;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 12px 0;
+  position: relative;
+}
+
+.app-header-arrow-container {
+  @include var(margin-left);
+}
+
+.app-header-text-container {
+  flex: 1;
+  @include var(margin-right);
+}
+
+.app-header-text {
+  font-size: 18px;
+  font-weight: normal;
+  font-style: normal;
+  font-stretch: normal;
+  line-height: normal;
+  letter-spacing: -0.4px;
+  text-align: center;
+  color: $white-color;
+  margin-bottom: 0;
+}
+
+.arrow-left {
+  @include arrow-left-header;
+}
+
+.app-header-fixed {
+  display: none;
+  @include medium-viewport {
+    display: block;
+    width: 100%;
+    position: fixed;
+    top: 0;
+    z-index: 1000;
+  }
+}

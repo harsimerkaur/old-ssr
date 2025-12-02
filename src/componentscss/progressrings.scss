@@ -1,0 +1,16 @@
+@import '../scss/variables.scss';
+@import '../scss/media.scss';
+
+.circle-background,
+.circle-progress {
+  fill: none;
+}
+
+.circle-background {
+  stroke: $grey-background;
+}
+
+.circle-text {
+  font-size: 0.8rem;
+  font-weight: bold;
+}

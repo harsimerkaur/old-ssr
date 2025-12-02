@@ -1,0 +1,29 @@
+@import '../scss/variables.scss';
+@import '../scss/media.scss';
+
+.user-reg-details-section {
+  background-color: $white-color;
+}
+
+.otp-fill {
+  width: 100%;
+  display: flex;
+  border: solid 1px #ebebeb;
+  justify-content: space-between;
+  overflow: hidden;
+  height: 48px;
+  border-radius: 2px;
+}
+
+.buttonload {
+  background-color: $branding-green-color;
+  border: 0;
+  color: $white-color;
+  padding: 12px 24px;
+  font-size: 16px;
+  width: 100%;
+}
+
+.left_arrow {
+  margin-bottom: 16px;
+}

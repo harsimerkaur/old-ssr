@@ -1,0 +1,70 @@
+@import '../scss/variables.scss';
+@import '../scss/media.scss';
+
+$paginator-border: #dadee1;
+
+.pagination {
+  display: inline-block;
+  padding-left: 15px;
+  padding-right: 15px;
+  border-radius: 4px;
+  margin-top: 20px;
+  li {
+    display: inline-block;
+  }
+}
+
+.pagination > .active > a,
+.pagination > .active > a:focus,
+.pagination > .active > a:hover,
+.pagination > .active > span,
+.pagination > .active > span:focus,
+.pagination > .active > span:hover {
+  z-index: 3;
+  color: $white-color;
+  cursor: default;
+  background-color: $branding-green-color;
+  border-color: $branding-green-color;
+}
+
+.pagination > li > a,
+.pagination > li > span {
+  position: relative;
+  float: left;
+  padding: 8px;
+  margin-left: -1px;
+  line-height: normal;
+  color: $branding-green-color;
+  text-decoration: none;
+  background-color: $white-color;
+  border: solid 1px $paginator-border;
+  &:hover {
+    color: $branding-green-color;
+  }
+}
+
+.pagination > li:first-child > a,
+.pagination > li:first-child > span {
+  margin-left: 0;
+  border-top-left-radius: 4px;
+  border-bottom-left-radius: 4px;
+}
+
+.pagination > li:last-child > a,
+.pagination > li:last-child > span {
+  margin-left: 0;
+  border-top-right-radius: 4px;
+  border-bottom-right-radius: 4px;
+}
+
+.pagination > .disabled > a,
+.pagination > .disabled > a:focus,
+.pagination > .disabled > a:hover,
+.pagination > .disabled > span,
+.pagination > .disabled > span:focus,
+.pagination > .disabled > span:hover {
+  color: #777;
+  cursor: not-allowed;
+  background-color: $white-color;
+  border-color: $paginator-border;
+}

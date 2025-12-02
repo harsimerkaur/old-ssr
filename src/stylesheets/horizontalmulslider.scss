@@ -1,0 +1,22 @@
+@import '../scss/variables.scss';
+@import '../scss/media.scss';
+
+.horizontal-multiple-slider-wrapper {
+  background: $white-color;
+  padding: 8px 0 16px;
+}
+
+.horizontal-multiple-slider-child {
+  @include var(padding-right);
+  .horizontal-multiple-slider-wrapper[data-childrencount='1'] & {
+    @include var(padding-left);
+  }
+  > * {
+    border: 1px solid $grey-border;
+    border-radius: 4px;
+    box-shadow: 0 0 12px 2px $grey-border;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+  }
+}

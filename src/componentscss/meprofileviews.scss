@@ -1,0 +1,29 @@
+@import '../scss/variables.scss';
+@import '../scss/media.scss';
+
+.me-profile-views {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 8px 0;
+  background: $white-color;
+}
+
+.me-profile-views-button {
+  border: 1px solid $branding-green-color;
+  border-radius: 2px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 4px 0;
+  color: $branding-green-color;
+  width: 50%;
+  svg {
+    height: 24px;
+    width: 20px;
+    margin-right: 8px;
+    path {
+      stroke: $branding-green-color;
+    }
+  }
+}

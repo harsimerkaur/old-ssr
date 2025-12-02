@@ -1,0 +1,53 @@
+.discussion-comment-details {
+  display: none;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 12px;
+  padding-top: 12px;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+}
+
+@media only screen and (max-width: 767px) {
+  .discussion-comment-details {
+    display: flex;
+  }
+}
+
+.discussion-name-count-answer,
+.discussion-count-likes {
+  font-size: 14px;
+  font-weight: 300;
+  font-style: normal;
+  font-stretch: normal;
+  line-height: 1.5;
+  letter-spacing: 0.1px;
+  color: #44566c;
+  margin-bottom: 0;
+}
+
+.discussion-count-likes {
+  color: #009b86;
+  cursor: pointer;
+}
+
+.discussion-name-count-answer {
+  width: 80%;
+  margin: 0;
+}
+.discussion-comment-details.drug-actions-details {
+  justify-content: start;
+  padding: 0.5rem 0;
+  border-bottom: none !important;
+}
+.discussion-comment-details.drug-actions-details p.num-of-views,
+.discussion-comment-details.drug-actions-details p.discussion-count-likes,
+.discussion-comment-details.drug-actions-details
+  p.discussion-name-count-answer {
+  font-style: normal;
+  font-weight: normal;
+  font-size: 12px;
+  line-height: 16px;
+  color: #afafaf;
+  margin: 0;
+  width: auto;
+}

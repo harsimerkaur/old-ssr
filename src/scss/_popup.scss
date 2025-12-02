@@ -1,0 +1,17 @@
+@import 'variables.scss';
+
+@mixin popup-container {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 1004;
+  background: $popup-background;
+  pointer-events: none;
+  opacity: 0;
+  transform: scale(1);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}

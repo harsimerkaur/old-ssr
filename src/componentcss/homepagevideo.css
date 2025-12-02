@@ -1,0 +1,65 @@
+.mac {
+  /*839*482*/
+  width: 839px;
+  height: 482px;
+  background-image: url('https://curofy-static.s3.amazonaws.com/web/images/main/macbook.png');
+  margin: auto;
+  position: relative;
+}
+
+@media only screen and (max-width: 992px) {
+  .mac {
+    width: 839px;
+    height: 200px;
+    background-image: none;
+    margin: auto;
+    position: initial;
+  }
+}
+
+@media only screen and (max-width: 767px) {
+  .mac {
+    background-image: none;
+    width: 100%;
+    height: auto;
+  }
+}
+
+.videoDiv {
+  width: 615px;
+  height: 384px;
+  background: white;
+  position: absolute;
+  top: 35px;
+  left: 113px;
+}
+
+@media only screen and (max-width: 767px) {
+  .videoDiv {
+    width: 100%;
+    height: auto;
+    left: 0;
+  }
+}
+
+.align-center {
+  text-align: center !important;
+}
+
+.video-container {
+  position: relative;
+  padding-bottom: 57.675%;
+  padding-top: 30px;
+  height: 0;
+  overflow: hidden;
+}
+
+.video-container iframe,
+.video-container object,
+.video-container embed {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}

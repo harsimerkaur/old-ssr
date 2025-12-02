@@ -1,0 +1,87 @@
+@import '../scss/variables.scss';
+@import '../scss/media.scss';
+
+.header-filter-not-logged-in-mobile {
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  padding: 0;
+}
+
+.header-filter-not-logged-in-box {
+  width: 100%;
+  cursor: pointer;
+  background-color: $grey-background;
+  border-radius: 4px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-size: 16px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  font-weight: normal;
+  padding: 10px;
+  color: #6c6c73c7;
+}
+
+.header-filter-not-logged-in-search {
+  $dimensions: 1rem;
+  width: 1rem;
+  height: 1rem;
+  margin-right: 12px;
+}
+
+.header-filter-not-logged-in-box-searches {
+  height: 100vh;
+  width: 100%;
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  top: 0;
+  background: $white-color;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+}
+
+$svg-dimensions: 18px;
+
+.header-filter-search-headers {
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  padding: 20px 16px;
+  &::after {
+    content: '';
+    flex: 1;
+  }
+}
+
+.header-filter-search-cross {
+  flex: 1;
+  svg {
+    width: $svg-dimensions;
+    height: $svg-dimensions;
+    stroke-width: 4px;
+    line {
+      $cross-color: #787887;
+      fill: $cross-color;
+      stroke: $cross-color;
+    }
+  }
+}
+
+.header-filter-search-title {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 20px;
+  font-weight: bold;
+  color: $branding-green-color;
+  height: 100%;
+  margin-right: 16px;
+}

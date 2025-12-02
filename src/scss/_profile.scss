@@ -1,0 +1,26 @@
+@import 'variables';
+@import 'media';
+
+@mixin user-name-full {
+  .user-name-full {
+    line-height: 1.4;
+    letter-spacing: 0.1px;
+    @include tablet-potrait {
+      font-size: 14px;
+    }
+  }
+
+  .user-name-full,
+  .user-name-full:hover {
+    font-size: 20px;
+    font-weight: normal;
+    font-style: normal;
+    font-stretch: normal;
+    font-style: normal;
+    font-stretch: normal;
+    text-align: center;
+    color: $text1;
+    margin-top: 10px;
+    margin-bottom: 0;
+  }
+}

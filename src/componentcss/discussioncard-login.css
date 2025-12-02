@@ -1,0 +1,155 @@
+.login-popup-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 1004;
+  background: rgba(0, 0, 0, 0.68);
+  pointer-events: none;
+  opacity: 0;
+  transform: scale(1);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.login-popup-modal {
+  position: fixed;
+  max-width: 30%;
+  top: 50%;
+  left: 50%;
+  z-index: 1004;
+  transform: translate(-50%, -50%) scale(0.5);
+  pointer-events: none;
+  opacity: 0;
+  background-color: #ffffff;
+  border-radius: 0.7%;
+}
+
+@media only screen and (max-width: 767px) {
+  .login-popup-modal {
+    min-width: 50%;
+    max-height: 100vh;
+  }
+}
+
+@media only screen and (max-width: 576px) {
+  .login-popup-modal {
+    min-width: 90%;
+    max-height: 100vh;
+  }
+}
+
+#login-popup-checkbox {
+  display: none;
+}
+
+#login-popup-checkbox:checked ~ .login-popup-overlay {
+  pointer-events: auto;
+  opacity: 1;
+}
+
+#login-popup-checkbox:checked ~ .login-popup-modal {
+  pointer-events: auto;
+  opacity: 1;
+  transform: translate(-50%, -50%) scale(1);
+  transition: transform 0.5s ease, opacity 0.5s ease;
+  transition-delay: 0.1s;
+}
+
+.svg-button {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  height: 30px;
+  width: 30px;
+  line-height: 30px;
+  border: 0;
+  outline: none;
+  background-color: transparent;
+}
+
+@media only screen and (max-width: 767px) {
+  .svg-button {
+    width: 35px;
+  }
+}
+
+@media only screen and (max-width: 576px) {
+  .svg-button {
+    width: 35px;
+  }
+}
+
+.svg-button line {
+  stroke-width: 5;
+  opacity: 0.6;
+}
+
+.svg-button:hover > svg g * {
+  opacity: 0.8;
+}
+
+.login-popup-modal-content {
+  padding-top: 7%;
+  padding-bottom: 10%;
+  padding-left: 7%;
+  padding-right: 7%;
+}
+
+.login-popup-modal-content header {
+  margin-bottom: 30px;
+}
+
+.login-popup-modal-content .header-text-top {
+  color: #78909c;
+  margin-bottom: 0;
+}
+
+.login-popup-modal-content .header-text-top-bold {
+  margin-bottom: 4px;
+}
+
+.login-popup-modal-content .form {
+  margin: 0;
+}
+
+.login-popup-modal-content .app-link-container {
+  margin-top: 0;
+}
+
+.login-new form {
+  text-align: center;
+}
+
+.login-new button.button_submit,
+button.button_submit:hover {
+  color: #ffffff;
+  width: 100%;
+  border-radius: 2px;
+  cursor: pointer;
+  outline: none;
+}
+
+.terms_and_condition {
+  font-size: 12px;
+  text-align: left;
+  color: #b0bec5;
+  margin: 0;
+}
+
+.terms_and_condition > span {
+  font-size: 12px;
+  text-align: left;
+  color: #009b86;
+}
+
+.buttonload {
+  background-color: #009b86;
+  border: 0;
+  color: #ffffff;
+  padding: 12px 24px;
+  font-size: 16px;
+  width: 100%;
+}

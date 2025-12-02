@@ -1,0 +1,55 @@
+.education-list-component {
+  padding-top: 10px;
+  padding-right: 10px;
+}
+
+.user-education {
+  margin-bottom: 12px;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+}
+
+.user-education:last-of-type {
+  margin-bottom: 0;
+}
+
+.user-education p {
+  margin: 0;
+}
+
+.education-institue {
+  font-size: 14px;
+  font-weight: bold;
+  line-height: normal;
+  color: rgba(0, 0, 0, 0.8);
+  word-break: break-word;
+  margin-bottom: 2px;
+}
+
+.education-degree {
+  font-size: 14px;
+  color: #78909c;
+  text-align: left;
+  font-weight: normal;
+  margin-bottom: 2px;
+}
+
+.education-time-location {
+  font-size: 14px;
+  color: #78909c;
+  text-align: left;
+  font-weight: 400;
+}
+
+.education-radios {
+  outline: none;
+  border: none;
+}
+
+input[type='radio'] {
+  margin-right: 12px;
+  height: 12px;
+  border: none;
+  width: auto !important;
+}

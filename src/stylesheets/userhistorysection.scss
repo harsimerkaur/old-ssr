@@ -1,0 +1,40 @@
+@import '../scss/variables.scss';
+@import '../scss/media.scss';
+
+.user-details-card-wrapper .user-history-section {
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+}
+
+.user-history-section-left {
+  margin-left: 60px;
+}
+.user-history-section-education,
+.user-history-section-experience {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  margin: 8px 0;
+  svg {
+    $dimensions: 14px;
+    height: $dimensions;
+    width: $dimensions;
+    margin-right: 8px;
+  }
+}
+
+.user-history-section-education-name,
+.user-history-section-experience-name {
+  color: #757677;
+  p {
+    margin: 0;
+    &:nth-child(1) {
+      font-size: 14px;
+      font-weight: bold;
+    }
+    &:nth-child(2) {
+      font-size: 12px;
+    }
+  }
+}

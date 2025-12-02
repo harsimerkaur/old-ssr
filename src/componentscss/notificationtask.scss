@@ -1,0 +1,6 @@
+@import '../scss/variables.scss';
+@import '../scss/media.scss';
+
+.notification-task-body {
+  @include var(padding);
+}

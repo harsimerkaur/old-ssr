@@ -1,0 +1,6 @@
+@import '../scss/variables.scss';
+@import '../scss/media.scss';
+
+.images_notifications {
+  @include var(margin-right);
+}

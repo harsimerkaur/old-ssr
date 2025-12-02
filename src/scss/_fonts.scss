@@ -1,0 +1,30 @@
+@font-face {
+  font-family: 'ProximaNova';
+  src: url('../font/proximanova/ProximaNovaSemibold.eot');
+  src: url('../font/proximanova/ProximaNovaSemibold.woff2') format('woff2'),
+    url('../font/proximanova/ProximaNovaSemibold.woff') format('woff'),
+    url('../font/proximanova/ProximaNovaSemibold.ttf') format('truetype'),
+    url('../font/proximanova/ProximaNovaSemibold.svg') format('svg');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'ProximaNova';
+  src: url('../font/proximanova/ProximaNovaRegular.eot');
+  src: url('../font/proximanova/ProximaNovaRegular.woff2') format('woff2'),
+    url('../font/proximanova/ProximaNovaRegular.woff') format('woff'),
+    url('../font/proximanova/ProximaNovaRegular.ttf') format('truetype'),
+    url('../font/proximanova/ProximaNovaRegular.svg') format('svg');
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+/*
+  .eot -> IE9 Compact modes
+  .eot?#iefix -> IE6 - IE8
+  ttf -> Safari, Android, iOS
+  svg -> Legacy iOS
+*/

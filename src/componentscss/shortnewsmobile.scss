@@ -1,0 +1,35 @@
+@import '../scss/variables.scss';
+@import '../scss/media.scss';
+@import '../scss/helpers.scss';
+
+.short-news-content {
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.short-news-lower-region {
+  justify-self: flex-end;
+}
+
+.short-news-full-description {
+  display: block;
+}
+
+.short-news-mobile {
+  position: relative;
+}
+
+.top-back-header-btn {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background-color: rgba(0, 0, 0, 0.4);
+  padding: 16px;
+  z-index: 2;
+}
+
+.arrow-left {
+  @include arrow-left-header;
+}

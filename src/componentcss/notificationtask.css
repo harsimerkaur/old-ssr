@@ -1,0 +1,18 @@
+.notification-task-body {
+  padding: 24px;
+  padding: var(--right-left-padding, 24px);
+}
+
+@media only screen and (max-width: 992px) {
+  .notification-task-body {
+    padding: 24px;
+    padding: var(--right-left-padding, 24px);
+  }
+}
+
+@media only screen and (max-width: 767px) {
+  .notification-task-body {
+    padding: 16px;
+    padding: var(--right-left-padding, 16px);
+  }
+}

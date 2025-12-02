@@ -1,0 +1,30 @@
+.login-new form {
+  text-align: center;
+}
+
+.login-new > form {
+  margin-top: 20px;
+}
+
+.terms_and_condition {
+  font-size: 12px;
+  text-align: left;
+  color: #b0bec5;
+  margin: 0;
+}
+
+.terms_and_condition > span {
+  font-size: 12px;
+  text-align: left;
+  color: #009b86;
+}
+
+.terms_and_condition > a span {
+  font-size: 12px;
+  text-align: left;
+  color: #009b86;
+}
+
+.padding_all_30 {
+  padding: 30px;
+}

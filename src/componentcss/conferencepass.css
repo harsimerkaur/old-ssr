@@ -1,0 +1,77 @@
+.header-text-top-bold {
+  font-size: 18px;
+}
+
+#login-popup-checkbox:checked ~ .login-popup-modal {
+  max-height: 80vh;
+  overflow-y: scroll;
+  -ms-overflow-style: none;
+}
+
+.coupon-component .login-popup-modal-content {
+  padding-top: 12%;
+}
+
+.select-education,
+.add-education {
+  margin-bottom: 16px;
+  border-bottom: 1px solid #eceff1;
+  cursor: pointer;
+}
+
+.select-education-header,
+.add-education-header,
+.access-code-input-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 16px;
+}
+
+.access-code-input-header {
+  margin-bottom: 12px;
+}
+
+.false > .educations-list-component,
+.false > .educations-entries-component {
+  display: none;
+}
+
+.true > .educations-list-component,
+.true > .educations-entries-component {
+  display: block;
+}
+
+.select-education svg,
+.add-education svg {
+  cursor: pointer;
+}
+
+.select-education.false,
+.add-education.false {
+  opacity: 0.5;
+}
+
+.select-education.true,
+.add-education.true {
+  opacity: 1;
+}
+
+.select-education.false svg,
+.add-education.false svg {
+  transform: scale(-1, 1);
+}
+
+.select-education.true svg,
+.add-education.true svg {
+  transform: scale(1, -1);
+}
+
+.submit-button.invalid,
+.submit-button:hover.invalid {
+  background-color: #f87060;
+  font-size: 14px;
+  white-space: pre-wrap;
+}

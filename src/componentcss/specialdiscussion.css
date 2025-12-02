@@ -1,0 +1,49 @@
+.discussion-special-text-container {
+  display: flex;
+  align-items: center;
+  padding-top: 8px;
+}
+
+.discussion-special-text-icon {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 16px;
+  position: absolute;
+  left: 0;
+  padding: 0 8px 0 calc(calc(16px / 2) + calc(8px / 2));
+  font-size: 12px;
+  background: #009b86;
+  color: #ffffff;
+}
+
+.discussion-special-text-icon::after {
+  content: '';
+  position: absolute;
+  right: -1px;
+  bottom: 0;
+  width: 0;
+  height: 0;
+  border-right: calc(16px / 2) solid white;
+  border-top: calc(16px / 2) solid transparent;
+  border-bottom: calc(16px / 2) solid transparent;
+}
+
+.discussion-special-text-icon ~ .discussion-special-text {
+  margin-left: calc(16px + calc(8px / 2) + 2px);
+  font-size: 12px;
+}
+
+.discussion-special-text {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  font-size: 14px;
+  font-weight: normal;
+  font-style: normal;
+  font-stretch: normal;
+  line-height: 1.71;
+  letter-spacing: 0.1px;
+  color: #a0a0a0;
+  margin: 0;
+}

@@ -1,0 +1,15 @@
+.short-news-ad {
+  height: 100vh;
+  width: 100%;
+  overflow: hidden;
+}
+
+.short-news-ad a,
+.short-news-ad img {
+  width: 100%;
+}
+
+.short-news-ad img {
+  height: 100%;
+  overflow: hidden;
+}

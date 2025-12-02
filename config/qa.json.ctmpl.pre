@@ -1,0 +1,35 @@
+{{ with secret "kv/${PROJECT}/${AWS_ECS_CLUSTER}/${SERVICE}" }}
+{
+  "FIREBASE_CONFIG": {
+    "apiKey": "{{.Data.API_KEY}}",
+    "authDomain": "curofy-4a345.firebaseapp.com",
+    "databaseURL": "https://curofy-4a345.firebaseio.com",
+    "projectId": "curofy-4a345",
+    "storageBucket": "curofy-4a345.appspot.com",
+    "messagingSenderId": "{{.Data.MESSAGING_SENDER_ID}}",
+    "publicVapidKey": "{{.Data.PUBLIC_VAPID_KEY}}",
+    "appId": "{{.Data.APP_ID}}"
+  },
+  "CROSS_LISTING_HEADERS_CONFIG" : {
+    "client_id": "42stdsc9un9ef3ffvl4nnc9mo9",
+    "rg_project_id": "curofystage",
+    "rg_application": "curofy",
+    "rg_application_version": "1",
+    "rg_source": "web"
+  },
+  "STATIC_PATH": "https://ssr-qa-static.curofy.com/",
+  "API_HOST": "https://qa.curofy.com",
+  "MIXPANEL_TOKEN": "{{.Data.MIXPANEL_TOKEN}}",
+  "FB_APP_ID": "{{.Data.FB_APP_ID}}",
+  "CUROFY_URL" : "https://qa.curofy.com",
+  "PROJECT_HOSTNAME" : "qa.curofy.com",
+  "CROSS_BASE_URL_E_CONSULT_LISTING": "https://stage.listing.rgreach.com/new-delhi/all-doctors?e_consult=true",
+  "CROSS_BASE_URL": "https://stage.listing.rgreach.com/",
+  "CROSS_URL": "https://dev.listing.rgreach.com/appointment/book/widget/curofy/{CUROFY_DOCTOR_ID}?source_id=777cf6d0-b390-11e9-b389-2581e399487f",
+  "MANIFEST_FILE": "https://curofy-static.s3-ap-southeast-1.amazonaws.com/web/manifest/manifest.json",
+  "BUGSNAG_ENVIRONMENT": "qa",
+  "BUGSNAG_API_KEY": "081f9a901a26566e992637324ff1cfd7",
+  "GOOGLE_CLIENT_ID": "311897073969-trp991cf04ajuujlq7c1m1sk15k3p0sc.apps.googleusercontent.com",
+  "RG_DOCTOR_LISTING": "https://listing-v2.dev.rgcross.com"
+}
+{{end}}

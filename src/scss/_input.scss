@@ -1,0 +1,26 @@
+@import 'variables';
+
+@mixin input-border {
+  border-radius: 4px;
+  background-color: $white-color;
+  border: solid 1px $grey-border;
+}
+
+@mixin input-font {
+  font-size: 16px;
+  font-weight: normal;
+  font-style: normal;
+  font-stretch: normal;
+  line-height: 1.5;
+  letter-spacing: 0.1px;
+}
+
+@mixin input-box {
+  outline: 0;
+  cursor: text;
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  @include input-border;
+  @include input-font;
+}

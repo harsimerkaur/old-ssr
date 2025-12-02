@@ -1,0 +1,195 @@
+@import '../scss/variables.scss';
+@import '../scss/media.scss';
+
+.short-news {
+  display: flex;
+  flex-direction: column;
+  background: $white-color;
+  background-color: $white-color;
+  width: 100%;
+  box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.12);
+  border-radius: 1.1px;
+  padding: 0;
+  @include var(padding-left);
+  @include var(padding-right);
+  margin-bottom: $padding-16px;
+  transition: opacity 500ms ease-in;
+  & &-header {
+    display: flex;
+    justify-content: space-between;
+    padding: $padding-16px 0;
+  }
+  & &-name {
+    color: #aaa8a8;
+    font-weight: 600;
+  }
+  & &-view-all {
+    color: $branding-green-color;
+  }
+  & &-gallery {
+    position: relative;
+  }
+  & &-video-player {
+    height: 360px !important;
+    width: 100% !important;
+  }
+  & &-video {
+    margin-left: calc(-1 * #{get-media-value(desktop)});
+    margin-right: calc(-1 * #{get-media-value(desktop)});
+    @include large-viewport {
+      margin-left: calc(-1 * #{get-media-value(tablet)});
+      margin-right: calc(-1 * #{get-media-value(tablet)});
+    }
+    @include medium-viewport {
+      margin-left: calc(-1 * #{get-media-value(mobile)});
+      margin-right: calc(-1 * #{get-media-value(mobile)});
+    }
+    margin-bottom: $padding-16px;
+    height: 360px;
+    position: relative;
+  }
+  & &-full-description {
+    color: $text-black-color;
+    font-weight: 300;
+    padding-bottom: $padding-16px;
+    white-space: pre-wrap;
+    border-bottom: 1px solid $grey-border;
+    @include medium-viewport {
+      border-bottom: 0;
+    }
+  }
+  & &-likes {
+    color: #aaa8a8;
+    border-bottom: 0;
+    padding-bottom: 0;
+    @include medium-viewport {
+      padding-bottom: $padding-16px;
+      border-bottom: 1px solid $grey-border;
+    }
+  }
+
+  & &-action-div {
+    display: flex;
+    align-items: center;
+    @include medium-viewport {
+      justify-content: space-evenly;
+    }
+    span {
+      font-size: 14px;
+      font-weight: 600;
+      font-style: normal;
+      font-stretch: normal;
+      line-height: 1.14;
+      letter-spacing: normal;
+      color: $subtext1;
+      fill: $subtext1;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      cursor: pointer;
+      padding: 16px 0;
+      user-select: none;
+      @include medium-viewport {
+        flex: 1;
+      }
+      &:hover {
+        color: $discussion-options-hover;
+        svg,
+        svg g,
+        svg path {
+          fill: $discussion-options-hover;
+        }
+      }
+    }
+    .icon-margin-right {
+      margin-right: 7px;
+    }
+    .visible-medium {
+      display: none;
+      @include medium-viewport {
+        display: flex;
+      }
+    }
+    .is-helpful {
+      color: $branding-green-color;
+      &:hover {
+        color: $branding-green-color;
+        svg path {
+          fill: $branding-green-color;
+        }
+      }
+    }
+    .short-news-whatsapp {
+      flex: 1;
+    }
+    .short-news-action-div-2 {
+      display: flex;
+      justify-content: space-between;
+      flex: 1;
+    }
+
+    @include medium-viewport {
+      width: 100%;
+    }
+  }
+  & &-title {
+    left: 0;
+    right: 0;
+    bottom: 0;
+    color: $white-color;
+    font-size: 24px;
+    font-weight: 600;
+    position: absolute;
+    padding: 16px 16px;
+  }
+  & &-title-video {
+    left: 0;
+    right: 0;
+    bottom: 0;
+    color: $white-color;
+    font-size: 24px;
+    font-weight: 600;
+    position: absolute;
+    padding: $padding-16px $padding-16px;
+    background: $popup-background;
+  }
+  & &-gradient {
+    background-image: linear-gradient(-180deg, rgba(0, 0, 0, 0) 3%, #000 100%);
+    opacity: 0.6;
+    position: absolute;
+    left: 0;
+    top: 0;
+    right: 0;
+    bottom: 0;
+  }
+  & &-gallery-div {
+    position: relative;
+    margin-left: calc(-1 * #{get-media-value(desktop)});
+    margin-right: calc(-1 * #{get-media-value(desktop)});
+    margin-bottom: $padding-16px;
+    @include large-viewport {
+      margin-left: calc(-1 * #{get-media-value(tablet)});
+      margin-right: calc(-1 * #{get-media-value(tablet)});
+    }
+    @include medium-viewport {
+      margin-left: calc(-1 * #{get-media-value(mobile)});
+      margin-right: calc(-1 * #{get-media-value(mobile)});
+    }
+  }
+}
+
+.animation-doing {
+  animation: liking 0.85s cubic-bezier(0.07, 0.65, 0.89, 0.61);
+}
+
+@keyframes liking {
+  0% {
+    transform: scale(1) rotate(5deg);
+  }
+  50% {
+    transform: scale(1.1) rotate(-15deg);
+  }
+  100% {
+    transform: scale(1) rotate(0deg);
+  }
+}

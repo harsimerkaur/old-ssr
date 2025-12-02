@@ -1,0 +1,82 @@
+.Fake-container-new input {
+  border-radius: 2px;
+  height: 48px;
+  font-size: 16px;
+  text-align: left;
+  color: #78909c;
+  outline: none;
+  padding-left: 10px;
+  border: 0;
+  width: 100%;
+}
+
+.resend_otp {
+  border: 0;
+  background-color: #ffffff;
+  color: #009b86;
+  font-weight: 600;
+  outline: none;
+  margin: 0;
+}
+
+.Fake-container-new .mob-check-text {
+  font-size: 14px;
+  text-align: left;
+  color: #263238;
+  padding: 0;
+}
+
+.Fake-container-new .header-text-top-otp {
+  font-size: 22px;
+  text-align: left;
+  margin: 0;
+}
+
+@media only screen and (max-width: 767px) {
+  .Fake-container-new .header-text-top-otp {
+    font-weight: bold;
+    color: #263238;
+  }
+}
+
+.Fake-container-new .user-reg-details-section {
+  padding: 30px;
+}
+
+.login-new form {
+  text-align: center;
+}
+
+.login-new > form {
+  margin-top: 20px;
+}
+
+.header-text-top-otp {
+  font-size: 14px;
+  text-align: center;
+  color: #263238;
+  font-weight: 600;
+}
+
+.mob-check-text {
+  font-size: 12px;
+  text-align: center;
+  color: #78909c;
+  padding: 20px;
+}
+
+@media only screen and (max-width: 767px) {
+  .mob-check-text {
+    padding: 0 30px 30px;
+  }
+}
+
+@media only screen and (max-width: 767px) {
+  .left_arrow > a {
+    color: #263238;
+  }
+}
+
+.header-margin {
+  margin-bottom: 20px;
+}

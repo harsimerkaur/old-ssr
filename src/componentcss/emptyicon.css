@@ -1,0 +1,35 @@
+.empty-icon-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 24px;
+  padding: var(--right-left-padding, 24px);
+}
+
+@media only screen and (max-width: 992px) {
+  .empty-icon-container {
+    padding: 24px;
+    padding: var(--right-left-padding, 24px);
+  }
+}
+
+@media only screen and (max-width: 767px) {
+  .empty-icon-container {
+    padding: 16px;
+    padding: var(--right-left-padding, 16px);
+  }
+}
+
+.empty-icon-title {
+  font-size: 1.2rem;
+  color: #263238;
+  font-weight: bold;
+  margin: 24px 0 12px;
+}
+
+.empty-icon-subtitle {
+  font-size: 0.8rem;
+  color: #78909c;
+  text-align: center;
+}

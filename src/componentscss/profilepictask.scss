@@ -1,0 +1,9 @@
+@import '../scss/variables.scss';
+@import '../scss/media.scss';
+
+.profile-pic-task-content {
+  @include var(padding);
+  h1 {
+    text-align: center;
+  }
+}

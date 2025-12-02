@@ -1,0 +1,13 @@
+.cases-form-wrapper {
+  max-height: 90vh;
+  overflow-y: scroll;
+}
+
+.cases-form-wrapper .modal-header .modal-close-button {
+  margin: 0;
+}
+
+.cases-form-wrapper .modal-body {
+  overflow-y: scroll;
+  max-height: 90vh;
+}

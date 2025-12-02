@@ -1,0 +1,136 @@
+/****** Disease Feed Description card ****/
+.disease-desc-card {
+  display: block;
+  background-color: #ffffff;
+  width: 100%;
+  box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.12);
+  border-radius: 1.1px;
+  padding: 1rem;
+  margin-bottom: 16px;
+  opacity: 1;
+  transition: opacity 500ms ease-in;
+}
+
+.disease-title1 {
+  font-style: normal;
+  font-weight: 500;
+  font-size: 2rem;
+  line-height: 48px;
+  margin: 0;
+}
+.disease-desc {
+  font-style: normal;
+  font-weight: normal;
+  font-size: 16px;
+  line-height: 26px;
+}
+
+.disease-title-2 {
+  font-family: Roboto;
+  font-style: normal;
+  font-weight: 500;
+  font-size: 24px;
+  line-height: 28px;
+}
+
+.disease-alternative-names-heading {
+  font-style: normal;
+  font-weight: 500;
+  font-size: 24px;
+  line-height: 28px;
+  margin: 0;
+  margin-top: 1rem;
+}
+
+.alternate-name-container {
+  display: flex;
+  flex-wrap: wrap;
+  cursor: default;
+}
+.alternate-name-container div span {
+  margin-left: 0px !important;
+}
+
+/***** Feed Tabs CSS *****/
+.tabs-container {
+  display: flex;
+  justify-content: flex-start;
+  background: #fff;
+  padding: 1rem 1rem 0 1rem;
+}
+
+.tab-text {
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 1.25rem;
+  align-items: center;
+  text-align: center;
+  color: #009b86;
+  cursor: pointer;
+  margin-right: 2rem;
+  display: inline-block;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.tab-active {
+  border-bottom: 2px solid #009b86;
+}
+.sticky-tabs {
+  position: fixed;
+  top: 57px;
+  width: 52.2%;
+  z-index: 100;
+  box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.12);
+}
+@media only screen and (max-width: 767px) {
+  .sticky-tabs {
+    top: 41px !important;
+    width: 102.2% !important;
+  }
+}
+
+/***** See More Buttons *****/
+.see-more-container {
+  display: flex;
+  background: #fff;
+  padding: 1.25rem 1rem 1.75rem 1rem;
+  justify-content: center;
+  /* margin-top:-1.25rem; */
+}
+
+.see-more-wrapper {
+  border: 2px solid #009b86;
+  box-sizing: border-box;
+  border-radius: 4px;
+  padding: 0.25rem 2rem;
+}
+
+.see-more-wrapper .see-more-text {
+  font-style: normal;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 26px;
+  color: #009b86;
+  margin-left: 0 !important;
+}
+.doctors-list-white-bg {
+  background-color: #fff;
+}
+
+.doctors-list-container .user-details-card-wrapper:last-child {
+  margin-bottom: 0 !important;
+}
+.disease-page-container .breadcrumb-list-item span {
+  color: #979797 !important;
+  font-size: 1rem !important;
+  font-weight: normal !important;
+}
+
+.disease-page-container.discussion-cards-no-gap .discussion-card-container {
+  margin-bottom: 0px !important;
+}
+
+.disease-page-container .no-more-discussion-indicator {
+  margin-bottom: 1rem !important;
+}

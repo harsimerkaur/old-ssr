@@ -1,0 +1,73 @@
+@import '../scss/variables.scss';
+@import '../scss/media.scss';
+
+.border-btm-1px {
+  border-bottom: 1px solid #eceff1;
+  margin-left: 1px;
+  padding-bottom: 5px;
+  @include mobile-potrait {
+    margin-left: 10px;
+  }
+}
+
+.challenge-icon {
+  width: 45px;
+  height: 45px;
+  background-color: #ffffff;
+  border-radius: 100%;
+}
+
+.challenge-icon-div {
+  padding: 6px;
+  padding-right: 0;
+}
+
+.total-questions-attempted {
+  font-size: 13px;
+  letter-spacing: 0;
+  text-align: left;
+  color: #45bb8b;
+}
+
+.Previous-challenge-topic {
+  font-size: 16px;
+  font-weight: 600;
+  letter-spacing: 0;
+  text-align: left;
+  color: #263238;
+  margin-bottom: 0;
+}
+
+.total-marks {
+  font-size: 13px;
+  letter-spacing: 0;
+  text-align: left;
+  color: #638ef8;
+  padding-left: 24px;
+}
+
+.check-green {
+  border-radius: 100%;
+  background-color: $branding-green-color;
+  color: #ffffff;
+  padding: 2px;
+}
+
+.challenge-cover {
+  display: flex;
+  padding-bottom: 5px;
+}
+
+.Previous-challenge-details {
+  display: inline-flex;
+}
+
+.pre-challenge-details {
+  padding-top: 6px;
+  cursor: pointer;
+}
+
+.all-attempted-sign {
+  padding-top: 20px;
+  padding-left: 10px;
+}

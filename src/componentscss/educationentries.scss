@@ -1,0 +1,20 @@
+@import '../scss/variables.scss';
+@import '../scss/media.scss';
+
+.educations-entries-component {
+  margin-bottom: 16px;
+}
+
+.educations-entries-component input {
+  margin-top: 4px;
+}
+
+.educations-entries-component .end-date {
+  margin-top: 16px;
+}
+
+.present-studying {
+  margin-top: 12px;
+  display: flex;
+  align-items: center;
+}

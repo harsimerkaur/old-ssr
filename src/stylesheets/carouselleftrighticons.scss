@@ -1,0 +1,30 @@
+@import '../scss/media.scss';
+@import '../scss/variables.scss';
+
+$size: 14px;
+$top-value: calc(50% - #{$size});
+
+.carousel-left-right-icons-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: absolute;
+  top: $top-value;
+  transform: translateY(-50%);
+  z-index: 2;
+  box-shadow: 0 12px 40px 0 rgba(0, 0, 0, 0.3);
+  padding: 8px;
+  background: $white-color;
+  border-radius: 100%;
+  cursor: pointer;
+  svg {
+    height: $size;
+    width: $size;
+  }
+  &[data-direction='left'] {
+    left: 0;
+  }
+  &[data-direction='right'] {
+    right: 0;
+  }
+}

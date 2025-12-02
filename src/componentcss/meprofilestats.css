@@ -1,0 +1,51 @@
+.me-profile-completion {
+  margin-bottom: 8px;
+  width: 100%;
+  background: #ffffff;
+  padding: 16px;
+  padding-right: 24px;
+  padding-right: var(--right-left-padding, 24px);
+  padding-left: 24px;
+  padding-left: var(--right-left-padding, 24px);
+  display: flex;
+  align-items: center;
+}
+
+@media only screen and (max-width: 992px) {
+  .me-profile-completion {
+    padding-right: 24px;
+    padding-right: var(--right-left-padding, 24px);
+  }
+}
+
+@media only screen and (max-width: 767px) {
+  .me-profile-completion {
+    padding-right: 16px;
+    padding-right: var(--right-left-padding, 16px);
+  }
+}
+
+@media only screen and (max-width: 992px) {
+  .me-profile-completion {
+    padding-left: 24px;
+    padding-left: var(--right-left-padding, 24px);
+  }
+}
+
+@media only screen and (max-width: 767px) {
+  .me-profile-completion {
+    padding-left: 16px;
+    padding-left: var(--right-left-padding, 16px);
+  }
+}
+
+.me-profile-completion span {
+  margin-left: 8px;
+  color: #263238;
+}
+
+circle {
+  transition: stroke-dashoffset 0.35s;
+  transform: rotate(-90deg);
+  transform-origin: 50% 50%;
+}

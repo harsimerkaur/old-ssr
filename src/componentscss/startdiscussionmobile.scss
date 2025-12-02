@@ -1,0 +1,35 @@
+@import '../scss/variables.scss';
+@import '../scss/media.scss';
+
+.start-discussion-mob {
+  background-color: $white-color;
+  margin-bottom: 16px;
+  display: inline-flex;
+  width: 100%;
+  padding: 8px;
+  @include var(padding-left);
+  @include var(padding-right);
+  align-items: center;
+  .user-profile-pic-div-name {
+    margin-top: 0 !important;
+  }
+  .user-profile-pic-name {
+    margin: 0;
+    margin-right: 12px;
+  }
+  .user-info-pic {
+    margin-right: 12px;
+  }
+}
+
+.post-case-title {
+  flex: 1;
+  font-size: 1rem;
+  color: $text1;
+}
+
+.cam-pic {
+  width: 40px;
+  height: 40px;
+  object-fit: contain;
+}

@@ -1,0 +1,90 @@
+@import '../scss/variables.scss';
+@import '../scss/media.scss';
+
+.sidebar-main-links-wrapper {
+  margin-top: 12px;
+  &:last-of-type {
+    margin-bottom: 12px;
+  }
+}
+
+.sidebar-main-title {
+  text-transform: uppercase;
+  font-size: 0.75rem;
+  color: $subtext1;
+  line-height: 1.5;
+  display: block;
+  padding: 8px;
+  @include var(padding-left);
+  @include var(padding-right);
+}
+
+.sidebar-all-links {
+  font-size: 1rem;
+}
+
+.sidebar-main-link {
+  display: flex;
+  padding: 0;
+  min-height: 40px;
+  @include var(padding-left);
+  @include var(padding-right);
+  align-items: center;
+  color: $text1;
+  &:hover {
+    color: $branding-green-color;
+    background: rgba($branding-green-color, 0.05);
+    .sidebar-main-link-icon * {
+      stroke: $branding-green-color;
+    }
+    .sidebar-main-link-fill * {
+      fill: $branding-green-color;
+    }
+  }
+}
+
+.sidebar-main-link-active {
+  background: rgba($branding-green-color, 0.05);
+  box-shadow: inset 3px 0 0 0 $branding-green-color;
+  color: $branding-green-color;
+  font-weight: bold;
+  .sidebar-main-link-icon * {
+    stroke: $branding-green-color;
+  }
+  .sidebar-main-link-fill * {
+    fill: $branding-green-color;
+  }
+}
+
+.sidebar-main-link-icon {
+  height: 18px;
+  width: 18px;
+  margin-right: 12px;
+  * {
+    stroke: $subtext1;
+  }
+}
+
+.sidebar-main-link-name {
+  font-weight: bold;
+  color: inherit;
+}
+
+.sidebar-all-links {
+  display: flex;
+  flex-direction: column;
+}
+
+.sidebar-main-links-wrapper[data-alignment='row'] .sidebar-all-links {
+  flex-direction: row;
+  flex-wrap: wrap;
+  @include var(padding-left);
+}
+
+.sidebar-main-links-wrapper[data-alignment='row'] .sidebar-main-link {
+  font-size: 14px;
+  color: $text-black-color;
+  padding: 0;
+  padding-right: 8px;
+  min-height: 20px;
+}

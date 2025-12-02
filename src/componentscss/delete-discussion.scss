@@ -1,0 +1,52 @@
+@import '../scss/variables.scss';
+@import '../scss/media.scss';
+@import '../scss/popup.scss';
+
+.delete-discussion-header {
+  font-size: 16px;
+  font-weight: 600;
+  font-style: normal;
+  font-stretch: normal;
+  line-height: 1.25;
+  letter-spacing: 0.1px;
+  color: #44566c;
+}
+
+.delete-discussion-content {
+  font-size: 14px;
+  font-weight: 300;
+  font-style: normal;
+  font-stretch: normal;
+  line-height: 1.43;
+  letter-spacing: 0.1px;
+  color: #44566c;
+}
+
+.delete-discussion-footer {
+  text-transform: uppercase;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  padding: 0;
+  font-size: inherit;
+}
+
+.delete-discussion-cancel,
+.delete-discussion-sure {
+  font-size: 14px;
+  font-weight: bold;
+  font-style: normal;
+  font-stretch: normal;
+  line-height: 3.43;
+  letter-spacing: 1px;
+  cursor: pointer;
+}
+
+.delete-discussion-cancel {
+  color: #9a9a9a;
+  margin-right: 24px;
+}
+
+.delete-discussion-sure {
+  color: #c78283;
+}

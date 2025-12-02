@@ -1,0 +1,79 @@
+@import '../scss/variables.scss';
+@import '../scss/media.scss';
+
+.website-nav-buttons {
+  margin-right: 8px;
+  padding: 8px 8px 8px 16px;
+  @include var(padding-left);
+}
+
+.side-menu-buttons {
+  cursor: pointer;
+  display: block;
+  padding-left: 0;
+  padding-right: 0;
+  background: transparent;
+  outline: none;
+  border: 0;
+}
+
+.side-menu-bar {
+  display: block;
+  height: 2px;
+  width: 20px;
+  margin: 4px auto;
+  background: $text1;
+  transition: transform 0.7s ease;
+}
+
+.website-side-menu {
+  background-color: rgba(black, 0.4);
+  transition: background-color 250ms ease;
+  position: fixed;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  right: 0;
+  z-index: 4;
+  border: 0 solid black;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  height: 100vh;
+}
+
+.website-sidebar-list {
+  box-shadow: rgba(101, 119, 134, 0.2) 0px 0px 8px,
+    rgba(101, 119, 134, 0.25) 0px 1px 3px 1px;
+  min-width: 280px;
+  max-width: 80%;
+  transition: transform 250ms ease;
+  background-color: $white-color;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  overflow: scroll;
+  display: flex;
+  flex-direction: column;
+}
+
+.website-side-menu-transition {
+  &-enter {
+    background-color: rgba(black, 0.6);
+  }
+  &-enter-active {
+    background-color: rgba(black, 0.4);
+  }
+  &-enter .website-sidebar-list {
+    transform: translateX(-100%);
+  }
+  &-enter-active .website-sidebar-list {
+    transform: translateX(0);
+  }
+  &-exit .website-sidebar-list {
+    transform: translateX(0);
+  }
+  &-exit-active .website-sidebar-list {
+    transform: translateX(-100%);
+  }
+}

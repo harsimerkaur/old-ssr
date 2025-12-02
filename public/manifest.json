@@ -1,0 +1,61 @@
+{
+  "short_name": "Curofy",
+  "name": "Curofy - Diagnose and Cure Faster",
+  "description": "India's No.1 Doctor's Network",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "theme_color": "#009b86",
+  "background_color": "#007C6B",
+  "icons": [
+    {
+      "src": "https://media.curofy.com/c_i_48x48.png",
+      "type": "image/png",
+      "sizes": "48x48"
+    },
+    {
+      "src": "https://media.curofy.com/c_i_72x72.png",
+      "type": "image/png",
+      "sizes": "72x72"
+    },
+    {
+      "src": "https://media.curofy.com/c_i_96x96.png",
+      "type": "image/png",
+      "sizes": "96x96"
+    },
+    {
+      "src": "https://media.curofy.com/c_i_144x144.png",
+      "type": "image/png",
+      "sizes": "144x144"
+    },
+    {
+      "src": "https://media.curofy.com/c_i_168x168.png",
+      "type": "image/png",
+      "sizes": "168x168"
+    },
+    {
+      "src": "https://media.curofy.com/c_i_192x192.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "https://media.curofy.com/c_i_512x512.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "permission": ["gcm"],
+  "gcm_sender_id": "664090023288",
+  "prefer_related_applications": true,
+  "related_applications": [
+    {
+      "platform": "play",
+      "url": "https://play.google.com/store/apps/details?id=com.curofy&hl=en",
+      "id": "com.curofy"
+    },
+    {
+      "platform": "itunes",
+      "url": "https://itunes.apple.com/in/app/curofy-discuss-medical-cases/id982223055?mt=8"
+    }
+  ]
+}

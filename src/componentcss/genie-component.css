@@ -1,0 +1,232 @@
+.genie-resource,
+.genie-placeholder,
+.conference-content,
+.conference-session-image,
+.gallery-intersection {
+  margin-bottom: 16px;
+}
+
+.genie-content,
+.genie-placeholder,
+.conference-content {
+  padding: 16px;
+  padding-left: 24px;
+  padding-left: var(--right-left-padding, 24px);
+  padding-right: 24px;
+  padding-right: var(--right-left-padding, 24px);
+}
+
+@media only screen and (max-width: 992px) {
+  .genie-content,
+  .genie-placeholder,
+  .conference-content {
+    padding-left: 24px;
+    padding-left: var(--right-left-padding, 24px);
+  }
+}
+
+@media only screen and (max-width: 767px) {
+  .genie-content,
+  .genie-placeholder,
+  .conference-content {
+    padding-left: 16px;
+    padding-left: var(--right-left-padding, 16px);
+  }
+}
+
+@media only screen and (max-width: 992px) {
+  .genie-content,
+  .genie-placeholder,
+  .conference-content {
+    padding-right: 24px;
+    padding-right: var(--right-left-padding, 24px);
+  }
+}
+
+@media only screen and (max-width: 767px) {
+  .genie-content,
+  .genie-placeholder,
+  .conference-content {
+    padding-right: 16px;
+    padding-right: var(--right-left-padding, 16px);
+  }
+}
+
+.genie-resource,
+.conference-content {
+  width: 100%;
+  background-color: #ffffff;
+  display: flex;
+  cursor: pointer;
+}
+
+.genie-resource,
+.genie-resource:focus,
+.genie-resource:hover,
+.genie-resource:active,
+.conference-content,
+.conference-content:focus,
+.conference-content:hover,
+.conference-content:active {
+  color: black;
+}
+
+.genie-content,
+.genie-corner-new,
+.genie-corner-featured {
+  width: 100%;
+  margin-right: -100%;
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.genie-content img {
+  margin-right: 12px;
+  width: 36px;
+  object-fit: contain;
+  min-height: 36px;
+}
+
+.genie-corner-new {
+  position: relative;
+}
+
+.genie-corner-new div {
+  width: 0;
+  height: 0;
+  border-top: 50px solid #f6ce59;
+  border-left: 50px solid transparent;
+  position: absolute;
+  top: 0;
+  right: 0;
+}
+
+.genie-corner-new span {
+  position: absolute;
+  top: 10px;
+  right: 2px;
+  transform: rotate(45deg);
+  font-size: 12px;
+  color: black;
+  text-transform: uppercase;
+  font-weight: bold;
+}
+
+.genie-corner-featured div {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 20px;
+  position: absolute;
+  top: 4px;
+  right: 0;
+  padding: 0 8px 0 calc(calc(20px / 2) + calc(8px / 2));
+  font-size: 12px;
+  background: #36bcff;
+  color: #ffffff;
+}
+
+.genie-corner-featured div::after {
+  content: '';
+  position: absolute;
+  left: -1px;
+  bottom: 0;
+  width: 0;
+  height: 0;
+  border-left: calc(20px / 2) solid white;
+  border-top: calc(20px / 2) solid transparent;
+  border-bottom: calc(20px / 2) solid transparent;
+}
+
+.genie-placeholder {
+  background-color: #ffffff;
+  display: flex;
+  align-items: center;
+}
+
+@keyframes placeHolderShimmer {
+  0% {
+    background-position: -468px 0;
+  }
+  100% {
+    background-position: 468px 0;
+  }
+}
+
+.genie-animated-background {
+  opacity: 0.7;
+  animation-duration: 1.25s;
+  animation-fill-mode: forwards;
+  animation-iteration-count: infinite;
+  animation-name: placeHolderShimmer;
+  animation-timing-function: linear;
+  background: linear-gradient(to right, #eceff1 8%, #ddd 18%, #eceff1 33%);
+  background-size: 800px 104px;
+  position: relative;
+  height: 36px;
+  width: 100%;
+}
+
+.genie-animated-background:first-of-type {
+  margin-right: 12px;
+  width: 36px;
+}
+
+@media only screen and (max-width: 767px) {
+  .coupon-image-wrapper {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+  }
+}
+
+.coupon-image-wrapper img {
+  width: 100%;
+}
+
+@media only screen and (max-width: 767px) {
+  .coupon-image-wrapper img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    margin: auto;
+    min-width: 50%;
+    min-height: 50%;
+    object-fit: contain;
+  }
+}
+
+.conference-name,
+.conference-discussions {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.conference-session-image {
+  width: 100%;
+  object-fit: contain;
+}
+
+.conference-coupon {
+  display: flex;
+  align-items: center;
+}
+
+.conference-coupon img {
+  margin-right: 12px;
+  width: 36px;
+  object-fit: contain;
+  min-height: 36px;
+}
+
+.conference-discussions a,
+.conference-discussions a:hover,
+.conference-discussions a:focus {
+  color: black;
+}

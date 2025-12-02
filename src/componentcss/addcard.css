@@ -1,0 +1,81 @@
+.card-container {
+  background-color: #ffffff;
+  margin-top: 10px;
+  box-shadow: 0 2px 4px 0 rgba(0, 0, 0, 0.1);
+  position: fixed;
+  bottom: 0;
+  z-index: 11;
+}
+
+.close-add-to-home-icon {
+  cursor: pointer;
+}
+.add-to-home-card-container .close-add-to-home-icon svg {
+  width: 19px;
+  float: right;
+  margin: 1rem;
+}
+.logo-cover {
+  height: 250px;
+  background: #eceff1;
+  background-repeat: no-repeat;
+  background-size: contain;
+}
+
+@media (max-width: 480px) {
+  .logo-cover {
+    height: 100px;
+    background-size: cover;
+  }
+}
+
+.add_card {
+  padding: 0 24px 16px;
+}
+
+.add-text {
+  font-size: 16px;
+  font-weight: bold;
+  font-style: normal;
+  font-stretch: normal;
+  line-height: normal;
+  letter-spacing: normal;
+  text-align: center;
+  color: #263238;
+  padding-top: 30px;
+}
+
+.add-sub-text {
+  font-size: 13px;
+  font-weight: normal;
+  font-style: normal;
+  font-stretch: normal;
+  line-height: normal;
+  letter-spacing: normal;
+  text-align: center;
+  color: #455a64;
+}
+
+.add-btn-cover {
+  margin-top: 30px;
+}
+
+.add-btn-text,
+.add-btn-text:hover {
+  width: 100%;
+  outline: 0;
+  border: 0;
+  border-radius: 4px;
+  background-color: #009b86;
+  font-size: 14px !important;
+  font-weight: 500 !important;
+  font-style: normal;
+  font-stretch: normal;
+  line-height: normal;
+  letter-spacing: normal;
+  text-align: center;
+  color: #ffffff !important;
+  height: 36px;
+  line-height: 36px;
+  margin-bottom: 0;
+}

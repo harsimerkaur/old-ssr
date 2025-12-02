@@ -1,0 +1,111 @@
+@import '../scss/variables.scss';
+@import '../scss/media.scss';
+@import '../scss/helpers.scss';
+
+.header-top-mob {
+  display: block;
+  background-color: $white-color;
+  box-shadow: 0 2px 8px 0 rgba(0, 0, 0, 0.2);
+  top: 0;
+  right: 0;
+  left: 0;
+  position: fixed;
+  z-index: 1000;
+  transition: transform 500ms cubic-bezier(0.5, 0, 0.5, 1);
+  will-change: transform;
+
+  .inactive_tab_more {
+    padding-top: 12px;
+    opacity: 0.6;
+  }
+}
+
+// <HeaderMobileWithTabs />
+
+.menu-header-wrapper-mob {
+  overflow-x: scroll;
+  border-top: 1px solid $side-bar-border-color;
+}
+
+.menu-option {
+  margin-bottom: 0;
+  padding-bottom: 10px;
+}
+
+.active_button {
+  border-bottom: 3.5px solid $branding-green-color;
+  opacity: 1 !important;
+}
+
+.menu-bar-text-other {
+  font-size: 14px;
+  text-decoration: none;
+  margin-bottom: 10px;
+  font-weight: 600;
+  color: black;
+  letter-spacing: 1px;
+  text-align: center;
+  white-space: pre;
+}
+
+.arrow-left {
+  @include arrow-left-header;
+}
+
+.curofy-logo {
+  height: 24px;
+  object-fit: contain;
+  width: auto;
+}
+
+.header-mobile-tabs {
+  display: flex;
+  flex-direction: column;
+
+  .filter-border-bottom {
+    width: 100%;
+  }
+}
+
+.header-mobile-tabs-upper {
+  padding: 8px;
+  @include var(padding-right);
+  padding-left: 0;
+}
+
+.header-mobile-tabs-upper,
+.menu-header-wrapper-mob {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+
+.header-mobile-not-loggedin-user {
+  height: 32px;
+  width: 32px;
+  margin-left: 16px;
+
+  img {
+    height: inherit;
+    width: inherit;
+    border-radius: 50%;
+  }
+
+  &.blinking-blinking::after {
+    left: -5px;
+    top: 50%;
+    transform: translateY(-50%);
+    bottom: 0;
+  }
+}
+
+.curofy-logo-side-menu {
+  @include var(padding-left);
+  @include var(padding-right);
+  margin-top: 12px;
+
+  img {
+    width: auto;
+    height: 21px;
+  }
+}

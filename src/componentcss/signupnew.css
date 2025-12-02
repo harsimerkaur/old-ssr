@@ -1,0 +1,26 @@
+.user-reg-details-section {
+  background-color: #ffffff;
+}
+
+.otp-fill {
+  width: 100%;
+  display: flex;
+  border: solid 1px #ebebeb;
+  justify-content: space-between;
+  overflow: hidden;
+  height: 48px;
+  border-radius: 2px;
+}
+
+.buttonload {
+  background-color: #009b86;
+  border: 0;
+  color: #ffffff;
+  padding: 12px 24px;
+  font-size: 16px;
+  width: 100%;
+}
+
+.left_arrow {
+  margin-bottom: 16px;
+}

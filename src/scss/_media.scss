@@ -1,0 +1,74 @@
+@mixin small-viewport {
+  @media only screen and (max-width: 576px) {
+    @content;
+  }
+}
+
+@mixin medium-viewport {
+  @media only screen and (max-width: 767px) {
+    @content;
+  }
+}
+
+@mixin large-viewport {
+  @media only screen and (max-width: 992px) {
+    @content;
+  }
+}
+
+@mixin extra-large-viewport {
+  @media only screen and (max-width: 1200px) {
+    @content;
+  }
+}
+
+// new media queries.. confirmed
+
+// most mobiles
+@mixin mobile-potrait {
+  @media (max-width: 480px) {
+    @content;
+  }
+}
+
+// low res tablets, landscape mobile
+@mixin mobile-landscape {
+  @media (min-width: 481px) and (max-width: 767px) {
+    @content;
+  }
+}
+
+// most tablets
+@mixin tablet-landscape {
+  @media (min-width: 768px) and (max-width: 1024px) and (orientation: landscape) {
+    @content;
+  }
+}
+
+// most tablets
+@mixin tablet-potrait {
+  @media (min-width: 768px) and (max-width: 1024px) {
+    @content;
+  }
+}
+
+// normal laptops and desktop, HACK: our laptops
+@mixin laptops {
+  @media (min-width: 1025px) and (max-width: 1280px) {
+    @content;
+  }
+}
+
+// high resolution laptops and desktop, HACK: harsha's new laptop
+@mixin desktop {
+  @media (min-width: 1281px) {
+    @content;
+  }
+}
+
+// sometimes needed, rare
+@mixin width320 {
+  @media only screen and (max-width: 320px) {
+    @content;
+  }
+}

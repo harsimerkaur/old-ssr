@@ -1,0 +1,37 @@
+@mixin aspect-ratio($width: 16, $height: 9) {
+  position: relative;
+  &::before {
+    content: '';
+    display: block;
+    width: 100%;
+    padding-top: ($height / $width) * 100%;
+  }
+}
+
+@mixin arrow-left-header {
+  border: 1px solid $white-color;
+  border-width: 0 0 3px 3px;
+  width: 0;
+  line-height: 0;
+  font-size: 0;
+  padding: 4px;
+  transform: rotate(45deg);
+}
+
+@mixin more-separator {
+  position: relative;
+  &::after {
+    content: '';
+    position: absolute;
+    top: 20%;
+    bottom: 20%;
+    width: 1px;
+    right: 0;
+    background-image: linear-gradient(
+      to bottom,
+      rgba(176, 190, 197, 0),
+      rgba(176, 190, 197, 1) 50%,
+      rgba(176, 190, 197, 0)
+    );
+  }
+}

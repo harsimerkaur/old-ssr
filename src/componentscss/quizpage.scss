@@ -1,0 +1,35 @@
+@import '../scss/variables.scss';
+@import '../scss/media.scss';
+@import '../scss/profile.scss';
+
+$top-performer-sizes: 48px;
+
+.top-performer-pic-name-container,
+.top-performer-pic-container {
+  width: $top-performer-sizes;
+  height: $top-performer-sizes;
+  margin-bottom: 8px;
+}
+
+.top-performer-pic-name,
+.top-performer-pic {
+  width: $top-performer-sizes;
+  height: $top-performer-sizes;
+  border-radius: 100%;
+  margin-bottom: 0;
+}
+
+.top-performer-pic-name {
+  font-size: 24px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-style: normal;
+  font-stretch: normal;
+  color: $white-color;
+}
+
+.top-performer-pic {
+  object-fit: contain;
+  border: 1px solid rgba(black, 0.1);
+}

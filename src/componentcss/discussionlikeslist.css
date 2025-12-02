@@ -1,0 +1,91 @@
+.modal.discussion-likes-list-wrapper {
+  padding: 0;
+  min-width: 40%;
+  max-width: 40%;
+  min-height: 90%;
+  max-height: 90%;
+  display: flex;
+}
+
+@media only screen and (max-width: 767px) {
+  .modal.discussion-likes-list-wrapper {
+    min-width: 90%;
+    max-width: 90%;
+    min-width: 90%;
+    max-width: 90%;
+  }
+}
+
+.modal.discussion-likes-list-wrapper .modal-content {
+  flex: 1;
+  overflow-y: scroll;
+  display: flex;
+  flex-direction: column;
+}
+
+.modal.discussion-likes-list-wrapper .modal-header {
+  background: #eceff1;
+  padding: 8px 16px;
+  padding-right: 8px;
+  align-items: center;
+  margin-bottom: 0;
+}
+
+.modal.discussion-likes-list-wrapper .modal-body {
+  padding-top: 12px;
+  flex: 1;
+  overflow-y: scroll;
+}
+
+.modal.discussion-likes-list-wrapper
+  .discussion-likes-list-content
+  .discussion-user {
+  padding-left: 16px;
+  padding-right: 16px;
+}
+
+@media only screen and (max-width: 767px) {
+  .modal.discussion-likes-list-wrapper
+    .discussion-likes-list-content
+    .discussion-user {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+}
+
+.modal.discussion-likes-list-wrapper .modal-header .modal-close-button {
+  margin: 0;
+}
+
+.modal.discussion-likes-list-wrapper .modal-close-button svg {
+  width: 16px;
+  height: 16px;
+  padding: 0;
+}
+
+.modal.discussion-likes-list-wrapper .margin_left_12 {
+  margin: 0;
+}
+
+.modal.discussion-likes-list-wrapper .timeline-item {
+  padding: 0;
+  margin: 0;
+}
+
+.modal.discussion-likes-list-wrapper .discussion-user:nth-last-of-type(1) {
+  margin-bottom: 0;
+}
+
+.modal.discussion-likes-list-wrapper .discussion-card-container-loader {
+  padding: 0 16px;
+}
+
+@media only screen and (max-width: 767px) {
+  .modal.discussion-likes-list-wrapper .discussion-card-container-loader {
+    padding: 0 12px;
+  }
+}
+
+.modal.discussion-likes-list-wrapper .animated-background {
+  background-color: #e9ebee;
+}

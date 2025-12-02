@@ -1,0 +1,58 @@
+@import '../scss/variables.scss';
+@import '../scss/media.scss';
+
+.user-profile-suggested-users {
+  border-radius: 2px;
+  box-shadow: 0 0 1px 0 rgba(0, 0, 0, 0.25);
+  padding: 16px;
+  padding-bottom: 0;
+  background: $white-color;
+  margin-bottom: 16px;
+  .discussion-user {
+    margin-bottom: 0;
+  }
+}
+
+.suggested-users-people-also-viewed {
+  font-size: 14px;
+  font-weight: bold;
+  color: $text1;
+  margin-bottom: 16px;
+}
+
+.user-profile-suggested-users {
+  .profile-pic,
+  .profile-pic-option-name {
+    height: 40px;
+    width: 40px;
+    margin-right: 8px;
+  }
+  .profile-pic-option-name {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 18px;
+    padding: 0;
+  }
+  a {
+    font-size: 14px;
+    font-weight: 600;
+    font-style: normal;
+    font-stretch: normal;
+    line-height: 1.43;
+    letter-spacing: normal;
+    color: #2d2d2d;
+    &:hover {
+      color: #2d2d2d;
+    }
+  }
+  .discussion-user-specialty {
+    font-size: 12px;
+    font-weight: normal;
+    font-style: normal;
+    font-stretch: normal;
+    line-height: 1.67;
+    letter-spacing: normal;
+    color: #a0a0a0;
+  }
+}

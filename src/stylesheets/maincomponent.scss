@@ -1,0 +1,26 @@
+@import '../scss/variables.scss';
+@import '../scss/media.scss';
+
+.full-page {
+  padding: 0;
+  display: flex;
+  flex-direction: row;
+  transition: margin-top 0.2s ease-in-out;
+  .desktop-viewport-app &[data-side-profile='true'] {
+    margin-left: $left-width;
+    @include var(margin-right);
+  }
+  .mobile-viewport-app & {
+    width: 100%;
+    flex-direction: column;
+  }
+  @include medium-viewport {
+    margin-top: 0;
+  }
+}
+
+.container-fluid-cover {
+  background-color: $grey-background;
+  overflow: hidden;
+  padding: 0;
+}

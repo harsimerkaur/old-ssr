@@ -1,0 +1,63 @@
+@import '../scss/variables.scss';
+@import '../scss/media.scss';
+
+$padding-value: 8px;
+
+.generic-form-component {
+  background: $white-color;
+  form {
+    @include var(padding);
+    margin-bottom: 16px;
+    input {
+      outline: 0;
+      border: 1px solid $grey-background;
+      height: 40px;
+      padding: 10px;
+      margin: 0;
+      .flex-loan-row & {
+        margin-right: 8px;
+      }
+    }
+    select {
+      outline: 0;
+    }
+  }
+}
+
+.flex-loan {
+  display: flex;
+  flex-direction: column;
+  padding-top: $padding-value;
+  padding-bottom: $padding-value;
+}
+
+.flex-loan-row {
+  display: flex;
+  padding-top: $padding-value;
+  padding-bottom: $padding-value;
+  align-items: center;
+}
+
+.submit-button,
+.submit-button:hover {
+  font-size: 16px;
+  font-weight: 600 !important;
+  letter-spacing: 0.2px;
+  color: $white-color !important;
+  width: 100%;
+  background-color: $branding-green-color;
+  padding: 10px;
+  text-decoration: none;
+  border: 0;
+  border-radius: 2px;
+  outline: none;
+}
+
+div.submit-button,
+div.submit-button:hover {
+  cursor: default;
+}
+
+.font-color-263832 {
+  color: $text1 !important;
+}

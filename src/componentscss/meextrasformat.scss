@@ -1,0 +1,56 @@
+@import '../scss/variables.scss';
+@import '../scss/media.scss';
+
+.me-extras-format {
+  background: $white-color;
+  margin-bottom: 8px;
+  padding: 16px;
+  @include var(padding-left);
+  @include var(padding-right);
+  border-bottom: 0.5px solid $grey-background;
+  &:last-of-type {
+    margin-bottom: 0;
+  }
+}
+
+.format-data {
+  display: flex;
+  align-items: center;
+  margin-bottom: 12px;
+  &:last-of-type {
+    margin-bottom: 0;
+  }
+}
+
+.format-title {
+  font-size: 0.9rem;
+  color: $subtext1;
+  margin-bottom: 12px;
+}
+
+.format-display-data {
+  margin-left: 8px;
+}
+
+.format-sub-title {
+  color: $subtext1;
+  font-size: 12px;
+}
+
+.format-text {
+  font-size: 14px;
+  color: $text1;
+}
+
+.format-icon {
+  display: flex;
+  svg,
+  img {
+    $size: 32px;
+    height: $size;
+    width: $size;
+  }
+  img {
+    border-radius: 50%;
+  }
+}

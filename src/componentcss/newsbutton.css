@@ -1,0 +1,12 @@
+.news_button,
+.news_button:hover,
+.news_button:active {
+  display: table;
+  margin: auto;
+  padding: 8px 50px;
+  background-color: #009b86;
+  color: white;
+  font-size: 20px;
+  letter-spacing: 0.4px;
+  text-transform: uppercase;
+}

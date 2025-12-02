@@ -1,0 +1,62 @@
+@import '../scss/variables.scss';
+@import '../scss/media.scss';
+
+.profile-pic-option-name {
+  border-radius: 100%;
+  width: 40px;
+  height: 40px;
+  font-size: 16.2px;
+  font-weight: 500;
+  font-style: normal;
+  font-stretch: normal;
+  text-align: center;
+  color: $white-color;
+  line-height: 40px;
+}
+
+.user-info-pic-name {
+  padding-left: 0;
+}
+
+.profile-pic-option-name {
+  margin: 0 10px 0 0;
+  font-size: 20px;
+  padding-top: 8%;
+}
+
+.user-profile-pic-div {
+  margin: auto;
+  @include medium-viewport {
+    margin-top: 10px;
+    margin-bottom: 10px;
+  }
+}
+
+.user-profile-pic-name {
+  @include medium-viewport {
+    height: 48px;
+    width: 48px;
+    border-radius: 100%;
+    font-size: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: $white-color;
+  }
+}
+
+.user-profile-pic {
+  border-radius: 100%;
+  width: $user-side-profile-size;
+  height: $user-side-profile-size;
+  @include large-viewport {
+    width: 90px;
+    height: 90px;
+    object-fit: cover;
+  }
+  @include medium-viewport {
+    width: 40px;
+    height: 40px;
+    object-fit: cover;
+  }
+}

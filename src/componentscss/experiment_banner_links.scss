@@ -1,0 +1,39 @@
+@import '../scss/media.scss';
+@import '../scss/variables.scss';
+
+.banner-links {
+  border-radius: 2px;
+  background-color: $branding-green-color;
+  color: $white-color;
+  padding: 12px $discussion-card-padding;
+  font-weight: 600;
+  position: fixed;
+  text-decoration: none;
+  bottom: 5px;
+  left: 5px;
+  width: calc(100% - 10px);
+  font-size: 18px;
+  text-align: center;
+  box-shadow: #d3d4d4 1px 0px 4px;
+  span {
+    display: block;
+    color: #eaeaea;
+    font-size: 10px;
+    text-transform: initial;
+  }
+  &:hover {
+    font-weight: 600;
+    color: $white-color;
+    text-decoration: none;
+  }
+  &:active {
+    font-weight: 600;
+    color: $white-color;
+    text-decoration: none;
+  }
+  &:focus {
+    font-weight: 600;
+    color: $white-color;
+    text-decoration: none;
+  }
+}

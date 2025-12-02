@@ -1,0 +1,104 @@
+.multi-share-container {
+  position: relative;
+}
+
+.multi-share-container button {
+  border: none;
+  outline: none;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: none;
+}
+
+.multi-share-menu {
+  position: absolute;
+  right: 12%;
+  z-index: 10;
+  background: #ffffff;
+  box-shadow: 0 0 30px rgba(0, 0, 0, 0.5);
+  border-radius: 4px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  font-size: 1rem;
+  line-height: 1.5rem;
+  margin: 0;
+  padding: 8px;
+  will-change: opacity, transform;
+  transition: all 0.2s ease;
+}
+
+.multi-share-menu::after {
+  content: ' ';
+  position: absolute;
+  display: block;
+  right: 12%;
+  width: 0;
+  height: 0;
+  border: none;
+  border-left: 8px solid transparent;
+  border-right: 8px solid transparent;
+}
+
+.multi-share-menu a {
+  margin: 4px 0;
+  padding: 2px 8px;
+  color: inherit;
+  width: 100%;
+  line-height: 1.375rem;
+  position: relative;
+}
+
+.multi-share-menu a:last-child {
+  margin-bottom: 0;
+}
+
+.multi-share-menu a::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  border-radius: 2px;
+  opacity: 0;
+  background: black;
+  transition: opacity 15ms linear;
+}
+
+.multi-share-menu a:hover::before {
+  opacity: 0.04;
+}
+
+.share-menu-inactive {
+  transform: scaleY(0);
+  opacity: 0;
+}
+
+.share-menu-active {
+  transform: scaleY(1);
+  opacity: 1;
+}
+
+.multi-share-container.to-top .multi-share-menu {
+  bottom: 125%;
+  transform-origin: bottom;
+}
+
+.multi-share-container.to-top .multi-share-menu::after {
+  bottom: -8px;
+  border-top: 8px solid #ffffff;
+}
+
+.multi-share-container.to-bottom .multi-share-menu {
+  top: 125%;
+  transform-origin: top;
+}
+
+.multi-share-container.to-bottom .multi-share-menu::after {
+  top: -8px;
+  border-bottom: 8px solid #ffffff;
+}

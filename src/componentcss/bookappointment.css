@@ -1,0 +1,181 @@
+.banner-links {
+  border: 0;
+  font-size: 18px;
+  text-transform: uppercase;
+  line-height: normal;
+  letter-spacing: 2px;
+  cursor: pointer;
+  z-index: 2;
+}
+
+.banner-links:active {
+  border: 0;
+  outline: 0;
+}
+
+.appointment-popup-header {
+  flex: 1;
+  text-align: center;
+  font-weight: bold;
+  font-size: 1.1rem;
+  padding-right: 12px;
+}
+
+.appointment-form button {
+  width: 100%;
+}
+
+.appointment-form > div:not(.btn) {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  margin-bottom: 16px;
+}
+
+.appointment-form > div input {
+  margin-top: 12px;
+  width: 100%;
+  border: 1px solid #eceff1;
+  padding: 8px;
+  outline: none;
+  background: none;
+}
+
+.appointment-form .intl {
+  flex-direction: row;
+  align-items: flex-start;
+  margin-top: 12px;
+}
+
+.appointment-form .intl input {
+  margin-top: 0;
+}
+
+.submit-button,
+.submit-button:hover {
+  font-size: 16px;
+  font-weight: 600 !important;
+  letter-spacing: 0.2;
+  color: #ffffff !important;
+  width: 100%;
+  background-color: #009b86;
+  padding: 10px;
+  text-decoration: none;
+  border: 0;
+  border-radius: 2px;
+  outline: none;
+}
+
+.submit-button.invalid,
+.submit-button:hover.invalid {
+  background-color: #f87060;
+}
+
+div.submit-button,
+div.submit-button:hover {
+  cursor: default;
+}
+
+.appointment-success {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.appointment-success .checkmark {
+  width: 60px;
+  height: 60px;
+  line-height: 60px;
+  margin-bottom: 12px;
+}
+
+.appointment-success .checkmark__circle {
+  stroke-dashoffset: 166;
+  animation: stroke 0.6s cubic-bezier(0.65, 0, 0.45, 1) forwards;
+}
+
+.appointment-success .checkmark {
+  animation: fill 0.4s ease-in-out 0.4s forwards,
+    scale 0.3s ease-in-out 0.9s both;
+}
+
+.appointment-success .checkmark__check {
+  stroke-dashoffset: 48;
+  animation: stroke 0.3s cubic-bezier(0.65, 0, 0.45, 1) 0.8s forwards;
+}
+
+@keyframes stroke {
+  100% {
+    stroke-dashoffset: 0;
+  }
+}
+
+@keyframes scale {
+  0%,
+  100% {
+    transform: none;
+  }
+  50% {
+    transform: scale3d(1.1, 1.1, 1);
+  }
+}
+
+@keyframes fill {
+  100% {
+    box-shadow: inset 0 0 0 30px #009b86;
+  }
+}
+
+.modal.book-appointment-wrapper {
+  padding: 0;
+  min-width: 60%;
+  max-width: 60%;
+  min-height: 90%;
+  max-height: 90%;
+  display: flex;
+  overflow-y: scroll;
+  overflow-x: hidden;
+}
+
+@media only screen and (max-width: 767px) {
+  .modal.book-appointment-wrapper {
+    min-width: 90%;
+    max-width: 90%;
+    min-width: 90%;
+    max-width: 90%;
+  }
+}
+
+.modal.book-appointment-wrapper .modal-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.modal.book-appointment-wrapper .modal-header {
+  background: #eceff1;
+  padding: 8px 16px;
+  padding-right: 8px;
+  align-items: center;
+  margin-bottom: 0;
+}
+
+.modal.book-appointment-wrapper .modal-header .modal-close-button {
+  margin: 0;
+}
+
+.modal.book-appointment-wrapper .modal-close-button svg {
+  width: 16px;
+  height: 16px;
+  padding: 0;
+}
+
+.modal.book-appointment-wrapper .modal-body {
+  flex: 1;
+}
+
+.book-appointment-cross {
+  height: 100%;
+  width: 100%;
+}

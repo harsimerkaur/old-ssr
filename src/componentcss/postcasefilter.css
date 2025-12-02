@@ -1,0 +1,53 @@
+.next_button_2_wrapper {
+  display: flex;
+}
+
+.next_button_2,
+.next_button_2:hover.next_button_2:active {
+  font-size: 16px;
+  font-weight: bold;
+  color: #009b86;
+  text-decoration: none;
+  display: inline-block;
+  padding: 6px 12px;
+  margin-bottom: 0;
+  line-height: 1.42857143;
+  text-align: center;
+  white-space: nowrap;
+  vertical-align: middle;
+  background-color: transparent;
+  border: 0;
+  outline: 0;
+}
+
+.post_case_div {
+  box-shadow: 0 3px 3px 0 rgba(0, 0, 0, 0.13);
+}
+
+.post_a_case {
+  font-size: 16px;
+  text-align: left;
+  color: #263238;
+  font-weight: bold;
+}
+
+.post_a_case button {
+  background: transparent;
+  border: 0;
+  outline: 0;
+}
+
+.post_back_image {
+  width: 16px;
+  height: 16px;
+  object-fit: contain;
+}
+
+.case-post-mobile-container {
+  background-color: #ffffff;
+}
+
+.reverse_row {
+  margin-right: 0;
+  margin-left: 0;
+}

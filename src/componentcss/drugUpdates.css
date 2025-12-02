@@ -1,0 +1,149 @@
+/************ Drug Top Card ***************/
+.drug-top-card-wrapper {
+  background: #eceff1;
+  display: flex;
+  background-image: url('https://media.curofy.com/bcf6dedb51b51ce66c945babcf1146c3.jpg');
+  object-fit: cover;
+  width: 100%;
+  background-position: -39px -194px;
+  background-size: 112%;
+  background-repeat: no-repeat;
+}
+.expert-insights-card-wrapper {
+  background-image: url('https://media.curofy.com/421b1ea54d61440afe731ee2a703babd.jpg') !important;
+  background-position: -38px -84px !important;
+}
+.drug-top-card-container {
+  background: #fff;
+  margin-bottom: 1rem;
+  width: 85%;
+  border-radius: 0px 16px 16px 0px;
+  margin-top: 3rem;
+}
+.drug-top-card-head {
+  padding: 0.25rem 1rem;
+
+  padding: 0.25rem 1rem;
+  border-bottom: 1px solid #eceff1;
+}
+.drug-top-card-head span {
+  font-style: normal;
+  font-weight: normal;
+  font-size: 0.875rem;
+  color: #afafaf;
+  line-height: 22px;
+}
+.drug-profile-details {
+  padding: 1rem;
+}
+.drug-card-content {
+  margin: 0.5rem 0;
+}
+.drug-card-tag-line {
+  font-style: normal;
+  font-weight: normal;
+  font-size: 16px;
+  line-height: 22px;
+  color: #212121;
+  margin: 0.25rem 0;
+}
+.doctor-following-count {
+  font-style: normal;
+  font-weight: 500;
+  font-size: 12px;
+  line-height: 16px;
+  color: #009b86;
+  margin-bottom: 0.25rem;
+}
+
+.drug-top-card-name-url {
+}
+.drug-top-card-name-url .display-name {
+  margin: 0;
+  font-style: normal;
+  font-weight: 600;
+  font-size: 2rem;
+  line-height: 28px;
+  margin-bottom: 0.5rem;
+}
+.drug-top-card-name-url .drug-web-url {
+  font-style: normal;
+  font-weight: normal;
+  font-size: 0.875rem;
+  line-height: 16px;
+  color: #afafaf;
+}
+.drug-card-actions {
+  display: flex;
+}
+.drug-card-actions button {
+  box-sizing: border-box;
+  border-radius: 5px;
+}
+
+.follow-btn {
+  background: white;
+  border: 2px solid #009b86;
+  border-radius: 4px;
+  color: #fff;
+  font-style: normal;
+  font-weight: 600;
+  font-size: 12px;
+  line-height: 22px;
+  padding: 0.25rem 2.5rem;
+  border: 2px solid #009b86;
+  display: flex;
+  background-color: #009b86;
+}
+
+.share-btn {
+  border: 2px solid #78909c;
+  padding: 0.25rem 1rem;
+  background: #fff;
+  margin-left: 1rem;
+  color: #77909c;
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+}
+.share-btn .share-drup-news {
+  margin-right: 0.5rem;
+}
+.share-btn a,
+.share-btn span {
+  font-style: normal;
+  font-weight: 600;
+  font-size: 12px;
+  line-height: 22px;
+  color: #77909c;
+}
+
+/********* Drug Feed ***********/
+.drugs-discussions-feed .discussion-card-container {
+  padding-top: 0.5rem;
+}
+.drugs-discussions-feed .discussion-title {
+  font-style: normal;
+  font-weight: 600;
+  font-size: 1.2rem;
+  line-height: 28px;
+  color: #444444;
+}
+
+@media only screen and (max-width: 375px) {
+  .follow-btn,
+  .share-btn a,
+  .share-btn span {
+    font-size: 11px !important;
+  }
+}
+
+@media only screen and (max-width: 767px) {
+  .drug-top-card-wrapper {
+    margin-top: 3rem !important;
+    background-position: -38px -84px !important;
+  }
+  .drug-top-card-wrapper.expert-insights-card-wrapper {
+    background-position: -37px 5px !important;
+  }
+}

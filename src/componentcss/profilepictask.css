@@ -1,0 +1,22 @@
+.profile-pic-task-content {
+  padding: 24px;
+  padding: var(--right-left-padding, 24px);
+}
+
+@media only screen and (max-width: 992px) {
+  .profile-pic-task-content {
+    padding: 24px;
+    padding: var(--right-left-padding, 24px);
+  }
+}
+
+@media only screen and (max-width: 767px) {
+  .profile-pic-task-content {
+    padding: 16px;
+    padding: var(--right-left-padding, 16px);
+  }
+}
+
+.profile-pic-task-content h1 {
+  text-align: center;
+}

@@ -1,0 +1,2 @@
+[program:pm2]
+command=pm2-runtime start /usr/local/${SERVICE}/process.json

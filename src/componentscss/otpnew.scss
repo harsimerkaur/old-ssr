@@ -1,0 +1,79 @@
+@import '../scss/variables.scss';
+@import '../scss/media.scss';
+
+.Fake-container-new input {
+  border-radius: 2px;
+  height: 48px;
+  font-size: 16px;
+  text-align: left;
+  color: $subtext1;
+  outline: none;
+  padding-left: 10px;
+  border: 0;
+  width: 100%;
+}
+
+.resend_otp {
+  border: 0;
+  background-color: $white-color;
+  color: $branding-green-color;
+  font-weight: 600;
+  outline: none;
+  margin: 0;
+}
+
+.Fake-container-new .mob-check-text {
+  font-size: 14px;
+  text-align: left;
+  color: $text1;
+  padding: 0;
+}
+
+.Fake-container-new .header-text-top-otp {
+  font-size: 22px;
+  text-align: left;
+  margin: 0;
+  @include medium-viewport {
+    font-weight: bold;
+    color: $text1;
+  }
+}
+
+.Fake-container-new .user-reg-details-section {
+  padding: 30px;
+}
+
+.login-new form {
+  text-align: center;
+}
+
+.login-new > form {
+  margin-top: 20px;
+}
+
+.header-text-top-otp {
+  font-size: 14px;
+  text-align: center;
+  color: $text1;
+  font-weight: 600;
+}
+
+.mob-check-text {
+  font-size: 12px;
+  text-align: center;
+  color: $subtext1;
+  padding: 20px;
+  @include medium-viewport {
+    padding: 0 30px 30px;
+  }
+}
+
+.left_arrow > a {
+  @include medium-viewport {
+    color: $text1;
+  }
+}
+
+.header-margin {
+  margin-bottom: 20px;
+}

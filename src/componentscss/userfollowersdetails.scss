@@ -1,0 +1,86 @@
+@import '../scss/variables.scss';
+@import '../scss/media.scss';
+
+.user-profile-followers-details {
+  border-radius: 2px;
+  box-shadow: 0 0 1px 0 rgba(0, 0, 0, 0.25);
+  background: $white-color;
+  .discussion-user {
+    margin-bottom: 0;
+    &:last-of-type {
+      padding-bottom: 0;
+    }
+  }
+}
+
+.follower-details-connection-wrapper {
+  padding: 12px 20px 20px;
+  border-radius: inherit;
+}
+
+.follower-details-recent-connections {
+  font-size: 14px;
+  font-weight: bold;
+  color: $text1;
+  margin-bottom: 16px;
+}
+
+.user-profile-followers-details {
+  .profile-pic,
+  .profile-pic-option-name {
+    height: 40px;
+    width: 40px;
+    margin-right: 8px;
+  }
+  .profile-pic-option-name {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 18px;
+    padding: 0;
+  }
+  a {
+    font-size: 14px;
+    font-weight: 600;
+    font-style: normal;
+    font-stretch: normal;
+    line-height: 1.43;
+    letter-spacing: normal;
+    color: #2d2d2d;
+    &:hover {
+      color: #2d2d2d;
+    }
+  }
+  .discussion-user-specialty {
+    font-size: 12px;
+    font-weight: normal;
+    font-style: normal;
+    font-stretch: normal;
+    line-height: 1.67;
+    letter-spacing: normal;
+    color: #a0a0a0;
+  }
+}
+
+.follower-details-more-connections {
+  border-radius: 100px;
+  background-color: $grey-background;
+  color: $text1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 18px;
+  font-weight: bold;
+  padding: 12px 0;
+}
+
+.follower-detail-see-all {
+  border-top: solid 1px $grey-background;
+  font-size: 14px;
+  color: $subtext1;
+  padding: 12px 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+}

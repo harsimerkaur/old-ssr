@@ -1,0 +1,83 @@
+@import '../scss/variables.scss';
+@import '../scss/media.scss';
+
+$desktop-width: 40%;
+$desktop-height: 90%;
+$mobile-width: 90%;
+$mobile-height: 90%;
+
+@mixin min-max-width($width) {
+  min-width: $width;
+  max-width: $width;
+}
+
+@mixin min-max-height($height) {
+  min-height: $height;
+  max-height: $height;
+}
+
+.modal.discussion-likes-list-wrapper {
+  padding: 0;
+  @include min-max-width($desktop-width);
+  @include min-max-height($desktop-height);
+  display: flex;
+  @include medium-viewport {
+    @include min-max-width($mobile-width);
+    @include min-max-width($mobile-height);
+  }
+  .modal-content {
+    flex: 1;
+    overflow-y: scroll;
+    display: flex;
+    flex-direction: column;
+  }
+  .modal-header {
+    background: $grey-background;
+    padding: 8px 16px;
+    padding-right: 8px;
+    align-items: center;
+    margin-bottom: 0;
+  }
+  .modal-body {
+    padding-top: 12px;
+    flex: 1;
+    overflow-y: scroll;
+  }
+  .discussion-likes-list-content .discussion-user {
+    $padding: 16px;
+    padding-left: $padding;
+    padding-right: $padding;
+    @include medium-viewport {
+      padding-left: $padding;
+      padding-right: $padding;
+    }
+  }
+  .modal-header .modal-close-button {
+    margin: 0;
+  }
+  .modal-close-button svg {
+    $svg-dimensions: 16px;
+    width: $svg-dimensions;
+    height: $svg-dimensions;
+    padding: 0;
+  }
+  .margin_left_12 {
+    margin: 0;
+  }
+  .timeline-item {
+    padding: 0;
+    margin: 0;
+  }
+  .discussion-user:nth-last-of-type(1) {
+    margin-bottom: 0;
+  }
+  .discussion-card-container-loader {
+    padding: 0 16px;
+    @include medium-viewport {
+      padding: 0 12px;
+    }
+  }
+  .animated-background {
+    background-color: #e9ebee;
+  }
+}

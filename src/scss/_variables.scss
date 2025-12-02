@@ -1,0 +1,92 @@
+@import 'media';
+
+// colors
+$branding-green-color: #009b86;
+$popup-background: rgba(0, 0, 0, 0.68);
+$white-color: #ffffff;
+
+$text-black-color: #44566c;
+$placeholder-color: #80868b;
+$hover-selection-color: #eee;
+
+$grey-border: #e7edf3;
+$branding-red-color: #f87060;
+
+$grey-background: #eceff1;
+
+// feed cards
+$feed-card-border-radius: 1.1px;
+$feed-card-box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.12);
+
+// scales
+$popup-desktop-width: 30%;
+$popup-tablet-width: 50%;
+$popup-mobile-width: 90%;
+
+$user-side-profile-size: 96px;
+$side-bar-border-color: #efefef;
+
+$discussion-card-padding: 24px;
+$padding-8px: 8px;
+$padding-16px: 16px;
+
+// discussion card
+$screen-padding: (
+  desktop: 30px,
+  tablet: 0,
+  mobile: 0,
+);
+
+$right-left-padding: (
+  desktop: 24px,
+  tablet: 24px,
+  mobile: 16px,
+);
+
+@mixin var(
+  $property,
+  $varName: $right-left-padding,
+  $stringName: right-left-padding
+) {
+  $required-value: map-get($varName, desktop);
+  #{$property}: $required-value;
+  #{$property}: var(--#{$stringName}, $required-value);
+  @include large-viewport {
+    $required-value: map-get($varName, tablet);
+    #{$property}: $required-value;
+    #{$property}: var(--#{$stringName}, $required-value);
+  }
+  @include medium-viewport {
+    $required-value: map-get($varName, mobile);
+    #{$property}: $required-value;
+    #{$property}: var(--#{$stringName}, $required-value);
+  }
+}
+
+@function get-media-value($screen) {
+  @return map-get($right-left-padding, $screen);
+}
+
+// discussion card options
+$discussion-options-hover: #9ba5aa;
+
+// popup styles
+$popup-box-shadow: 0 11px 15px -7px rgba(0, 0, 0, 0.2),
+  0 24px 38px 3px rgba(0, 0, 0, 0.14), 0 9px 46px 8px rgba(0, 0, 0, 0.12);
+
+$text1: #263238;
+$subtext1: #78909c;
+
+$left-width: 20%;
+$right-width: 28%;
+
+$airbnb-color: #484848;
+
+@mixin font-mixin($font-size: 9px, $font-weight: bold) {
+  font-size: $font-size;
+  font-weight: $font-weight;
+  font-style: normal;
+  font-stretch: normal;
+  line-height: normal;
+  letter-spacing: normal;
+}

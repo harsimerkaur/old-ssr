@@ -1,0 +1,31 @@
+.notification-card-level {
+  background: #263238;
+  padding-top: calc(24px / 2);
+  padding-bottom: calc(24px / 2);
+}
+
+.notification-card-level-left {
+  margin-right: 12px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.notification-card-level-left img {
+  height: 52px;
+  object-fit: contain;
+}
+
+.notification-card-level-right {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+}
+
+.notification-card-level-right .text {
+  color: #ffffff;
+}
+
+.notification-card-level-right .sub_text {
+  color: #b0bec5;
+}

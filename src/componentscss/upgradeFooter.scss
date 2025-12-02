@@ -1,0 +1,191 @@
+.cross-footer {
+  padding-top: 32px;
+  padding-bottom: 24px;
+  background-color: #f4f4f4;
+  border-top: 1px solid var(--gray-200);
+}
+
+.footer-wrapper {
+  display: flex;
+  justify-content: space-between;
+  flex-direction: row;
+  flex-wrap: wrap;
+  padding-bottom: 16px;
+}
+
+.logo-container {
+  width: auto;
+  height: 41px;
+  margin: 0 auto;
+}
+.rg-icon-living {
+  width: 101px;
+  height: 28px;
+}
+
+.footer-a-margin {
+  margin: 24px 0 24px 0;
+  font-family: ProximaNova;
+  text-decoration: none;
+  font-size: 14px;
+  color: #706f6f !important;
+}
+.footer-a-margin a {
+  color: #706f6f !important;
+}
+
+.social-link-container {
+  height: 32px;
+  width: 32px;
+}
+
+.social-link-container:hover img.hovered {
+  display: block;
+}
+
+.social-link-container img.normal {
+  display: block;
+}
+
+.social-link-container:hover img.normal {
+  display: none;
+}
+
+.social-link-container img.hovered {
+  display: none;
+}
+
+.copyright-container {
+  font-size: 13px;
+  font-weight: normal;
+  line-height: 1.5;
+}
+
+ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+}
+
+ul.policy-list {
+  display: flex;
+  justify-content: space-around;
+}
+
+.policy-list-item {
+  font-size: 13px;
+  color: var(--gray-500);
+}
+
+.policy-list-item__name {
+  cursor: pointer;
+}
+
+.policy-list-item__name a:hover {
+  color: var(--primary-normal) !important;
+}
+
+.copyright-container {
+  text-align: center;
+  color: var(--gray900);
+}
+
+.footer-top-mid {
+  display: flex;
+  justify-content: flex-end;
+  font-size: 14px;
+  font-family: ProximaNova;
+  color: #706f6f;
+  line-height: 1.5;
+}
+
+.footer-heading {
+  color: #bb3e17;
+  font-family: Montserrat;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+.footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  padding-top: 40px;
+  border-top: 1px solid #b8b7b7;
+  flex-wrap: wrap;
+}
+
+@media screen and (max-width: 768px) {
+  ul.policy-list {
+    width: 244px;
+    justify-content: center;
+  }
+
+  .joy-of-living-para {
+    margin-top: 0px !important;
+  }
+
+  .footer-wrapper {
+    display: flex;
+    align-content: start;
+    flex-direction: column;
+    flex-wrap: wrap;
+  }
+
+  .footer-heading {
+    margin-top: 0px !important;
+    font-size: 13px;
+  }
+
+  .footer-top-mid-sub-container {
+    margin-top: 22px;
+  }
+
+  .container {
+    padding: 0px;
+  }
+
+  .copyright-container {
+    font-size: 12px;
+    color: rgba(0, 0, 0, 0.6);
+    margin-bottom: 8px;
+  }
+
+  .footer-top-mid {
+    justify-content: space-between;
+  }
+
+  .footer-a-margin {
+    margin: 8px 0 0px 0;
+    font-family: ProximaNova;
+    font-size: 12px;
+    color: #706f6f;
+  }
+
+  .footer-top-right {
+    margin-top: 24px;
+    text-align: center;
+  }
+
+  .free-roundglass-para {
+    font-size: 12px !important;
+    margin-top: 8px !important;
+  }
+
+  .footer-logo-container {
+    padding-top: 8px !important;
+    padding-bottom: 24px !important;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    align-content: center;
+  }
+
+  .social-icon-container {
+    margin-bottom: 8px !important;
+    display: flex;
+    align-self: center;
+  }
+}

@@ -1,0 +1,28 @@
+.author-details {
+  margin-bottom: 0;
+  font-size: 14px;
+  padding-left: 10px;
+  max-width: 20ch;
+  overflow: hidden;
+}
+
+.newslist_size {
+  height: 80px;
+  width: 80px;
+  border-radius: 4px;
+}
+
+.news_title {
+  font-size: 18px;
+  line-height: 1.39;
+  text-align: left;
+}
+
+.newscard_size {
+  padding: 20px;
+  box-shadow: 0 0 1px 0 rgba(0, 0, 0, 0.2);
+  justify-content: space-between;
+  background-color: white;
+  color: #263238;
+  display: flex;
+}

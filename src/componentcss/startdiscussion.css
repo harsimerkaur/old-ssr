@@ -1,0 +1,34 @@
+.fileContainer [type='file'] {
+  display: block;
+  font-size: 999px;
+  filter: alpha(opacity=0);
+  opacity: 0;
+  position: absolute;
+  right: 0;
+  text-align: right;
+  top: 0;
+  cursor: pointer;
+}
+
+.fileContainer {
+  border-radius: 0.5em;
+  float: left;
+  width: 100px;
+  height: 40px;
+  background-color: #eceff1;
+  border-radius: 100px;
+  overflow: hidden;
+  position: relative;
+}
+
+.start-discussion-web-placeholder {
+  background: rgba(255, 255, 255, 0.5);
+  height: 139px;
+  margin-bottom: 16px;
+}
+
+.start-discussion-mobile-placeholder {
+  background: white;
+  height: 64px;
+  margin-bottom: 16px;
+}

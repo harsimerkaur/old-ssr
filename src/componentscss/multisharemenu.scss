@@ -1,0 +1,105 @@
+@import '../scss/variables.scss';
+@import '../scss/media.scss';
+
+$border-width-arrow: 8px;
+
+.multi-share-container {
+  position: relative;
+  button {
+    border: none;
+    outline: none;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background: none;
+  }
+}
+
+.multi-share-menu {
+  position: absolute;
+  right: 12%;
+  z-index: 10;
+  background: $white-color;
+  box-shadow: 0 0 30px rgba(#000, 0.5);
+  border-radius: 4px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  font-size: 1rem;
+  line-height: 1.5rem;
+  margin: 0;
+  padding: 8px;
+  will-change: opacity, transform;
+  transition: all 0.2s ease;
+  &::after {
+    content: ' ';
+    position: absolute;
+    display: block;
+    right: 12%;
+    width: 0;
+    height: 0;
+    border: none;
+    border-left: $border-width-arrow solid transparent;
+    border-right: $border-width-arrow solid transparent;
+  }
+  a {
+    margin: 4px 0;
+    padding: 2px 8px;
+    color: inherit;
+    width: 100%;
+    line-height: 1.375rem;
+    position: relative;
+    &:last-child {
+      margin-bottom: 0;
+    }
+    &::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border-radius: 2px;
+      opacity: 0;
+      background: black;
+      transition: opacity 15ms linear;
+    }
+    &:hover::before {
+      opacity: 0.04;
+    }
+  }
+}
+
+.share-menu-inactive {
+  transform: scaleY(0);
+  opacity: 0;
+}
+
+.share-menu-active {
+  transform: scaleY(1);
+  opacity: 1;
+}
+
+.multi-share-container.to-top {
+  .multi-share-menu {
+    bottom: 125%;
+    transform-origin: bottom;
+    &::after {
+      bottom: -8px;
+      border-top: $border-width-arrow solid $white-color;
+    }
+  }
+}
+
+.multi-share-container.to-bottom {
+  .multi-share-menu {
+    top: 125%;
+    transform-origin: top;
+    &::after {
+      top: -8px;
+      border-bottom: $border-width-arrow solid $white-color;
+    }
+  }
+}

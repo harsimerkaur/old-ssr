@@ -1,0 +1,52 @@
+@import 'media.scss';
+
+@mixin blinking-dot {
+  position: relative;
+  &::after {
+    content: '';
+    height: 12px;
+    width: 12px;
+    background: rgb(239, 41, 26);
+    border-radius: 50%;
+    box-shadow: 0 0 0 0 rgba(239, 41, 26, 0.4);
+    animation-name: blinker;
+    animation-duration: 2s;
+    animation-iteration-count: infinite;
+    animation-timing-function: ease-in-out;
+    animation-direction: alternate;
+    bottom: 6px;
+    position: absolute;
+  }
+}
+
+@keyframes blinker {
+  0% {
+    box-shadow: 0 0 0 0 rgba(239, 41, 26, 0.8);
+  }
+  70% {
+    box-shadow: 0 0 0 14px rgba(239, 41, 26, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(239, 41, 26, 0);
+  }
+}
+
+@include medium-viewport {
+  .blink {
+    height: 12px;
+    width: 12px;
+    background: rgb(239, 41, 26);
+    border-radius: 50%;
+    box-shadow: 0 0 0 0 rgba(239, 41, 26, 0.4);
+    animation-name: blinker;
+    animation-duration: 2s;
+    animation-iteration-count: infinite;
+    animation-timing-function: ease-in-out;
+    animation-direction: alternate;
+  }
+  .blink-postion {
+    right: 30px;
+    top: 15px;
+    position: absolute;
+  }
+}

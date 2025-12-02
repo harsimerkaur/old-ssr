@@ -1,0 +1,166 @@
+.back-image-full-new .input-field-container {
+  display: flex;
+  border: solid 1px #eceff1;
+}
+
+.back-image-full-new .user-detail {
+  background-color: #ffffff;
+  border: 0;
+  font-size: 16px;
+  text-align: left;
+  color: #263238;
+}
+
+.back-image-full-new .dr-text {
+  padding-top: 10px;
+  padding-left: 10px;
+}
+
+.back-image-full-new .personal-details-sec {
+  width: auto;
+  position: relative;
+  top: auto;
+  left: auto;
+}
+
+.back-image-full-new {
+  height: 100%;
+  background-color: #ffffff;
+}
+
+.back-image-full-new .get-btn {
+  font-weight: 600;
+}
+
+.back-image-full-new .header-text-bold {
+  text-align: left;
+}
+
+.back-image-full-new .header-subtext {
+  text-align: left;
+}
+
+@media only screen and (max-width: 767px) {
+  .back-image-full-new .btn-sbt {
+    margin-top: 0;
+  }
+}
+
+.back-clr-opacity-new {
+  padding: 20px;
+  padding-top: 32px;
+}
+
+@media only screen and (max-width: 767px) {
+  .back-clr-opacity-new {
+    padding: 24px;
+  }
+}
+
+@media only screen and (max-width: 767px) {
+  .header-text_signup {
+    margin-top: 16px;
+  }
+}
+
+@media only screen and (max-width: 767px) {
+  .left_arrow > a {
+    color: #263238;
+  }
+}
+
+input:required {
+  box-shadow: none;
+}
+
+input,
+input[type='text'].user-detail::placeholder,
+input[type='email'].user-detail::placeholder {
+  font-size: 14px;
+  text-align: left;
+  color: #78909c;
+}
+
+.back-image-full {
+  height: 100%;
+  background-image: url("https://media.curofy.com/7fe64d62e1e6423a199aa5e38557f055.jpg");
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+@media only screen and (max-width: 767px) {
+  .back-image-full {
+    background-image: url("https://media.curofy.com/7fe5fdc8b7c170c2f7d3160fc1c00255.jpg");
+  }
+}
+
+.back-clr-opacity {
+  background-color: rgba(0, 0, 0, 0.6);
+  height: 100%;
+}
+
+@media only screen and (max-width: 767px) {
+  .back-clr-opacity {
+    background-color: transparent;
+  }
+}
+
+.personal-details-sec {
+  width: 400px;
+  height: 450px;
+  background-color: #ffffff;
+  margin: auto;
+  border-radius: 3px;
+  position: fixed;
+  top: 20%;
+  left: 40%;
+}
+
+@media only screen and (max-width: 767px) {
+  .personal-details-sec {
+    width: 350px;
+    top: 18%;
+    left: 8%;
+    height: auto;
+  }
+}
+
+@media (max-width: 480px) {
+  .personal-details-sec {
+    width: 320px;
+    top: 20%;
+    left: 7%;
+    height: auto;
+  }
+}
+
+.user-name-details {
+  display: inline-flex;
+  width: 100%;
+}
+
+.input-field-container {
+  margin-bottom: 10px;
+  width: 100%;
+}
+
+.user-detail {
+  border: 0;
+  outline: none;
+  height: 40px;
+  border-radius: 2px;
+  background-color: #f8f8f8;
+  border: solid 1px #eceff1;
+  padding: 10px;
+  width: 100%;
+}
+
+@media only screen and (max-width: 767px) {
+  .user-details-form .get-btn {
+    border-radius: 2px;
+  }
+}
+
+.personal-details-sec .buttonload i {
+  margin-right: 8px;
+}

@@ -1,0 +1,18 @@
+@import '../scss/variables.scss';
+@import '../scss/media.scss';
+
+#search-list {
+  width: 100%;
+  outline: none;
+}
+
+.left_arrow > a {
+  @include medium-viewport {
+    color: $text1;
+  }
+}
+
+.dropdown,
+.dropup {
+  position: relative;
+}

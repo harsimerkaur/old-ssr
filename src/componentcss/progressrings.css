@@ -1,0 +1,13 @@
+.circle-background,
+.circle-progress {
+  fill: none;
+}
+
+.circle-background {
+  stroke: #eceff1;
+}
+
+.circle-text {
+  font-size: 0.8rem;
+  font-weight: bold;
+}

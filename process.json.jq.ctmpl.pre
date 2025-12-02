@@ -1,0 +1,13 @@
+{
+  "apps": [
+    {
+      "script": "{{ key "/${PROJECT}/${AWS_ECS_CLUSTER}/${SERVICE}/APPS_SCRIPT" }}",
+      "name": "${AWS_ECS_CLUSTER}-${SERVICE}",
+      "exp_backoff_restart_delay": "100",
+	  "env": {
+      },
+      "log_type": "json",
+      "log_date_format": "YYYY-MM-DD HH:mm Z"
+    }
+  ]
+}

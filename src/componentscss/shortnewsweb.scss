@@ -1,0 +1,23 @@
+@import '../scss/variables.scss';
+@import '../scss/media.scss';
+
+.each-short-news {
+  margin-bottom: 16px;
+}
+
+.short-news-lower-region {
+  border: none;
+}
+
+.news-image-gallery {
+  height: 250px;
+}
+
+.discussion-card-container-loader {
+  height: auto;
+}
+
+.short-news-full-description {
+  white-space: pre-wrap;
+  word-break: break-word;
+}

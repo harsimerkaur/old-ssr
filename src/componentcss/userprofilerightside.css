@@ -1,0 +1,4 @@
+.user-profile-right-side {
+  display: flex;
+  flex-direction: column;
+}

@@ -1,0 +1,45 @@
+@import '../scss/variables.scss';
+@import '../scss/media.scss';
+
+.user-details-card-lower {
+  padding-top: 8px;
+  border-top: 1px solid $grey-background;
+  .book-appointment-desktop {
+    border-radius: 2px;
+    background-color: $white-color;
+    color: $branding-green-color;
+    font-size: 14px;
+    font-weight: bold;
+    padding: 4px 8px;
+    border: 1px solid $branding-green-color;
+    button {
+      background: inherit;
+      color: inherit;
+      border: 0;
+      padding: 0;
+      width: 100%;
+      &:active,
+      &:focus {
+        outline: 0;
+        border: 0;
+      }
+    }
+  }
+}
+
+.user-language-section-left {
+  font-size: 14px;
+  color: $subtext1;
+  font-weight: bold;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  img {
+    height: 20px;
+    width: 20px;
+    margin-right: 8px;
+  }
+  @include medium-viewport {
+    font-size: 12px;
+  }
+}

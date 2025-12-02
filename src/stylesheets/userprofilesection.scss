@@ -1,0 +1,82 @@
+@import '../scss/variables.scss';
+@import '../scss/media.scss';
+
+$profile-sizing: 75px;
+
+.user-profile-section-left {
+  .profile-pic {
+    height: $profile-sizing;
+    width: $profile-sizing;
+    @include medium-viewport {
+      $size: 48px;
+      height: $size;
+      width: $size;
+    }
+  }
+  .profile-pic-option-name {
+    padding-top: 0;
+    height: $profile-sizing;
+    width: $profile-sizing;
+    line-height: $profile-sizing;
+    margin-right: 12px;
+    font-size: 32px;
+    @include medium-viewport {
+      $size: 48px;
+      height: $size;
+      width: $size;
+      line-height: $size;
+      font-size: 20px;
+    }
+  }
+}
+
+.user-profile-section-left {
+  display: flex;
+  flex-direction: row;
+}
+
+.user-profile-section-info {
+  display: flex;
+  flex-direction: column;
+  > * {
+    flex: 1;
+  }
+  h2 {
+    margin: 0;
+    font-size: 18px;
+    font-weight: bold;
+    line-height: 1.44444em;
+    @include medium-viewport {
+      font-size: 16px;
+    }
+    a {
+      color: $text1;
+      font-weight: inherit;
+    }
+  }
+}
+
+.user-profile-section-specialty,
+.user-profile-section-recommendations {
+  color: $subtext1;
+  font-size: 14px;
+  @include medium-viewport {
+    font-size: 12px;
+  }
+}
+
+.user-profile-section-specialty {
+  font-weight: bold;
+}
+
+.user-profile-section-extra-info {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.user-profile-section-right {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}

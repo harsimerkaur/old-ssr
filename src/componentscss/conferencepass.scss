@@ -1,0 +1,76 @@
+@import '../scss/variables.scss';
+@import '../scss/media.scss';
+
+.header-text-top-bold {
+  font-size: 18px;
+}
+
+#login-popup-checkbox:checked ~ .login-popup-modal {
+  max-height: 80vh;
+  overflow-y: scroll;
+  -ms-overflow-style: none;
+}
+
+.coupon-component .login-popup-modal-content {
+  padding-top: 12%;
+}
+
+.select-education,
+.add-education {
+  margin-bottom: 16px;
+  border-bottom: 1px solid $grey-background;
+  cursor: pointer;
+}
+
+.select-education-header,
+.add-education-header,
+.access-code-input-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 16px;
+}
+
+.access-code-input-header {
+  margin-bottom: 12px;
+}
+
+.educations-list-component,
+.educations-entries-component {
+  .false > & {
+    display: none;
+  }
+  .true > & {
+    display: block;
+  }
+}
+
+.select-education,
+.add-education {
+  svg {
+    cursor: pointer;
+  }
+  &.false {
+    opacity: 0.5;
+  }
+  &.true {
+    opacity: 1;
+  }
+  &.false svg {
+    transform: scale(-1, 1);
+  }
+  &.true svg {
+    transform: scale(1, -1);
+  }
+}
+
+.submit-button,
+.submit-button:hover {
+  &.invalid {
+    background-color: $branding-red-color;
+    font-size: 14px;
+    white-space: pre-wrap;
+  }
+}

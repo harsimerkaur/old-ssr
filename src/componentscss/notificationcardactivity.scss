@@ -1,0 +1,63 @@
+@import '../scss/variables.scss';
+@import '../scss/media.scss';
+
+@mixin truncate-text {
+  width: calc(90% - 0px);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  display: block;
+}
+
+.notification-card-activity {
+  background: $white-color;
+  border-bottom: 1px solid rgba(#b0bec5, 0.67);
+  $padding-verticals: #{get-media-value(desktop)};
+  padding-top: #{$padding-verticals};
+  padding-bottom: #{$padding-verticals};
+  &:last-of-type {
+    border-bottom: none;
+  }
+}
+
+.notification-card-left {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-right: 12px;
+  padding: 4px 16px;
+  border-radius: 4px;
+  font-weight: bold;
+  .score_cheer & {
+    background: rgba($branding-green-color, 0.1);
+    color: #00c438;
+    position: relative;
+    &::before {
+      content: '+';
+    }
+  }
+  .score_sad & {
+    background: rgba(#ff8659, 0.2);
+    color: #e16261;
+  }
+}
+
+.notification-card-right {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+  width: 100%;
+  .text,
+  .sub_text {
+    @include truncate-text;
+    padding-right: 12px;
+  }
+  .text {
+    font-size: 1rem;
+    color: $text1;
+  }
+  .sub_text {
+    font-size: 0.8rem;
+    color: #b0bec5;
+  }
+}

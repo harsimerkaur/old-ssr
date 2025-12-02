@@ -1,0 +1,36 @@
+@import '../scss/variables.scss';
+@import '../scss/media.scss';
+
+footer[data-role='page-footer'] {
+  ul,
+  h3 {
+    @include medium-viewport {
+      padding: 0 map-get($right-left-padding, mobile);
+    }
+  }
+}
+
+.order_li {
+  font-size: 14px;
+  line-height: 1.8;
+  color: #6c6c6c;
+  list-style: none;
+}
+
+.footer_curofy {
+  font-size: 14px;
+  font-weight: 500;
+  letter-spacing: 2.4px;
+  color: $text1;
+  line-height: 3;
+  font-weight: bold;
+}
+
+.copyright {
+  font-size: 14px;
+  line-height: 1.6;
+  color: $text1;
+  @include medium-viewport {
+    margin: 0;
+  }
+}

@@ -1,0 +1,139 @@
+@import '../scss/variables.scss';
+@import '../scss/media.scss';
+
+$user-info-padding: 0 0 16px;
+
+// <DiscussionUserInfo />
+
+.discussion-user {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: $user-info-padding;
+  margin-bottom: 16px;
+  &.discussion-user-border {
+    border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+  }
+  .discussion-card-container & {
+    padding-top: 20px;
+  }
+}
+
+.discussion-user-left {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  margin-right: 12px;
+  .profile-pic {
+    margin-left: 0;
+  }
+  .profile-pic-option-name {
+    padding-top: 0;
+    height: 48px;
+    width: 48px;
+    line-height: 48px;
+    margin-right: 12px;
+    font-size: 18px;
+  }
+}
+
+.discussion-user-right button {
+  outline: 0;
+  background: transparent;
+  &.discussion-user-svg-follow {
+    border: 0;
+    padding: 0;
+    display: none;
+    @include medium-viewport {
+      display: flex;
+    }
+  }
+}
+
+.discussion-user-info {
+  width: 100%;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.discussion-user-name {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  width: 100%;
+  font-size: 16px;
+  font-weight: 600;
+  font-style: normal;
+  font-stretch: normal;
+  line-height: 1.5;
+  letter-spacing: 0.1px;
+  color: #2d2d2d;
+  text-decoration: none;
+  &:hover,
+  &:focus {
+    font-weight: 600;
+    color: #2d2d2d;
+    text-decoration: none;
+  }
+}
+
+.user-specialty-section {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  svg {
+    margin-right: 4px;
+  }
+}
+
+.discussion-user-specialty {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  font-size: 14px;
+  font-weight: normal;
+  font-style: normal;
+  font-stretch: normal;
+  line-height: 1.71;
+  letter-spacing: 0.1px;
+  color: #a0a0a0;
+  margin: 0;
+  width: 100%;
+}
+
+.delete_discussion {
+  color: #f44336;
+  width: 70px;
+  height: 24px;
+  font-size: 12px;
+  font-weight: normal;
+  font-style: normal;
+  font-stretch: normal;
+  text-align: center;
+  margin-bottom: 0;
+  padding: 8px 12px;
+  border-radius: 2px;
+  border: solid 0.5px #f44336;
+  text-decoration: none;
+  transition: all 1s linear;
+  cursor: pointer;
+}
+
+.discussion-user-follow {
+  font-size: 12px;
+  font-weight: normal;
+  font-style: normal;
+  font-stretch: normal;
+  line-height: normal;
+  letter-spacing: normal;
+  padding: 8px 12px;
+  color: $branding-red-color;
+  border: solid 1px $branding-red-color;
+  border-radius: 1px;
+  text-decoration: none;
+  transition: all 1s linear;
+  cursor: pointer;
+}

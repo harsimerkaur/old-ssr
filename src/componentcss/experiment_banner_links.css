@@ -1,0 +1,40 @@
+.banner-links {
+  border-radius: 2px;
+  background-color: #009b86;
+  color: #ffffff;
+  padding: 12px 24px;
+  font-weight: 600;
+  position: fixed;
+  text-decoration: none;
+  bottom: 5px;
+  left: 5px;
+  width: calc(100% - 10px);
+  font-size: 18px;
+  text-align: center;
+  box-shadow: #d3d4d4 1px 0px 4px;
+}
+
+.banner-links span {
+  display: block;
+  color: #eaeaea;
+  font-size: 10px;
+  text-transform: initial;
+}
+
+.banner-links:hover {
+  font-weight: 600;
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.banner-links:active {
+  font-weight: 600;
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.banner-links:focus {
+  font-weight: 600;
+  color: #ffffff;
+  text-decoration: none;
+}

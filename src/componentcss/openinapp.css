@@ -1,0 +1,32 @@
+.open-in-app--top-banner-div {
+  position: fixed;
+  top: -70px;
+  left: 0;
+  right: 0;
+  z-index: 4;
+  text-align: center;
+  transition: top 0.8s ease-in-out;
+}
+
+@media (max-width: 480px) {
+  .open-in-app--top-banner-div.show_banner {
+    top: 15px;
+  }
+}
+
+.open-in-app--top-banner {
+  text-align: center;
+  background: #009b86;
+  z-index: 20000;
+  color: black;
+  padding: 10px;
+  padding-left: 50px;
+  font-size: 16px;
+  font-weight: 600 !important;
+  color: #ffffff !important;
+  padding-right: 50px;
+  border-radius: 4px;
+  background-color: #009b86;
+  box-shadow: 0 2px 20px 0 rgba(0, 0, 0, 0.2);
+  transition: top 0.8s ease-in-out;
+}

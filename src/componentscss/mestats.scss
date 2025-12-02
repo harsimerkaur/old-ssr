@@ -1,0 +1,42 @@
+@import '../scss/variables.scss';
+@import '../scss/media.scss';
+@import '../scss/helpers.scss';
+
+.me-statistics {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 0;
+  box-shadow: 0 0 1px 0 rgba(0, 0, 0, 0.2);
+}
+
+.each-stat {
+  background: $grey-background;
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  padding: 8px 0;
+  @include more-separator;
+  &:last-of-type {
+    &::after {
+      width: 0;
+      background: none;
+    }
+  }
+}
+
+.each-stat-data,
+.each-stat-name {
+  color: #455a64;
+}
+
+.each-stat-data {
+  font-weight: bold;
+  font-size: 16px;
+}
+
+.each-stat-name {
+  font-size: 12px;
+}

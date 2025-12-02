@@ -1,0 +1,62 @@
+.notification-card-activity {
+  background: #ffffff;
+  border-bottom: 1px solid rgba(176, 190, 197, 0.67);
+  padding-top: 24px;
+  padding-bottom: 24px;
+}
+
+.notification-card-activity:last-of-type {
+  border-bottom: none;
+}
+
+.notification-card-left {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-right: 12px;
+  padding: 4px 16px;
+  border-radius: 4px;
+  font-weight: bold;
+}
+
+.score_cheer .notification-card-left {
+  background: rgba(0, 155, 134, 0.1);
+  color: #00c438;
+  position: relative;
+}
+
+.score_cheer .notification-card-left::before {
+  content: '+';
+}
+
+.score_sad .notification-card-left {
+  background: rgba(255, 134, 89, 0.2);
+  color: #e16261;
+}
+
+.notification-card-right {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+  width: 100%;
+}
+
+.notification-card-right .text,
+.notification-card-right .sub_text {
+  width: calc(90% - 0px);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  display: block;
+  padding-right: 12px;
+}
+
+.notification-card-right .text {
+  font-size: 1rem;
+  color: #263238;
+}
+
+.notification-card-right .sub_text {
+  font-size: 0.8rem;
+  color: #b0bec5;
+}

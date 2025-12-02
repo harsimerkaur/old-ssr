@@ -1,0 +1,15 @@
+@import '../scss/variables.scss';
+@import '../scss/media.scss';
+
+.news_button,
+.news_button:hover,
+.news_button:active {
+  display: table;
+  margin: auto;
+  padding: 8px 50px;
+  background-color: $branding-green-color;
+  color: $white-color;
+  font-size: 20px;
+  letter-spacing: 0.4px;
+  text-transform: uppercase;
+}

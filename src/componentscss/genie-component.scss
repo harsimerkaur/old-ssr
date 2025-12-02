@@ -1,0 +1,212 @@
+@import '../scss/variables.scss';
+@import '../scss/media.scss';
+
+$genie-new-background: #f6ce59;
+$genie-featured-background: #36bcff;
+$genie-first: #45bb8b;
+$genie-second: #638ef8;
+$genie-last: #2e86c7;
+
+// common styles
+
+.genie-resource,
+.genie-placeholder,
+.conference-content,
+.conference-session-image,
+.gallery-intersection {
+  margin-bottom: 16px;
+}
+
+.genie-content,
+.genie-placeholder,
+.conference-content {
+  padding: 16px;
+  @include var(padding-left);
+  @include var(padding-right);
+}
+
+// genie data loaded
+
+.genie-resource,
+.conference-content {
+  width: 100%;
+  background-color: $white-color;
+  display: flex;
+  cursor: pointer;
+  $text-color: black;
+  &,
+  &:focus,
+  &:hover,
+  &:active {
+    color: $text-color;
+  }
+}
+
+.genie-content,
+.genie-corner-new,
+.genie-corner-featured {
+  width: 100%;
+  margin-right: -100%;
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.genie-content {
+  img {
+    margin-right: 12px;
+    width: 36px;
+    object-fit: contain;
+    min-height: 36px;
+  }
+}
+
+.genie-corner-new {
+  position: relative;
+  div {
+    $border-size: 50px;
+    width: 0;
+    height: 0;
+    border-top: $border-size solid $genie-new-background;
+    border-left: $border-size solid transparent;
+    position: absolute;
+    top: 0;
+    right: 0;
+  }
+  span {
+    position: absolute;
+    top: 10px;
+    right: 2px;
+    transform: rotate(45deg);
+    font-size: 12px;
+    color: black;
+    text-transform: uppercase;
+    font-weight: bold;
+  }
+}
+
+.genie-corner-featured {
+  div {
+    $height: 20px;
+    $border-value: calc(#{$height} / 2);
+    $right-padding: 8px;
+    $left-padding: calc(#{$border-value} + calc(#{$right-padding} / 2));
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: $height;
+    position: absolute;
+    top: 4px;
+    right: 0;
+    padding: 0 $right-padding 0 $left-padding;
+    font-size: 12px;
+    background: $genie-featured-background;
+    color: $white-color;
+    &::after {
+      content: '';
+      position: absolute;
+      left: -1px;
+      bottom: 0;
+      width: 0;
+      height: 0;
+      border-left: $border-value solid white;
+      border-top: $border-value solid transparent;
+      border-bottom: $border-value solid transparent;
+    }
+  }
+}
+
+// genies loading
+
+.genie-placeholder {
+  background-color: $white-color;
+  display: flex;
+  align-items: center;
+}
+
+@keyframes placeHolderShimmer {
+  0% {
+    background-position: -468px 0;
+  }
+  100% {
+    background-position: 468px 0;
+  }
+}
+
+.genie-animated-background {
+  opacity: 0.7;
+  animation-duration: 1.25s;
+  animation-fill-mode: forwards;
+  animation-iteration-count: infinite;
+  animation-name: placeHolderShimmer;
+  animation-timing-function: linear;
+  background: linear-gradient(
+    to right,
+    $grey-background 8%,
+    #ddd 18%,
+    $grey-background 33%
+  );
+  background-size: 800px 104px;
+  position: relative;
+  height: 36px;
+  width: 100%;
+  &:first-of-type {
+    margin-right: 12px;
+    width: 36px;
+  }
+}
+
+.coupon-image-wrapper {
+  @include medium-viewport {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+  }
+  img {
+    width: 100%;
+    @include medium-viewport {
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      margin: auto;
+      min-width: 50%;
+      min-height: 50%;
+      object-fit: contain;
+    }
+  }
+}
+
+.conference-name,
+.conference-discussions {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.conference-session-image {
+  width: 100%;
+  object-fit: contain;
+}
+
+.conference-coupon {
+  display: flex;
+  align-items: center;
+  img {
+    margin-right: 12px;
+    width: 36px;
+    object-fit: contain;
+    min-height: 36px;
+  }
+}
+
+.conference-discussions a {
+  &,
+  &:hover,
+  &:focus {
+    color: black;
+  }
+}

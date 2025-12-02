@@ -1,0 +1,109 @@
+@import '../scss/variables.scss';
+@import '../scss/media.scss';
+
+$arrows-container-width: (
+  desktop: 6%,
+  mobile: 9%,
+);
+
+$arrows-svg-height: (
+  normal: 10%,
+  fullscreen-mobile: 4%,
+);
+
+$left-arrow-background: linear-gradient(
+  270deg,
+  transparent 0,
+  rgba(0, 0, 0, 0.25)
+);
+
+$right-arrow-background: linear-gradient(
+  90deg,
+  transparent 0,
+  rgba(0, 0, 0, 0.25)
+);
+
+.slick-slider,
+.slick-list,
+.slick-track {
+  width: 100%;
+  height: 100%;
+}
+
+.slick-slider * {
+  outline: none;
+}
+
+.web-carousel-left-arrow,
+.web-carousel-right-arrow {
+  height: 100%;
+  width: map-get($arrows-container-width, desktop);
+  z-index: 2;
+  display: flex !important;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  @include medium-viewport {
+    width: map-get($arrows-container-width, mobile);
+  }
+  &::before {
+    content: none;
+  }
+}
+
+.web-carousel-left-arrow,
+.web-carousel-right-arrow {
+  svg {
+    fill: rgba($white-color, 0.8);
+    width: 100%;
+    height: map-get($arrows-svg-height, normal);
+    @include medium-viewport {
+      .gallery-box-carousel-true & {
+        height: map-get($arrows-svg-height, fullscreen-mobile);
+      }
+    }
+  }
+  &:hover svg {
+    fill: $white-color;
+  }
+}
+
+@mixin background-hover-focus-colors($color) {
+  &,
+  &:hover,
+  &:focus {
+    background: $color;
+  }
+}
+
+.web-carousel-left-arrow {
+  left: 0;
+  @include background-hover-focus-colors($left-arrow-background);
+}
+
+.web-carousel-right-arrow {
+  right: 0;
+  @include background-hover-focus-colors($right-arrow-background);
+}
+
+.slick-slide {
+  > div {
+    height: 100%;
+  }
+}
+
+.slick-dots {
+  bottom: 0;
+  z-index: 2;
+}
+
+.slick-dots li button:before {
+  opacity: 1;
+  color: hsla(0, 0%, 100%, 0.5);
+  font-size: 8px;
+}
+
+.slick-dots li.slick-active button:before {
+  opacity: 1;
+  color: $white-color;
+}

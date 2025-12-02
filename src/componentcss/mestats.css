@@ -1,0 +1,52 @@
+.me-statistics {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 0;
+  box-shadow: 0 0 1px 0 rgba(0, 0, 0, 0.2);
+}
+
+.each-stat {
+  background: #eceff1;
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  padding: 8px 0;
+  position: relative;
+}
+
+.each-stat::after {
+  content: '';
+  position: absolute;
+  top: 20%;
+  bottom: 20%;
+  width: 1px;
+  right: 0;
+  background-image: linear-gradient(
+    to bottom,
+    rgba(176, 190, 197, 0),
+    #b0bec5 50%,
+    rgba(176, 190, 197, 0)
+  );
+}
+
+.each-stat:last-of-type::after {
+  width: 0;
+  background: none;
+}
+
+.each-stat-data,
+.each-stat-name {
+  color: #455a64;
+}
+
+.each-stat-data {
+  font-weight: bold;
+  font-size: 16px;
+}
+
+.each-stat-name {
+  font-size: 12px;
+}

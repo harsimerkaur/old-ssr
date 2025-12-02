@@ -1,0 +1,18 @@
+{{ with secret "kv/${PROJECT}/${AWS_ECS_CLUSTER}/${SERVICE}" }}
+FROM {{ key "/${PROJECT}/${AWS_ECS_CLUSTER}/${SERVICE}/BASE_IMAGE_URI" }}
+ENV AWS_ACCESS_KEY_ID="{{.Data.AWS_ACCESS_KEY_ID}}"
+ENV AWS_SECRET_ACCESS_KEY="{{.Data.AWS_SECRET_ACCESS_KEY}}"
+ENV AWS_DEFAULT_REGION="{{.Data.AWS_DEFAULT_REGION}}"
+ENV AWS_S3_BUCKET_NAME="{{.Data.AWS_S3_BUCKET_NAME}}"
+ADD ${SERVICE}/ecs_conf/etc /etc
+ADD ${SERVICE}/package.json /usr/local/${SERVICE}/package.json
+WORKDIR /usr/local/${SERVICE}
+RUN npm install
+ADD ${SERVICE} /usr/local/${SERVICE}
+RUN npm run build:{{ key "/${PROJECT}/${AWS_ECS_CLUSTER}/APP_ENV" }}
+RUN NODE_ENV={{ key "/${PROJECT}/${AWS_ECS_CLUSTER}/APP_ENV" }} node process-bugsnag-sourcemaps.js
+RUN find build/client/ -type f -exec gzip "{}" \; -exec mv "{}.gz" "{}" \;
+RUN aws s3 sync build/client/ s3://${AWS_S3_BUCKET_NAME}/ --metadata-directive REPLACE --content-encoding gzip
+CMD ["supervisord", "-c", "/etc/supervisor/supervisord.conf"]
+EXPOSE 80
+{{end}}

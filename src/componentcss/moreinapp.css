@@ -1,0 +1,100 @@
+.more-in-app-component {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+}
+
+.more-in-app-overlay {
+  display: block;
+  flex: 1;
+  background: rgba(0, 0, 0, 0.74);
+}
+
+.more-in-app-container {
+  background: linear-gradient(to right, #009b5f, #00849b);
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  padding: 10px;
+  padding-left: 24px;
+  padding-left: var(--right-left-padding, 24px);
+  padding-right: 24px;
+  padding-right: var(--right-left-padding, 24px);
+}
+
+@media only screen and (max-width: 992px) {
+  .more-in-app-container {
+    padding-left: 24px;
+    padding-left: var(--right-left-padding, 24px);
+  }
+}
+
+@media only screen and (max-width: 767px) {
+  .more-in-app-container {
+    padding-left: 16px;
+    padding-left: var(--right-left-padding, 16px);
+  }
+}
+
+@media only screen and (max-width: 992px) {
+  .more-in-app-container {
+    padding-right: 24px;
+    padding-right: var(--right-left-padding, 24px);
+  }
+}
+
+@media only screen and (max-width: 767px) {
+  .more-in-app-container {
+    padding-right: 16px;
+    padding-right: var(--right-left-padding, 16px);
+  }
+}
+
+.more-in-app-news {
+  width: 20%;
+  height: 100%;
+}
+
+.more-in-app-news .st0 {
+  fill: #3cc5e6;
+}
+
+.more-in-app-news .st1 {
+  fill: white;
+}
+
+.more-in-app-description {
+  display: flex;
+  flex-direction: column;
+  margin-left: 16px;
+  color: white;
+}
+
+.more-in-app-description a {
+  color: inherit;
+  outline: none;
+  background-color: inherit;
+  margin-top: 8px;
+  border: 1px solid white;
+  border-radius: 4px;
+  padding: 8px 12px;
+  width: max-content;
+  font-size: 16px;
+  font-weight: bold;
+  line-height: 1;
+  text-transform: uppercase;
+}
+
+.more-in-app-text {
+  font-size: 18px;
+  letter-spacing: 0.8px;
+  font-weight: bold;
+  line-height: 1.1;
+  margin: 0;
+  color: #e1e1e1;
+}

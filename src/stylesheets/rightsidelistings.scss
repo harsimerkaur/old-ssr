@@ -1,0 +1,14 @@
+@import '../scss/variables.scss';
+@import '../scss/media.scss';
+
+.right-side-listings {
+  padding-bottom: 16px;
+  display: flex;
+  flex-direction: column;
+  .right-side-listing-link {
+    color: #a0a0a0;
+  }
+  &.user-profile-suggested-users {
+    margin-bottom: 0;
+  }
+}

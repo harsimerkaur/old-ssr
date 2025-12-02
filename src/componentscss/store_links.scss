@@ -1,0 +1,38 @@
+@import '../scss/variables.scss';
+@import '../scss/media.scss';
+
+@mixin font-prop($font-weight: 500, $font-size: 14px, $font-color: $text1) {
+  font-weight: $font-weight;
+  font-size: $font-size;
+  color: $font-color;
+}
+
+.store-links__ {
+  &more-text {
+    @include font-prop($font-size: 20px);
+  }
+  &unlock-text {
+    @include font-prop(300);
+  }
+  &div {
+    margin-top: 20px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-gap: 0.8em;
+  }
+  &play-store,
+  &app-store {
+    img {
+      width: 100%;
+    }
+  }
+}
+
+.app-link-container {
+  display: flex;
+  width: 100%;
+  @include medium-viewport {
+    display: block;
+    margin-top: 4%;
+  }
+}

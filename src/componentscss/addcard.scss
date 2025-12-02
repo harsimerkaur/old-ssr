@@ -1,0 +1,70 @@
+@import '../scss/variables.scss';
+@import '../scss/media.scss';
+
+.card-container {
+  background-color: $white-color;
+  margin-top: 10px;
+  box-shadow: 0 2px 4px 0 rgba(0, 0, 0, 0.1);
+}
+
+.logo-cover {
+  height: 250px;
+  background: $grey-background;
+  background-repeat: no-repeat;
+  background-size: contain;
+  @include mobile-potrait {
+    height: 100px;
+    background-size: cover;
+  }
+}
+
+.add_card {
+  padding: 0 $discussion-card-padding 16px;
+}
+
+.add-text {
+  font-size: 16px;
+  font-weight: bold;
+  font-style: normal;
+  font-stretch: normal;
+  line-height: normal;
+  letter-spacing: normal;
+  text-align: center;
+  color: $text1;
+  padding-top: 30px;
+}
+
+.add-sub-text {
+  font-size: 13px;
+  font-weight: normal;
+  font-style: normal;
+  font-stretch: normal;
+  line-height: normal;
+  letter-spacing: normal;
+  text-align: center;
+  color: #455a64;
+}
+
+.add-btn-cover {
+  margin-top: 30px;
+}
+
+.add-btn-text,
+.add-btn-text:hover {
+  width: 100%;
+  outline: 0;
+  border: 0;
+  border-radius: 4px;
+  background-color: $branding-green-color;
+  font-size: 14px !important;
+  font-weight: 500 !important;
+  font-style: normal;
+  font-stretch: normal;
+  line-height: normal;
+  letter-spacing: normal;
+  text-align: center;
+  color: $white-color !important;
+  height: 36px;
+  line-height: 36px;
+  margin-bottom: 0;
+}

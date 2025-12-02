@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
+    <defs>
+        <filter id="41plgopzra">
+            <feColorMatrix in="SourceGraphic" values="0 0 0 0 0.152941 0 0 0 0 0.152941 0 0 0 0 0.152941 0 0 0 1.000000 0"/>
+        </filter>
+    </defs>
+    <g fill="none" fill-rule="evenodd">
+        <g filter="url(#41plgopzra)" transform="translate(-56 -24)">
+            <g>
+                <path d="M0 0H16V16H0z" transform="translate(56 24)"/>
+                <path fill="#000" fill-rule="nonzero" d="M2 5L7.981 10.981 13.963 5z" transform="translate(56 24)"/>
+            </g>
+        </g>
+    </g>
+</svg>

@@ -1,0 +1,6 @@
+@import '../scss/variables.scss';
+@import '../scss/media.scss';
+
+.not-found-people-wrapper {
+  @include var(padding);
+}

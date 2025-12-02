@@ -1,0 +1,25 @@
+@import '../scss/variables.scss';
+@import '../scss/media.scss';
+
+.side-counts-wrapper {
+  width: $left-width;
+  padding: 0 16px;
+}
+
+.profile-views-container {
+  flex-grow: 1;
+  padding: 24px;
+  @include var(padding-left);
+  @include var(padding-right);
+  @include medium-viewport {
+    padding-top: 16px;
+    padding-bottom: 16px;
+    height: calc(100vh - 110px);
+    overflow-y: scroll;
+  }
+}
+
+.increase-views-wrapper {
+  width: $right-width;
+  padding-left: 16px;
+}

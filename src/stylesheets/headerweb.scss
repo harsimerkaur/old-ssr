@@ -1,0 +1,185 @@
+@import '../scss/variables.scss';
+@import '../scss/media.scss';
+
+.header-web-main {
+  width: 100%;
+  background-color: $white-color;
+  padding: 8px 0;
+  display: flex;
+  align-items: center;
+}
+
+.header-section-left {
+  flex: 0 0 $left-width;
+  @include var(padding-left);
+}
+
+.header-section-middle {
+  flex-grow: 1;
+  flex-basis: auto;
+}
+
+.header-section-right {
+  flex: 0 0 $right-width;
+  @include var(padding-right);
+  padding-left: 16px;
+}
+
+.header-web-tabs {
+  padding: 8px 0 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.menu-option-desk {
+  margin-bottom: 0;
+  padding-bottom: 8px;
+  font-weight: 600;
+}
+
+.menu-bar-text-active-desk {
+  color: $branding-green-color;
+}
+
+.header-top-web {
+  border-bottom: 1px solid #e6e6e6;
+  background-color: $white-color;
+  box-shadow: none;
+  position: fixed;
+  z-index: 10;
+  top: 0;
+  right: 0;
+  left: 0;
+  transition: transform 500ms cubic-bezier(0.5, 0, 0.5, 1);
+  will-change: transform;
+}
+
+.menu-bar-text-other-desk,
+.menu-bar-text-other-desk:hover {
+  color: $text1;
+}
+
+.active_button_desk {
+  border-bottom: 3.5px solid $branding-green-color !important;
+  color: $branding-green-color !important;
+  opacity: 1 !important;
+  text-decoration: none;
+  &:focus {
+    text-decoration: none;
+  }
+}
+
+.menu-header-options-desk {
+  padding-left: 18px;
+}
+
+.header-section-right {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.header-web-right-left {
+  flex: 2;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.header-web-search-icon-wrapper {
+  display: flex;
+}
+
+.header-web-right-right {
+  flex: 1.6;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.header-web-notification {
+  display: flex;
+  justify-content: flex-end;
+  margin-right: 36px;
+}
+
+.curofy-logo {
+  height: 24px;
+  object-fit: contain;
+  width: auto;
+  @include large-viewport {
+    width: 150px;
+  }
+}
+
+.marginRight40 {
+  margin-right: 40px;
+  display: inline-block;
+}
+
+.curofy-login-header-web {
+  font-size: 14px;
+  font-weight: bold;
+  border-radius: 4px;
+  padding: 8px 12px;
+  outline: none;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+  flex-basis: 48%;
+  &:hover {
+    font-weight: bold;
+  }
+}
+
+.curofy-button-bordered {
+  border: 2px solid $branding-green-color;
+  background: $white-color;
+  color: $branding-green-color;
+  &:hover {
+    color: $branding-green-color;
+    font-weight: bold;
+  }
+}
+
+.curofy-button-background {
+  border: 2px solid transparent;
+  background: $branding-green-color;
+  color: $white-color;
+  &:hover {
+    color: $white-color;
+  }
+}
+
+.header-web-post-case {
+  font-size: 14px;
+  font-weight: bold;
+  letter-spacing: 0.6px;
+  text-transform: uppercase;
+  color: $white-color;
+  border-radius: 4px;
+  padding: 8px 12px;
+  background: $branding-green-color;
+  outline: none;
+  border: none;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  svg {
+    $dimensions: 14px;
+    height: $dimensions;
+    width: $dimensions;
+    margin-right: 8px;
+  }
+}
+
+.header-web-notification-profile {
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-end;
+  align-items: center;
+  flex: 1;
+}

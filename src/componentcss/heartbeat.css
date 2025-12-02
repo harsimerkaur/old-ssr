@@ -1,0 +1,11 @@
+.heartbeat-svg polyline {
+  stroke-miterlimit: 10;
+  stroke-dasharray: 200;
+  animation: dash 8s linear forwards infinite;
+}
+
+@keyframes dash {
+  to {
+    stroke-dashoffset: 1000;
+  }
+}

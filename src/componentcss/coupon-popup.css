@@ -1,0 +1,96 @@
+.submit-button,
+.submit-button:hover {
+  font-size: 16px;
+  font-weight: 600 !important;
+  letter-spacing: 0.2;
+  color: #ffffff !important;
+  width: 100%;
+  background-color: #009b86;
+  padding: 10px;
+  text-decoration: none;
+  border: 0;
+  border-radius: 2px;
+  outline: none;
+}
+
+.submit-button.invalid,
+.submit-button:hover.invalid {
+  background-color: #f87060;
+}
+
+div.submit-button,
+div.submit-button:hover {
+  cursor: default;
+}
+
+.coupon-component .login-popup-modal {
+  max-width: 50%;
+  min-width: 30%;
+}
+
+@media (max-width: 480px) {
+  .coupon-component .login-popup-modal {
+    max-width: 90%;
+    min-width: 90%;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 1024px) {
+  .coupon-component .login-popup-modal {
+    max-width: 60%;
+    min-width: 60%;
+  }
+}
+
+.coupon-component .login-popup-modal-content {
+  padding-bottom: 7%;
+}
+
+.coupon-component header {
+  margin-bottom: 16px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.coupon-component input {
+  outline: 0;
+  border: 1px solid #eceff1;
+  height: 40px;
+  padding: 10px;
+  width: 100%;
+  margin-bottom: 12px;
+}
+
+.coupon-component .download-coupon {
+  background-color: #009b86;
+  color: #ffffff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 16px 0;
+  font-size: 20px;
+  text-decoration: none;
+  margin-bottom: 16px;
+  border-radius: 2px;
+}
+
+.coupon-component .download-coupon:hover,
+.coupon-component .download-coupon:active,
+.coupon-component .download-coupon:focus {
+  background-color: #009b86;
+  color: #ffffff;
+  text-decoration: none;
+}
+
+@media (max-width: 480px) {
+  .coupon-component .download-coupon {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    margin: 4px;
+    border-radius: 0;
+    z-index: 2;
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "FIREBASE_CONFIG": {
+    "apiKey": "AIzaSyAm8MVkRohP_M5VuPY83AxxCqYfA278suI",
+    "authDomain": "curofy-staging-eaab6.firebaseapp.com",
+    "databaseURL": "https://curofy-staging-eaab6.firebaseio.com",
+    "projectId": "curofy-staging-eaab6",
+    "storageBucket": "curofy-staging-eaab6.appspot.com",
+    "messagingSenderId": "664090023288",
+    "appId": "1:664090023288:web:f8b83f9a296f0389b7648d",
+    "publicVapidKey": "BBTO65FZMm2LmBGduoljDxmfMtBsjYZlWNiU5hLWyuapkRLZutgjV3GBhah5DvuYuWrDA-gXvhIGINtVgYDsdik"
+  },
+  "CROSS_LISTING_HEADERS_CONFIG": {
+    "client_id": "2spffnp02ujmltciokm8jvg3m2",
+    "rg_project_id": "curofydev",
+    "rg_application": "curofy",
+    "rg_application_version": "1",
+    "rg_source": "web"
+  },
+  "STATIC_PATH": "http://localhost:3001/",
+  "API_HOST": "https://curofy.com",
+  "MIXPANEL_TOKEN": "{{.Data.MIXPANEL_TOKEN}}",
+  "FB_APP_ID": "{{.Data.FB_APP_ID}}",
+  "CUROFY_URL" : "https://curofy.com",
+  "PROJECT_HOSTNAME" : "curofy.com",
+  "CROSS_BASE_URL_E_CONSULT_LISTING": "https://listing.rgreach.com/new-delhi/all-doctors?e_consult=true",
+  "CROSS_BASE_URL": "https://listing.rgreach.com/",
+  "CROSS_URL": "https://listing.rgreach.com/appointment/book/widget/curofy/{CUROFY_DOCTOR_ID}?source_id=9c50b230-b392-11e9-852a-154f1a7e775b",
+  "MANIFEST_FILE": "https://curofy-static.s3-ap-southeast-1.amazonaws.com/web/manifest/manifest.json",
+  "BUGSNAG_ENVIRONMENT": "production",
+  "BUGSNAG_API_KEY": "081f9a901a26566e992637324ff1cfd7",
+  "GOOGLE_CLIENT_ID": "311897073969-trp991cf04ajuujlq7c1m1sk15k3p0sc.apps.googleusercontent.com",
+  "CROSS_PLUS_URL":"https://doctor.rgcross.com",
+  "RG_DOCTOR_LISTING": "https://www.rgcross.com/",
+  "userDetailsEncrypt": "RgUjXn2r5u8x/A?D(" 
+}

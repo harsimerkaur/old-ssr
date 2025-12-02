@@ -1,0 +1,36 @@
+@import '../scss/variables.scss';
+@import '../scss/media.scss';
+
+.carousel-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+  padding: 0;
+  @include var(padding-left);
+  @include var(padding-right);
+}
+
+.carousel-header-left-side {
+  display: flex;
+  flex-direction: column;
+}
+
+.carousel-header-right-side span {
+  font-size: 1rem;
+  font-weight: bold;
+  font-style: normal;
+  font-stretch: normal;
+  cursor: pointer;
+  color: $branding-green-color;
+}
+
+.carousel-header-title {
+  font-size: 1rem;
+  font-weight: bold;
+}
+
+.carousel-header-subtitle {
+  color: $subtext1;
+  font-size: 12px;
+}

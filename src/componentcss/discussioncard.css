@@ -1,0 +1,1123 @@
+/*
+  Overflow on discussion-user name and specialty as per https://css-tricks.com/flexbox-truncated-text/
+  .flex-child {
+    flex: 1; // 100% width
+    min-width: 0; // the trick
+  }
+  .flex-child > p {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+*/
+.discussion-card-container {
+  display: block;
+  background-color: #ffffff;
+  width: 100%;
+  box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.12);
+  border-radius: 1.1px;
+  padding: 0;
+  padding-left: 24px;
+  padding-left: var(--right-left-padding, 24px);
+  padding-right: 24px;
+  padding-right: var(--right-left-padding, 24px);
+  margin-bottom: 16px;
+  opacity: 1;
+  transition: opacity 500ms ease-in;
+}
+
+.discussion-card-container-wrapper hr {
+  margin: 0 !important;
+}
+
+@media only screen and (max-width: 992px) {
+  .discussion-card-container {
+    padding-left: 24px;
+    padding-left: var(--right-left-padding, 24px);
+  }
+}
+
+@media only screen and (max-width: 767px) {
+  .discussion-card-container {
+    padding-left: 16px;
+    padding-left: var(--right-left-padding, 16px);
+  }
+}
+
+@media only screen and (max-width: 992px) {
+  .discussion-card-container {
+    padding-right: 24px;
+    padding-right: var(--right-left-padding, 24px);
+  }
+}
+
+@media only screen and (max-width: 767px) {
+  .discussion-card-container {
+    padding-right: 16px;
+    padding-right: var(--right-left-padding, 16px);
+  }
+}
+
+.discussion-card-container.posting-new-discussion {
+  opacity: 0.6;
+  pointer-events: none;
+}
+
+.concluded-discussion-header,
+.discussion-case-text-section + *,
+.concluded-answer-section .discussion-user-answer,
+.discussion-special-text-container,
+.discussion-body-linked,
+.discussion-shared-content {
+  margin-left: calc(-1 * 24px);
+  margin-right: calc(-1 * 24px);
+}
+
+@media only screen and (max-width: 992px) {
+  .concluded-discussion-header,
+  .discussion-case-text-section + *,
+  .concluded-answer-section .discussion-user-answer,
+  .discussion-special-text-container,
+  .discussion-body-linked,
+  .discussion-shared-content {
+    margin-left: calc(-1 * 24px);
+    margin-right: calc(-1 * 24px);
+  }
+}
+
+@media only screen and (max-width: 767px) {
+  .concluded-discussion-header,
+  .discussion-case-text-section + *,
+  .concluded-answer-section .discussion-user-answer,
+  .discussion-special-text-container,
+  .discussion-body-linked,
+  .discussion-shared-content {
+    margin-left: calc(-1 * 16px);
+    margin-right: calc(-1 * 16px);
+  }
+}
+
+.discussion-body-linked {
+  display: block;
+  padding-left: 24px;
+  padding-left: var(--right-left-padding, 24px);
+  padding-right: 24px;
+  padding-right: var(--right-left-padding, 24px);
+}
+
+@media only screen and (max-width: 992px) {
+  .discussion-body-linked {
+    padding-left: 24px;
+    padding-left: var(--right-left-padding, 24px);
+  }
+}
+
+@media only screen and (max-width: 767px) {
+  .discussion-body-linked {
+    padding-left: 16px;
+    padding-left: var(--right-left-padding, 16px);
+  }
+}
+
+@media only screen and (max-width: 992px) {
+  .discussion-body-linked {
+    padding-right: 24px;
+    padding-right: var(--right-left-padding, 24px);
+  }
+}
+
+@media only screen and (max-width: 767px) {
+  .discussion-body-linked {
+    padding-right: 16px;
+    padding-right: var(--right-left-padding, 16px);
+  }
+}
+
+.concluded-discussion-header {
+  background: #009b86;
+  font-size: 12px;
+  font-weight: 600;
+  font-style: normal;
+  font-stretch: normal;
+  line-height: 1;
+  letter-spacing: normal;
+  color: #ffffff;
+  padding: 7px 0 5px 12px;
+}
+
+.discussion-specialty {
+  margin-bottom: 8px;
+}
+
+.specialties-each-tag {
+  text-transform: lowercase;
+  font-size: 12px;
+  font-weight: normal;
+  font-style: normal;
+  font-stretch: normal;
+  line-height: 1.33;
+  letter-spacing: normal;
+  color: #009b86;
+  cursor: pointer;
+}
+
+.specialties-each-tag:not(:last-child)::after {
+  content: ' | ';
+  color: #b0bec5;
+}
+
+.discussion-case-text-section + * {
+  margin-top: 16px;
+}
+
+.discussion-case-text-section + *.gallery-box-carousel-true {
+  margin: 0;
+}
+
+.discussion-case-text-section + *.discussion-polls-section {
+  margin-left: 0;
+  margin-right: 0;
+}
+
+.discussion-title {
+  font-size: 18px;
+  color: #484848;
+  font-weight: bold;
+  margin: 12px 0 12px;
+}
+
+.discussion-title::first-letter {
+  text-transform: uppercase;
+}
+
+.case-details-complete {
+  white-space: pre-wrap;
+  word-break: break-word;
+  font-size: 16px;
+  font-weight: normal;
+  font-style: normal;
+  font-stretch: normal;
+  line-height: 1.5;
+  letter-spacing: normal;
+  color: #263238;
+  margin: 0;
+}
+
+.see-more-text {
+  cursor: pointer;
+  color: #009b86;
+  margin-left: 1%;
+}
+
+.icon-margin-right {
+  margin-right: 7px;
+}
+
+.discussion-options {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.discussion-options p {
+  margin: 0;
+}
+
+.discussion-options-bottom-border {
+  border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+  padding-bottom: 0;
+}
+
+.discussion-options-left,
+.discussion-options-right {
+  display: flex;
+  align-items: center;
+  width: 60%;
+}
+
+.discussion-options-left {
+  justify-content: space-between;
+}
+
+.discussion-options-left span {
+  font-size: 14px;
+  font-weight: 600;
+  font-style: normal;
+  font-stretch: normal;
+  line-height: 1.14;
+  letter-spacing: normal;
+  color: #78909c;
+  fill: #78909c;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  padding: 16px 0;
+  user-select: none;
+}
+
+.discussion-options-left span:hover {
+  color: #9ba5aa;
+}
+
+.discussion-options-left span:hover svg,
+.discussion-options-left span:hover svg g,
+.discussion-options-left span:hover svg path {
+  fill: #9ba5aa;
+}
+
+.discussion-options-left .visible-medium {
+  display: none;
+}
+
+@media only screen and (max-width: 767px) {
+  .discussion-options-left .visible-medium {
+    display: flex;
+  }
+}
+
+.discussion-options-left .is-helpful {
+  color: #009b86;
+}
+
+.discussion-options-left .is-helpful:hover {
+  color: #009b86;
+}
+
+.discussion-options-left .is-helpful:hover svg path {
+  fill: #009b86;
+}
+
+@media only screen and (max-width: 767px) {
+  .discussion-options-left {
+    width: 100%;
+  }
+}
+
+.discussion-options-right {
+  justify-content: flex-end;
+  width: 40%;
+}
+
+.discussion-options-left .helpful-text,
+.discussion-options-left .helpful-text-green,
+.discussion-options-left .answer-text,
+.discussion-options-left .share-text {
+  text-transform: uppercase;
+  color: #8996a6;
+  font-size: 12px;
+  font-weight: 600;
+  font-style: normal;
+  font-stretch: normal;
+  line-height: 3.33;
+  letter-spacing: 1px;
+  text-align: center;
+}
+
+.discussion-options-left .helpful-text-green {
+  color: #009b86;
+}
+
+.discussion-options-left .helpful-text:hover,
+.discussion-options-left .answer-text:hover,
+.discussion-options-left .share-text:hover {
+  color: #44566c;
+}
+
+.discussion-options-left .helpful-text,
+.discussion-options-left .helpful-text-green {
+  padding-left: 0;
+}
+
+.discussion-options-left .icon-padding-right {
+  padding-right: 0.333em;
+}
+
+/** DrugCard actions ***/
+.drug-card-options {
+  display: flex;
+  padding: 0 0 1rem 0;
+}
+.discussion-commentbox-container {
+  flex-basis: 65%;
+}
+.drug-card-options-padding {
+  padding-top: 0.5rem;
+}
+.comment-box {
+  background: #ececec;
+  border-radius: 16px;
+  padding: 0.4rem 0.75rem;
+  font-style: normal;
+  font-weight: normal;
+  font-size: 0.875rem;
+  line-height: 18px;
+  color: #9c9c9c;
+}
+.discussion-actions {
+  display: flex;
+}
+/***********************/
+.total-helpful,
+.dr-answer-all,
+.discussion-edited-signifier {
+  font-size: 12px;
+  font-weight: normal;
+  font-style: normal;
+  font-stretch: normal;
+  line-height: 1.33;
+  letter-spacing: normal;
+  color: #b0bec5;
+}
+
+.total-helpful,
+.dr-answer-all {
+  text-align: right;
+  cursor: pointer;
+}
+
+.total-helpful {
+  color: #009b86;
+  cursor: pointer;
+}
+
+.dr-answer-all {
+  margin-right: 24px;
+}
+
+.concluded-answer-section {
+  padding-top: 12px;
+}
+
+.concluded-answer-section.concluded-feed-page {
+  border-top: 1px solid rgba(0, 0, 0, 0.06);
+}
+
+.concluded-answer-section .concluded-answer-title {
+  margin-bottom: 12px;
+  font-size: 16px;
+  font-weight: normal;
+  font-style: normal;
+  font-stretch: normal;
+  line-height: normal;
+  letter-spacing: normal;
+  color: #009b86;
+}
+
+.concluded-answer-section .discussion-user-answer {
+  padding: 16px;
+  padding-left: 24px;
+  padding-left: var(--right-left-padding, 24px);
+  padding-right: 24px;
+  padding-right: var(--right-left-padding, 24px);
+  background-color: rgba(0, 155, 134, 0.08);
+}
+
+@media only screen and (max-width: 992px) {
+  .concluded-answer-section .discussion-user-answer {
+    padding-left: 24px;
+    padding-left: var(--right-left-padding, 24px);
+  }
+}
+
+@media only screen and (max-width: 767px) {
+  .concluded-answer-section .discussion-user-answer {
+    padding-left: 16px;
+    padding-left: var(--right-left-padding, 16px);
+  }
+}
+
+@media only screen and (max-width: 992px) {
+  .concluded-answer-section .discussion-user-answer {
+    padding-right: 24px;
+    padding-right: var(--right-left-padding, 24px);
+  }
+}
+
+@media only screen and (max-width: 767px) {
+  .concluded-answer-section .discussion-user-answer {
+    padding-right: 16px;
+    padding-right: var(--right-left-padding, 16px);
+  }
+}
+
+.discussion-add-answer-box.answer-field {
+  margin: 16px 0 0;
+  padding-bottom: 16px;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+}
+
+@media only screen and (max-width: 767px) {
+  .discussion-add-answer-box.answer-field {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    width: 100%;
+    z-index: 3;
+    padding: 8px 8px;
+    margin: 0;
+    background-color: #ffffff;
+    box-shadow: 0 0 5px 2px rgba(0, 0, 0, 0.15);
+  }
+}
+
+.discussion-add-answer-box.answer-field .user-profile-pic-name,
+.discussion-add-answer-box.answer-field .user-profile-pic {
+  height: 40px;
+  width: 40px;
+}
+
+.discussion-add-answer-box.answer-field .user-profile-pic-name {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 100%;
+  color: #ffffff;
+}
+
+.discussion-add-answer-box.answer-field .discussion-reply-text-area-section {
+  padding: 7.5px 5px;
+}
+
+.discussion-add-answer-box {
+  display: flex;
+  align-items: center;
+}
+
+.discussion-add-answer-box > .user-profile-pic-div-name,
+.discussion-add-answer-box > .user-profile-pic-div {
+  margin-right: 10px;
+  align-self: flex-start;
+}
+
+@media only screen and (max-width: 767px) {
+  .discussion-add-answer-box > .user-profile-pic-div-name {
+    margin-top: 10px;
+    margin-bottom: 10px;
+  }
+}
+
+.discussion-add-answer-box .user-profile-pic-name {
+  margin: 0;
+  padding: 0;
+  font-size: 20px;
+}
+
+.discussion-reply-icon {
+  color: #009b86;
+  margin-left: auto;
+  padding: 0;
+  padding: 0 2px;
+  position: static;
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+}
+
+.discussion-reply-icon svg {
+  fill: #009b86;
+}
+
+.discussion-reply-text-area-section {
+  flex: 1;
+  display: flex;
+  flex-wrap: wrap;
+  border-radius: 2px;
+  background-color: #ffffff;
+  align-items: center;
+  border: 1px solid #d8d8d8;
+}
+
+.discussion-reply-text-area {
+  -webkit-user-modify: read-write-plaintext-only;
+  outline: none;
+  overflow-x: hidden;
+  border: 0;
+  flex-grow: 1;
+  word-break: break-word;
+  min-width: 0;
+  margin: 0 6px;
+  color: #44566c;
+  font-size: 14px;
+  font-weight: normal;
+  font-style: normal;
+  font-stretch: normal;
+  line-height: 1.71;
+  letter-spacing: 0.1px;
+}
+
+.discussion-reply-text-area.has-placeholder::before {
+  content: attr(placeholder);
+  opacity: 0.5;
+  cursor: text;
+  color: #a0a0a0;
+}
+
+.discussion-reply-text-area.has-placeholder + .discussion-reply-icon svg {
+  fill: #b0bec5;
+  cursor: default;
+}
+
+@media only screen and (max-width: 767px) {
+  .discussion-reply-text-area {
+    max-height: 12vh;
+  }
+}
+
+.concluded-discussion-all-answers {
+  margin-top: 16px;
+}
+
+.discussion-user-answer-section {
+  padding: 16px 0 24px;
+}
+
+.discussion-user-answer-section:not(:last-child) {
+  border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+}
+
+.discussion-user-answer-section .profile-pic-option-name {
+  padding-top: 0;
+}
+
+.discussion-user-answer-section .discussion-user,
+.concluded-answer-section .discussion-user {
+  padding: 0;
+  margin-bottom: 0;
+  border: none;
+  width: 100%;
+}
+
+.discussion-user-answer .profile-pic,
+.discussion-user-answer .profile-pic-option-name {
+  height: 40px;
+  width: 40px;
+  margin-right: 16px;
+}
+
+.discussion-user-answer .profile-pic-option-name {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 18px;
+  padding: 0;
+}
+
+.discussion-user-answer-upper-section {
+  display: flex;
+  margin-bottom: 16px;
+}
+
+.discussion-user-answer-section .discussion-user-left {
+  margin-right: 0;
+}
+
+.discussion-user-answer-section .discussion-user-info a {
+  font-size: 14px;
+  font-weight: 600;
+  font-style: normal;
+  font-stretch: normal;
+  line-height: 1.43;
+  letter-spacing: normal;
+  color: #2d2d2d;
+}
+
+.discussion-user-answer-section .discussion-user-info a:hover {
+  color: #2d2d2d;
+}
+
+.discussion-user-answer-section
+  .discussion-user-info
+  .discussion-user-specialty {
+  font-size: 12px;
+  font-weight: normal;
+  font-style: normal;
+  font-stretch: normal;
+  line-height: 1.67;
+  letter-spacing: normal;
+  color: #a0a0a0;
+}
+
+.discussion-user-answer-text {
+  white-space: pre-wrap;
+  word-break: break-word;
+  font-size: 16px;
+  font-weight: normal;
+  font-style: normal;
+  font-stretch: normal;
+  line-height: 1.36;
+  letter-spacing: normal;
+  color: #2d2d2d;
+  margin-top: 0;
+  margin-bottom: 16px;
+}
+
+.concluded-answer-section .discussion-user-answer-text {
+  margin-bottom: 0;
+}
+
+.discussion-answer-options {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 60%;
+}
+
+@media only screen and (max-width: 767px) {
+  .discussion-answer-options {
+    width: 100%;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 1024px) {
+  .discussion-answer-options {
+    width: 80%;
+  }
+}
+
+.discussion-add-answer-box.reply-field {
+  margin-top: 24px;
+  padding-left: 16px;
+  width: 100%;
+}
+
+@media (min-width: 768px) and (max-width: 1024px) {
+  .discussion-add-answer-box.reply-field {
+    width: 80%;
+  }
+}
+
+.discussion-add-answer-box.reply-field .user-profile-pic-div-name {
+  margin-right: 14px;
+}
+
+.discussion-add-answer-box.reply-field .user-profile-pic,
+.discussion-add-answer-box.reply-field .user-profile-pic-name {
+  height: 36px;
+  width: 36px;
+}
+
+.discussion-add-answer-box.reply-field .user-profile-pic-name {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50%;
+  color: #ffffff;
+}
+
+.discussion-add-answer-box.reply-field .discussion-reply-text-area-section {
+  padding: 5.5px 5px;
+}
+
+.discussion-answer-options
+  ~ .discussion-add-answer-box
+  .user-profile-pic-div-name,
+.discussion-add-answer-box.reply-field .user-profile-pic-div {
+  align-self: flex-start;
+}
+
+.agree-wrapper {
+  display: flex;
+  cursor: pointer;
+}
+
+.-ag-box,
+.-agree-box,
+.-total-agree-no {
+  padding: 4px;
+}
+
+.-ag-box,
+.-agree-box {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.-ag-box {
+  border: 1px solid #009b86;
+}
+
+.-agree-box {
+  background-color: rgba(0, 155, 134, 0.1);
+}
+
+.-up-image {
+  width: 13.5px;
+  height: 13.5px;
+  object-fit: contain;
+  margin-right: 4px;
+}
+
+.-ag-text,
+.-agree-text {
+  font-size: 12px;
+  font-weight: normal;
+  font-style: normal;
+  font-stretch: normal;
+  line-height: normal;
+  letter-spacing: normal;
+  margin: 0;
+  color: #009b86;
+}
+
+.-total-agree-no {
+  background-color: #009b86;
+  font-size: 12px;
+  font-weight: 500;
+  font-style: normal;
+  font-stretch: normal;
+  text-align: center;
+  color: #ffffff;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.-dw-box {
+  display: flex;
+  border-radius: 2px;
+  background-color: #eceff1;
+}
+
+.-downvote-box {
+  display: flex;
+}
+
+.-downvote-image {
+  padding: 4px;
+  margin: auto;
+}
+
+.-dw {
+  width: 15px;
+  height: 15px;
+  object-fit: contain;
+  margin: 2px;
+}
+
+.-dw-text-div {
+  margin: 0;
+  padding-right: 3px;
+  display: flex;
+  align-items: center;
+}
+
+.-dw-text {
+  font-size: 13px;
+  font-weight: 500;
+  font-style: normal;
+  font-stretch: normal;
+  text-align: left;
+  color: #78909c;
+  margin: 0;
+}
+
+.-downvote-text {
+  font-size: 13px;
+  font-weight: 500;
+  text-align: left;
+  color: #78909c;
+  margin: 0;
+}
+
+.reply-box {
+  display: flex;
+  margin-top: 0;
+  justify-content: center;
+  align-items: center;
+}
+
+.-reply-image-div {
+  font-size: 13px;
+  font-weight: 500;
+  text-align: left;
+  color: #78909c;
+  padding-right: 2px;
+}
+
+.total-reply {
+  border-radius: 2px;
+  margin-left: 2px;
+  background-color: #eceff1;
+}
+
+.total-reply-no {
+  font-size: 13px;
+  font-weight: 500;
+  text-align: left;
+  color: #78909c;
+  padding: 4px;
+  margin-bottom: 0;
+  margin-top: 0;
+}
+
+.discussion-reply-thread-section {
+  margin-top: 16px;
+  margin-left: 16px;
+}
+
+.discussion-reply-thread-section .discussion-answer-reply:not(:first-child) {
+  padding-top: 24px;
+}
+
+.discussion-reply-thread-section .discussion-add-answer-box {
+  margin-top: 28px;
+}
+
+.discussion-reply-thread-section .discussion-user-info {
+  margin-bottom: 16px;
+}
+
+.discussion-reply-thread-section .discussion-user-info a {
+  font-size: 14px;
+  font-weight: 600;
+  font-style: normal;
+  font-stretch: normal;
+  line-height: 1.43;
+  letter-spacing: normal;
+  color: #2d2d2d;
+}
+
+.discussion-reply-thread-section
+  .discussion-user-info
+  .discussion-user-specialty {
+  font-size: 12px;
+  font-weight: normal;
+  font-style: normal;
+  font-stretch: normal;
+  line-height: 1.33;
+  letter-spacing: normal;
+  color: #a0a0a0;
+}
+
+.other-reply-text-field {
+  color: #009b86;
+  cursor: pointer;
+  margin-top: 2%;
+}
+
+@media only screen and (max-width: 767px) {
+  .other-reply-text-field {
+    margin-top: 4%;
+  }
+}
+
+.discussion-answer-reply {
+  padding-top: 8px;
+  padding-left: 8px;
+  border-left: 1px solid rgba(0, 0, 0, 0.06);
+}
+
+.discussion-answer-reply .profile-pic,
+.discussion-answer-reply .profile-pic-option-name {
+  height: 36px;
+  width: 36px;
+}
+
+.discussion-answer-reply .profile-pic-option-name {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.discussion-answer-reply .discussion-user-answer {
+  white-space: pre-wrap;
+  word-break: break-word;
+  font-size: 16px;
+  font-weight: normal;
+  font-style: normal;
+  font-stretch: normal;
+  line-height: 1.36;
+  letter-spacing: normal;
+  color: #2d2d2d;
+  margin: 0 0 16px;
+}
+
+.comment-helpful-mark-no,
+.comment-helpful-mark-no-green {
+  font-size: 14px;
+  font-weight: normal;
+  font-style: normal;
+  font-stretch: normal;
+  line-height: normal;
+  letter-spacing: normal;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+}
+
+.comment-helpful-mark-no {
+  color: #78909c;
+  fill: #78909c;
+}
+
+.comment-helpful-mark-no-green {
+  color: #009b86;
+  fill: #009b86;
+}
+
+.ripple {
+  position: relative;
+  overflow: hidden;
+  transform: translate3d(0, 0, 0);
+}
+
+.ripple:after {
+  content: '';
+  display: block;
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  top: 0;
+  left: 0;
+  pointer-events: none;
+  background-image: radial-gradient(circle, #f87060 10%, transparent 10.01%);
+  background-repeat: no-repeat;
+  background-position: 50%;
+  transform: scale(9, 5);
+  opacity: 0;
+  transition: transform 0.5s, opacity 1s;
+}
+
+.ripple:active:after {
+  transform: scale(0, 0);
+  opacity: 0.3;
+  transition: 0s;
+}
+
+.discussion-answers-load-more {
+  padding: 16px 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #ffffff;
+  color: #009b86;
+  font-weight: 600;
+  font-size: 18px;
+  margin-bottom: 16px;
+  cursor: pointer;
+}
+
+@media (max-width: 480px) {
+  .discussion-answers-load-more {
+    margin-bottom: 10px;
+  }
+}
+
+.animation-doing {
+  animation: liking 0.85s cubic-bezier(0.07, 0.65, 0.89, 0.61);
+}
+
+@keyframes liking {
+  0% {
+    transform: scale(1) rotate(5deg);
+  }
+  50% {
+    transform: scale(1.1) rotate(-15deg);
+  }
+  100% {
+    transform: scale(1) rotate(0deg);
+  }
+}
+
+.reply-helpful-toggler-enter-active {
+  transform: rotate(-5deg);
+}
+
+.reply-helpful-toggler-enter-done {
+  transform: rotate(0deg);
+  transition: transform 0.35s cubic-bezier(0.07, 0.65, 0.89, 0.61);
+}
+
+.reply-helpful-toggler-exit-active {
+  transform: rotate(-5deg);
+}
+
+.reply-helpful-toggler-exit-done {
+  transform: rotate(0deg);
+  transition: transform 0.35s cubic-bezier(0.07, 0.65, 0.89, 0.61);
+}
+
+.discussion-bottom-padding {
+  padding-bottom: 16px;
+}
+
+.discussion-ads-container {
+  position: relative;
+  margin-bottom: 1rem;
+  padding: 0 0.5rem;
+}
+.discussion-card-no-answers .discussion-ads-container {
+  padding: 0 0.5rem 2rem 0;
+}
+
+.discussion-ad-image img {
+  width: 100%;
+  border-radius: 8px;
+  margin-top: 1rem;
+  height: 10rem;
+  object-fit: cover;
+}
+
+.slider-button-container {
+  position: absolute;
+  top: 104%;
+  left: 40%;
+  display: flex;
+  justify-content: space-around;
+  width: 20%;
+}
+.discussion-card-no-answers .slider-button-container {
+  top: 90%;
+}
+.slider-button-container .slider-button {
+  width: 12px;
+  height: 12px;
+  background-color: #009b86;
+  border-radius: 50%;
+  display: inline-block;
+  cursor: pointer;
+  border: 1px solid #eeee;
+}
+
+.slider-button-active {
+  background-color: #fff !important;
+}
+
+.answers-heading {
+  padding: 0.5rem;
+  color: #78909c;
+  font-style: normal;
+  font-weight: 600;
+  font-size: 1.25rem;
+  line-height: 25px;
+  border-top: 1px solid #edeeee;
+  border-bottom: 1px solid #edeeee;
+  margin-top: 2rem;
+}
+
+.answers-empty-state-wrapper {
+  /* display: flex; */
+  padding: 1rem;
+  /* justify-content: center;
+  flex-direction: column; */
+}
+
+.no-answers-text {
+  text-align: center;
+  font-size: 0.875rem;
+  color: #78909c;
+}
+.no-answers-click-here {
+  color: #009b86;
+  cursor: pointer;
+  font-weight: bold;
+}
+.no-answers-img {
+  width: 50px;
+  margin: 0 auto;
+  display: block;
+}

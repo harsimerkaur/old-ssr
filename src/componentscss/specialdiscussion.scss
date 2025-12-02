@@ -1,0 +1,54 @@
+@import '../scss/variables.scss';
+@import '../scss/media.scss';
+
+.discussion-special-text-container {
+  display: flex;
+  align-items: center;
+  padding-top: 8px;
+}
+
+.discussion-special-text-icon {
+  $height: 16px;
+  $border-value: calc(#{$height} / 2);
+  $right-padding: 8px;
+  $left-padding: calc(#{$border-value} + calc(#{$right-padding} / 2));
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: $height;
+  position: absolute;
+  left: 0;
+  padding: 0 $right-padding 0 $left-padding;
+  font-size: 12px;
+  background: $branding-green-color;
+  color: $white-color;
+  &::after {
+    content: '';
+    position: absolute;
+    right: -1px;
+    bottom: 0;
+    width: 0;
+    height: 0;
+    border-right: $border-value solid white;
+    border-top: $border-value solid transparent;
+    border-bottom: $border-value solid transparent;
+  }
+  ~ .discussion-special-text {
+    margin-left: calc(#{$height} + calc(#{$right-padding} / 2) + 2px);
+    font-size: 12px;
+  }
+}
+
+.discussion-special-text {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  font-size: 14px;
+  font-weight: normal;
+  font-style: normal;
+  font-stretch: normal;
+  line-height: 1.71;
+  letter-spacing: 0.1px;
+  color: #a0a0a0;
+  margin: 0;
+}

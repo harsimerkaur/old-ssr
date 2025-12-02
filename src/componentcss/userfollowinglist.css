@@ -1,0 +1,36 @@
+#college-friend-list-template {
+  padding-bottom: 0;
+}
+
+.user-follower-recom-lds {
+  text-align: center;
+  background: #eceff1;
+}
+
+.user-following-recommended-text {
+  padding: 0;
+  margin: 0;
+  text-align: center;
+}
+
+.user-following-find-friend {
+  color: #ffffff;
+  background: #009b86;
+  padding: 12px 20px;
+  font-size: 18px;
+  text-align: center;
+}
+
+.user-folowing-recom-h3 {
+  margin-top: 28px;
+  text-align: center;
+}
+
+.user-following-recom-find-college {
+  text-align: center;
+  padding-top: 26px;
+}
+
+.user-following-recom-find-college a:hover {
+  color: #ffffff;
+}

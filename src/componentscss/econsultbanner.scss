@@ -1,0 +1,101 @@
+.banner-container {
+  margin: 0;
+  width: 100%;
+  background-color: #33363a;
+
+  .heading-container {
+    padding: 24px;
+  }
+
+  .heading-text {
+    font-size: 16px;
+    letter-spacing: 0.2px;
+    color: #ffffff;
+  }
+
+  .sub-heading-text {
+    font-size: 12px;
+    font-weight: 300;
+    letter-spacing: 0.5px;
+    color: #eaeaea;
+  }
+
+  .btn-container {
+    padding: 24px 0;
+    display: flex;
+    align-items: flex-end;
+  }
+
+  .book-appointment-button {
+    height: 32px;
+    border: 0;
+    cursor: pointer;
+    outline: none;
+    padding: 0 10px;
+    border-radius: 4px;
+    background-color: #f15627;
+
+    label {
+      font-size: 10px;
+      font-weight: 800;
+      cursor: pointer;
+      letter-spacing: 0.5px;
+      text-align: center;
+      color: #ffffff;
+    }
+  }
+
+  .btn-img-container {
+    display: flex;
+    justify-content: space-around;
+
+    img {
+      width: 84px;
+      height: 90px;
+      object-fit: contain;
+    }
+  }
+}
+
+.p-0 {
+  padding: 0 !important;
+}
+
+@media (max-width: 480px) {
+  .banner-container {
+    height: 234px;
+
+    .heading-container {
+      padding-bottom: 8px;
+    }
+
+    .heading-text {
+      font-size: 18px;
+    }
+
+    .sub-heading-text {
+      font-size: 14px;
+    }
+  }
+
+  .banner-container {
+  }
+
+  .btn-img-container {
+    padding: 0 24px;
+
+    .text-btn-container {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .img-container {
+      img {
+        width: 155px;
+        height: 160px;
+        object-fit: contain;
+      }
+    }
+  }
+}

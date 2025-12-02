@@ -1,0 +1,34 @@
+.checkmark__circle {
+  stroke-dasharray: 166;
+  stroke-dashoffset: 0;
+  stroke-width: 2;
+  stroke-miterlimit: 10;
+  stroke: #009b86;
+  fill: none;
+}
+
+.checkmark {
+  height: 1em;
+  width: 1em;
+  border-radius: 50%;
+  stroke-width: 7;
+  stroke: #ffffff;
+  stroke-miterlimit: 10;
+  box-shadow: inset 0 0 0 #009b86;
+  z-index: 2;
+  margin-left: 1%;
+  vertical-align: sub;
+  box-shadow: inset 0 0 0 30px #009b86;
+}
+
+@media only screen and (max-width: 767px) {
+  .checkmark {
+    margin-left: 2%;
+  }
+}
+
+.checkmark__check {
+  transform-origin: 50% 50%;
+  stroke-dasharray: 48;
+  stroke-dashoffset: 0;
+}

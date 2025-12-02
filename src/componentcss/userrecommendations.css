@@ -1,0 +1,115 @@
+.dr-bio {
+  padding-left: 10px;
+  display: flex;
+}
+
+.recommendation1 .dr-bio .dr-details {
+  margin-top: 12px;
+}
+
+@media only screen and (max-width: 767px) {
+  .recommendation1 .dr-bio .summary_text {
+    margin-left: 7px;
+  }
+}
+
+.dr-description-block {
+  padding-left: 20px;
+}
+
+@media only screen and (max-width: 767px) {
+  .dr-description-block {
+    padding-left: 10px;
+  }
+}
+
+.dr-img-recomend .web-dr-img {
+  width: 40px;
+  height: 40px;
+  border-radius: 100%;
+  float: left;
+  margin-top: 12px;
+}
+
+.dr-img-recomend .user-info-pic {
+  margin-left: 10px;
+}
+
+.dr-img-recomend .profile-pic-option-name {
+  padding: 0;
+}
+
+.recommendDoctor_text_v2 {
+  font-size: 15px;
+  font-weight: 300;
+  color: #263238;
+  word-break: break-word;
+  text-align: left;
+  padding-left: 15px;
+}
+
+@media only screen and (max-width: 767px) {
+  .recommendDoctor_text_v2 {
+    padding-left: 10px;
+  }
+}
+
+.recommend-dr-name {
+  font-size: 16px;
+  font-weight: 400;
+  color: #263238 !important;
+  text-align: left;
+  margin-bottom: 0;
+}
+
+.dr-details {
+  display: flex;
+  flex-direction: column;
+}
+
+.dr-details-text {
+  font-size: 14px;
+  font-weight: normal;
+  font-style: normal;
+  font-stretch: normal;
+  line-height: normal;
+  letter-spacing: normal;
+  text-align: left;
+  color: #009b86;
+  margin: 0;
+}
+
+#recommendationID {
+  background-color: #ffffff;
+}
+
+.summaryDetails {
+  display: inline-flex;
+  background-color: #ffffff;
+  width: 100%;
+  padding-left: 20px;
+  border-top: 1px solid #eceff1;
+}
+
+@media only screen and (max-width: 767px) {
+  .summaryDetails {
+    border-bottom: 1px solid #eceff1;
+  }
+}
+
+.summaryDetailsDiv_v2 {
+  transition: all 0.3s linear;
+}
+
+.recommendDoctor_textDiv1 {
+  margin-top: 0;
+  transition: all 0.5s linear;
+  margin-top: 10px;
+}
+
+.Invertedcomma {
+  font-size: 24px;
+  color: #263238;
+  margin-left: -14px;
+  line-height: 0.8;
+}

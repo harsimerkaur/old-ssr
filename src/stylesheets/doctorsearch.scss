@@ -1,0 +1,19 @@
+@import '../scss/variables.scss';
+@import '../scss/media.scss';
+
+.doctor-search-component {
+  width: 100%;
+}
+
+.doctor-search-component {
+  .city-specialty-title-counts {
+    padding-top: 0;
+  }
+  .doctor-search-results-text {
+    font-weight: normal;
+    font-size: 18px;
+    strong {
+      color: inherit;
+    }
+  }
+}

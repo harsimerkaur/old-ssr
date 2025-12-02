@@ -1,0 +1,14 @@
+.fb-login-custom {
+  height: 40px;
+  width: 100%;
+  background: #4267b2;
+  border-radius: 4px;
+  color: #ffffff;
+  font-size: 1.1rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+  text-align: center;
+  cursor: pointer;
+}
